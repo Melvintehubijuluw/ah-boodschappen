@@ -8,14 +8,14 @@
 |---|---|---|---|
 | [Groene pizza](#groene-pizza) | vega, pizza | 2026-W47 | [lijstje](https://www.ah.nl/favorieten/lijst/d81d909d-cb7b-4f5c-9e3e-338e43b1aac6) |
 | [Ovenpasta courgette aubergine](#ovenpasta-courgette-aubergine) | vega, pasta, ovenpasta | 2026-W47 | [lijstje](https://www.ah.nl/favorieten/lijst/96a0425d-6d9f-4274-96df-d6d516b9d6a9) |
-| [Ovenpasta pompoen](#ovenpasta-pompoen) | vega, pasta, ovenpasta | nog niet | [lijstje](https://www.ah.nl/favorieten/lijst/1c5b3cd9-c2f9-4675-bf0f-3b1e9ba1dfce) |
-| [BBQ zalm](#bbq-zalm) | vis, rijst | 2026-W47 | [lijstje](https://www.ah.nl/favorieten/lijst/c8b50cb4-8bda-4286-8c4d-e7790ef56743) |
+| [Ovenpasta pompoen](#ovenpasta-pompoen) | vega, pasta, ovenpasta | 2026-W51 | [lijstje](https://www.ah.nl/favorieten/lijst/1c5b3cd9-c2f9-4675-bf0f-3b1e9ba1dfce) |
+| [BBQ zalm](#bbq-zalm) | vis, rijst | 2026-W51 | [lijstje](https://www.ah.nl/favorieten/lijst/c8b50cb4-8bda-4286-8c4d-e7790ef56743) |
 | [Aziatische burgers](#aziatische-burgers) | vega, aardappel, burger | 2026-W47 | [lijstje](https://www.ah.nl/favorieten/lijst/74255efe-8585-48a8-b612-caed47e21aed) |
 | [Vega schnitzels met salade en aardappelpartjes](#vega-schnitzels-aardappelpartjes) | vega, aardappel | 2026-W47 | [lijstje](https://www.ah.nl/favorieten/lijst/9ca4cfe2-7a75-47d9-ac0c-1b40d3f9e43e) |
-| [Vega shoarma wraps](#vega-shoarma-wraps) | vega, wraps | nog niet | [lijstje](https://www.ah.nl/favorieten/lijst/bf9ca6cf-b1cf-45e1-b4db-d9315e4fce84) |
-| [Vega flatbreads met vega shoarma](#vega-flatbreads-shoarma) | vega, flatbread | nog niet | [lijstje](https://www.ah.nl/favorieten/lijst/68f7e9b5-16b6-4c70-935e-c7bddfc20ba6) |
-| [Currysoep met noedels & gyoza](#currysoep-noedels-gyoza) | vega, noedels, soep | nog niet | [lijstje](https://www.ah.nl/favorieten/lijst/e0726a82-893b-4601-96a7-15d1318186aa) |
-| [Mediterraans roerei met witte kaas](#mediterraans-roerei-witte-kaas) | vega, ei, aardappel | nog niet | [lijstje](https://www.ah.nl/favorieten/lijst/18b0fc3f-e585-49a4-9a2d-ed4186bad87a) |
+| [Vega shoarma wraps](#vega-shoarma-wraps) | vega, wraps | 2026-W51 | [lijstje](https://www.ah.nl/favorieten/lijst/bf9ca6cf-b1cf-45e1-b4db-d9315e4fce84) |
+| [Vega flatbreads met vega shoarma](#vega-flatbreads-shoarma) | vega, flatbread | 2026-W51 | [lijstje](https://www.ah.nl/favorieten/lijst/68f7e9b5-16b6-4c70-935e-c7bddfc20ba6) |
+| [Currysoep met noedels & gyoza](#currysoep-noedels-gyoza) | vega, noedels, soep | 2026-W51 | [lijstje](https://www.ah.nl/favorieten/lijst/e0726a82-893b-4601-96a7-15d1318186aa) |
+| [Mediterraans roerei met witte kaas](#mediterraans-roerei-witte-kaas) | vega, ei, aardappel | 2026-W51 | [lijstje](https://www.ah.nl/favorieten/lijst/18b0fc3f-e585-49a4-9a2d-ed4186bad87a) |
 
 <a id="groene-pizza"></a>
 ## Groene pizza
@@ -55,7 +55,7 @@
 - 5 g Verse basilicum (bakje) — 10 blaadjes · AH: AH Basilicum
 - 1 stuk Aubergine — AH: AH Aubergine
 - 1 stuk Courgette — AH: AH Courgette
-- 200 g Geraspte kaas mild 45+ — 1 zakje · AH: De Zaanse Hoeve Mild 45+ geraspt
+- 200 g Jonge kaas 48+ (stuk, zelf raspen) — 1 zakje · AH: De Zaanse Hoeve Goudse jong 48+ stuk voordeel
 - 150 g Volkoren penne — 75 g p.p. · AH: AH Biologisch Volkoren penne
 - 100 g Zuivelspread light — ½ kuipje · AH: AH Zuivelspread light
 
@@ -76,7 +76,7 @@
 - 250 g Burrata — 1 stuk · AH: AH Burrata 50+
 - 5 g Verse basilicum (bakje) — 10 blaadjes · AH: AH Basilicum
 - 450 g Pompoenstukjes (diepvries) — 1 zak · AH: AH Biologisch Pompoen stukjes
-- 200 g Geraspte kaas mild 45+ — 1 zakje · AH: De Zaanse Hoeve Mild 45+ geraspt
+- 200 g Jonge kaas 48+ (stuk, zelf raspen) — 1 zakje · AH: De Zaanse Hoeve Goudse jong 48+ stuk voordeel
 - 150 g Volkoren penne — 75 g p.p. · AH: AH Biologisch Volkoren penne
 - 100 g Zuivelspread light — ½ kuipje · AH: AH Zuivelspread light
 

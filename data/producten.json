@@ -299,6 +299,18 @@
     "inhoudHandmatig": false,
     "bijgewerkt": "2026-12-13"
   },
+  "183521": {
+    "id": 183521,
+    "titel": "Aviko Aardappelkroketjes",
+    "merk": "Aviko",
+    "verpakking": "750 g",
+    "inhoud": {
+      "waarde": 750,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": false,
+    "bijgewerkt": "2026-12-13"
+  },
   "185768": {
     "id": 185768,
     "titel": "AH Luxe wok Japans champignons peultjes",
@@ -383,6 +395,18 @@
     "inhoudHandmatig": false,
     "bijgewerkt": "2026-12-13"
   },
+  "211030": {
+    "id": 211030,
+    "titel": "Robijn Klein & krachtig stralend wit wasmiddel",
+    "merk": "Robijn",
+    "verpakking": "22 wasbeurten",
+    "inhoud": {
+      "waarde": 22,
+      "eenheid": "stuk"
+    },
+    "inhoudHandmatig": true,
+    "bijgewerkt": "2026-12-13"
+  },
   "211064": {
     "id": 211064,
     "titel": "AH Biologisch Gerookte zalm",
@@ -390,6 +414,18 @@
     "verpakking": "100 g",
     "inhoud": {
       "waarde": 100,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": false,
+    "bijgewerkt": "2026-12-13"
+  },
+  "217297": {
+    "id": 217297,
+    "titel": "AH Groene pesto",
+    "merk": "AH",
+    "verpakking": "90 g",
+    "inhoud": {
+      "waarde": 90,
       "eenheid": "g"
     },
     "inhoudHandmatig": false,
@@ -659,6 +695,30 @@
     "inhoudHandmatig": false,
     "bijgewerkt": "2026-12-13"
   },
+  "447742": {
+    "id": 447742,
+    "titel": "De Zaanse Hoeve Jong 48+ stuk",
+    "merk": "De Zaanse Hoeve",
+    "verpakking": "ca. 451 g",
+    "inhoud": {
+      "waarde": 450,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": false,
+    "bijgewerkt": "2026-12-13"
+  },
+  "447758": {
+    "id": 447758,
+    "titel": "De Zaanse Hoeve Goudse jong 48+ stuk voordeel",
+    "merk": "De Zaanse Hoeve",
+    "verpakking": "ca. 902 g",
+    "inhoud": {
+      "waarde": 902,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": false,
+    "bijgewerkt": "2026-12-13"
+  },
   "450534": {
     "id": 450534,
     "titel": "AH Houdbare halfvolle melk",
@@ -815,6 +875,18 @@
     "inhoudHandmatig": false,
     "bijgewerkt": "2026-12-13"
   },
+  "486696": {
+    "id": 486696,
+    "titel": "AH Goudse Jong 48+ pondstuk var",
+    "merk": "AH",
+    "verpakking": "ca. 545 g",
+    "inhoud": {
+      "waarde": 545,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": false,
+    "bijgewerkt": "2026-12-13"
+  },
   "492034": {
     "id": 492034,
     "titel": "AH Bouillon groente",
@@ -875,6 +947,18 @@
     "inhoudHandmatig": false,
     "bijgewerkt": "2026-12-13"
   },
+  "503096": {
+    "id": 503096,
+    "titel": "Robijn Stralend wit wasmiddel voordeelfles",
+    "merk": "Robijn",
+    "verpakking": "39 wasbeurten",
+    "inhoud": {
+      "waarde": 39,
+      "eenheid": "stuk"
+    },
+    "inhoudHandmatig": true,
+    "bijgewerkt": "2026-12-13"
+  },
   "503358": {
     "id": 503358,
     "titel": "AH Terra Plantaardig 100% pindakaas met stukjes",
@@ -918,6 +1002,18 @@
     "verpakking": "100 g",
     "inhoud": {
       "waarde": 100,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": false,
+    "bijgewerkt": "2026-12-13"
+  },
+  "548039": {
+    "id": 548039,
+    "titel": "Lurpak Roomboter ongezouten",
+    "merk": "Lurpak",
+    "verpakking": "200 g",
+    "inhoud": {
+      "waarde": 200,
       "eenheid": "g"
     },
     "inhoudHandmatig": false,
@@ -1317,6 +1413,30 @@
       "eenheid": "ml"
     },
     "inhoudHandmatig": true,
+    "bijgewerkt": "2026-12-13"
+  },
+  "626548": {
+    "id": 626548,
+    "titel": "Robijn Vloeibaar wasmiddel stralend wit",
+    "merk": "Robijn",
+    "verpakking": "44 wasbeurten",
+    "inhoud": {
+      "waarde": 44,
+      "eenheid": "stuk"
+    },
+    "inhoudHandmatig": true,
+    "bijgewerkt": "2026-12-13"
+  },
+  "628376": {
+    "id": 628376,
+    "titel": "AH Excellent Gerookte zalm gvp",
+    "merk": "AH Excellent",
+    "verpakking": "300 g",
+    "inhoud": {
+      "waarde": 300,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": false,
     "bijgewerkt": "2026-12-13"
   }
 }

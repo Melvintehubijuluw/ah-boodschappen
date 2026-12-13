@@ -7,37 +7,43 @@
       "dag": "maandag",
       "recept": "aziatische-burgers",
       "dubbel": false,
-      "vastgezet": false
+      "vastgezet": false,
+      "gekookt": true
     },
     {
       "dag": "dinsdag",
       "recept": "vega-schnitzels-aardappelpartjes",
       "dubbel": false,
-      "vastgezet": false
+      "vastgezet": false,
+      "gekookt": true
     },
     {
       "dag": "woensdag",
       "recept": "groene-pizza",
       "dubbel": false,
-      "vastgezet": false
+      "vastgezet": false,
+      "gekookt": true
     },
     {
       "dag": "donderdag",
       "recept": "bbq-zalm",
       "dubbel": false,
-      "vastgezet": false
+      "vastgezet": false,
+      "gekookt": true
     },
     {
       "dag": "vrijdag",
       "recept": "ovenpasta-courgette-aubergine",
       "dubbel": false,
-      "vastgezet": false
+      "vastgezet": false,
+      "gekookt": true
     },
     {
       "dag": "zaterdag",
       "recept": "groene-pizza",
       "dubbel": false,
-      "vastgezet": false
+      "vastgezet": false,
+      "gekookt": true
     }
   ],
   "vooruitRecepten": [],
@@ -60,6 +66,7 @@
   "bestelling": [
     {
       "productId": 471641,
+      "winkel": "ah",
       "titel": "AH Snoepgroente tomaat",
       "artikel": "snoeptomaten",
       "aantal": 2,
@@ -70,6 +77,7 @@
     },
     {
       "productId": 596720,
+      "winkel": "ah",
       "titel": "AH Extra lang lekker waldkorn volkoren half",
       "artikel": "waldkorn-brood",
       "aantal": 1,
@@ -80,6 +88,7 @@
     },
     {
       "productId": 458995,
+      "winkel": "ah",
       "titel": "De Zaanse Hoeve Magere kwark",
       "artikel": "magere-kwark",
       "aantal": 1,
@@ -90,6 +99,7 @@
     },
     {
       "productId": 453733,
+      "winkel": "ah",
       "titel": "AH Tortilla wraps volkoren large",
       "artikel": "tortilla-wraps",
       "aantal": 1,
@@ -100,6 +110,7 @@
     },
     {
       "productId": 47285,
+      "winkel": "ah",
       "titel": "Olav's Gerookte zalmfilet",
       "artikel": "gerookte-zalm",
       "aantal": 1,
@@ -110,6 +121,7 @@
     },
     {
       "productId": 111767,
+      "winkel": "ah",
       "titel": "AH Rucola",
       "artikel": "rucola",
       "aantal": 1,
@@ -120,6 +132,7 @@
     },
     {
       "productId": 450536,
+      "winkel": "ah",
       "titel": "AH Houdbare magere melk",
       "artikel": "houdbare-magere-melk",
       "aantal": 2,
@@ -130,6 +143,7 @@
     },
     {
       "productId": 450534,
+      "winkel": "ah",
       "titel": "AH Houdbare halfvolle melk",
       "artikel": "houdbare-halfvolle-melk",
       "aantal": 2,
@@ -140,6 +154,7 @@
     },
     {
       "productId": 506229,
+      "winkel": "ah",
       "titel": "AH Zuivelspread light",
       "artikel": "zuivelspread-light",
       "aantal": 2,
@@ -150,6 +165,7 @@
     },
     {
       "productId": 582336,
+      "winkel": "ah",
       "titel": "AH Zakje met banaan plakjes",
       "artikel": "diepvries-banaan",
       "aantal": 1,
@@ -160,6 +176,7 @@
     },
     {
       "productId": 376521,
+      "winkel": "ah",
       "titel": "AH Zakje met blauwe bessen",
       "artikel": "diepvries-blauwe-bessen",
       "aantal": 1,
@@ -170,6 +187,7 @@
     },
     {
       "productId": 591782,
+      "winkel": "ah",
       "titel": "Go-Tan Crispy chilli oil",
       "artikel": "chili-olie",
       "aantal": 1,
@@ -180,6 +198,7 @@
     },
     {
       "productId": 439266,
+      "winkel": "ah",
       "titel": "Nakd. Blueberry muffin bars",
       "artikel": "nakd-blueberry-muffin",
       "aantal": 1,
@@ -190,6 +209,7 @@
     },
     {
       "productId": 503358,
+      "winkel": "ah",
       "titel": "AH Terra Plantaardig 100% pindakaas met stukjes",
       "artikel": "pindakaas",
       "aantal": 1,
@@ -200,6 +220,7 @@
     },
     {
       "productId": 460465,
+      "winkel": "ah",
       "titel": "AH Terra Ongebrande walnoten",
       "artikel": "walnoten",
       "aantal": 1,
@@ -210,6 +231,7 @@
     },
     {
       "productId": 130273,
+      "winkel": "ah",
       "titel": "AH Verse scharreleieren M",
       "artikel": "eieren",
       "aantal": 1,
@@ -220,6 +242,7 @@
     },
     {
       "productId": 585900,
+      "winkel": "ah",
       "titel": "Arla Protein chocolade fudge mousse",
       "artikel": "protein-mousse-chocolade",
       "aantal": 9,
@@ -230,6 +253,7 @@
     },
     {
       "productId": 407959,
+      "winkel": "ah",
       "titel": "De Zaanse Hoeve Yoghurt Griekse stijl 2% vet",
       "artikel": "griekse-yoghurt",
       "aantal": 1,
@@ -240,6 +264,7 @@
     },
     {
       "productId": 54074,
+      "winkel": "ah",
       "titel": "AH Komkommer",
       "artikel": "komkommer",
       "aantal": 3,
@@ -250,6 +275,7 @@
     },
     {
       "productId": 386308,
+      "winkel": "ah",
       "titel": "Magioni bloemkoolbodem pizza",
       "artikel": "bloemkool-pizzabodem",
       "aantal": 2,
@@ -260,6 +286,7 @@
     },
     {
       "productId": 567317,
+      "winkel": "ah",
       "titel": "AH Gorgonzola 48+",
       "artikel": "gorgonzola",
       "aantal": 1,
@@ -270,6 +297,7 @@
     },
     {
       "productId": 4164,
+      "winkel": "ah",
       "titel": "AH Courgette",
       "artikel": "courgette",
       "aantal": 3,
@@ -280,6 +308,7 @@
     },
     {
       "productId": 611642,
+      "winkel": "ah",
       "titel": "AH Basilicum",
       "artikel": "basilicum-vers",
       "aantal": 2,
@@ -290,6 +319,7 @@
     },
     {
       "productId": 170655,
+      "winkel": "ah",
       "titel": "AH Groene pesto",
       "artikel": "groene-pesto",
       "aantal": 1,
@@ -300,6 +330,7 @@
     },
     {
       "productId": 788,
+      "winkel": "ah",
       "titel": "AH Tuinerwten fijn",
       "artikel": "doperwten-diepvries",
       "aantal": 1,
@@ -310,6 +341,7 @@
     },
     {
       "productId": 560692,
+      "winkel": "ah",
       "titel": "AH Burrata 50+",
       "artikel": "burrata",
       "aantal": 1,
@@ -320,6 +352,7 @@
     },
     {
       "productId": 4180,
+      "winkel": "ah",
       "titel": "AH Aubergine",
       "artikel": "aubergine",
       "aantal": 1,
@@ -330,6 +363,7 @@
     },
     {
       "productId": 140101,
+      "winkel": "ah",
       "titel": "De Zaanse Hoeve Mild 45+ geraspt",
       "artikel": "geraspte-kaas-mild",
       "aantal": 1,
@@ -340,6 +374,7 @@
     },
     {
       "productId": 58168,
+      "winkel": "ah",
       "titel": "AH Biologisch Volkoren penne",
       "artikel": "volkoren-penne",
       "aantal": 1,
@@ -350,6 +385,7 @@
     },
     {
       "productId": 494500,
+      "winkel": "ah",
       "titel": "Mayoneur Wasabi mayo",
       "artikel": "wasabi-mayo",
       "aantal": 1,
@@ -360,6 +396,7 @@
     },
     {
       "productId": 238968,
+      "winkel": "ah",
       "titel": "AH Koriander",
       "artikel": "koriander-vers",
       "aantal": 1,
@@ -370,6 +407,7 @@
     },
     {
       "productId": 141565,
+      "winkel": "ah",
       "titel": "AH Wilde zalmfilets",
       "artikel": "wilde-zalm-diepvries",
       "aantal": 1,
@@ -380,6 +418,7 @@
     },
     {
       "productId": 122322,
+      "winkel": "ah",
       "titel": "Go-Tan Gehakte gember",
       "artikel": "gember-gehakt",
       "aantal": 1,
@@ -390,6 +429,7 @@
     },
     {
       "productId": 563663,
+      "winkel": "ah",
       "titel": "Vivera Plantaardige crispy chicken burger",
       "artikel": "vega-crispy-burger",
       "aantal": 2,
@@ -400,6 +440,7 @@
     },
     {
       "productId": 478210,
+      "winkel": "ah",
       "titel": "AH Luxe hamburger broodjes",
       "artikel": "hamburgerbroodjes",
       "aantal": 1,
@@ -410,6 +451,7 @@
     },
     {
       "productId": 772,
+      "winkel": "ah",
       "titel": "AH Aardappelkroketjes",
       "artikel": "aardappelkroketjes",
       "aantal": 1,
@@ -420,6 +462,7 @@
     },
     {
       "productId": 150182,
+      "winkel": "ah",
       "titel": "AH Aardappelpartjes knoflook en rozemarijn",
       "artikel": "aardappelpartjes-knoflook-rozemarijn",
       "aantal": 1,
@@ -430,6 +473,7 @@
     },
     {
       "productId": 67593,
+      "winkel": "ah",
       "titel": "AH Veldsla",
       "artikel": "veldsla",
       "aantal": 1,
@@ -440,6 +484,7 @@
     },
     {
       "productId": 462708,
+      "winkel": "ah",
       "titel": "AH Witte kaas 40+",
       "artikel": "witte-kaas",
       "aantal": 1,
@@ -450,6 +495,7 @@
     },
     {
       "productId": 572142,
+      "winkel": "ah",
       "titel": "AH Koolmix",
       "artikel": "koolmix",
       "aantal": 1,
@@ -460,6 +506,7 @@
     },
     {
       "productId": 579310,
+      "winkel": "ah",
       "titel": "AH Sweet Palermo rode puntpaprika",
       "artikel": "puntpaprika",
       "aantal": 1,
@@ -470,6 +517,7 @@
     },
     {
       "productId": 388182,
+      "winkel": "ah",
       "titel": "AH Sweet chili sauce",
       "artikel": "sweet-chilisaus",
       "aantal": 1,
@@ -477,6 +525,184 @@
       "reden": "nodig",
       "toelichting": "normale prijs: €2,13/L, 1× (0 ml nodig, 700 ml extra)",
       "besparing": 0
+    }
+  ],
+  "ontvangen": [
+    {
+      "productId": 471641,
+      "aantal": 2
+    },
+    {
+      "productId": 596720,
+      "aantal": 1
+    },
+    {
+      "productId": 458995,
+      "aantal": 1
+    },
+    {
+      "productId": 453733,
+      "aantal": 1
+    },
+    {
+      "productId": 47285,
+      "aantal": 1
+    },
+    {
+      "productId": 111767,
+      "aantal": 1
+    },
+    {
+      "productId": 450536,
+      "aantal": 2
+    },
+    {
+      "productId": 450534,
+      "aantal": 2
+    },
+    {
+      "productId": 506229,
+      "aantal": 2
+    },
+    {
+      "productId": 582336,
+      "aantal": 1
+    },
+    {
+      "productId": 376521,
+      "aantal": 1
+    },
+    {
+      "productId": 439266,
+      "aantal": 1
+    },
+    {
+      "productId": 503358,
+      "aantal": 1
+    },
+    {
+      "productId": 460465,
+      "aantal": 1
+    },
+    {
+      "productId": 130273,
+      "aantal": 1
+    },
+    {
+      "productId": 585900,
+      "aantal": 10
+    },
+    {
+      "productId": 407959,
+      "aantal": 1
+    },
+    {
+      "productId": 54074,
+      "aantal": 3
+    },
+    {
+      "productId": 386308,
+      "aantal": 2
+    },
+    {
+      "productId": 567317,
+      "aantal": 1
+    },
+    {
+      "productId": 4164,
+      "aantal": 3
+    },
+    {
+      "productId": 611642,
+      "aantal": 2
+    },
+    {
+      "productId": 170655,
+      "aantal": 1
+    },
+    {
+      "productId": 788,
+      "aantal": 1
+    },
+    {
+      "productId": 560692,
+      "aantal": 1
+    },
+    {
+      "productId": 4180,
+      "aantal": 1
+    },
+    {
+      "productId": 140101,
+      "aantal": 1
+    },
+    {
+      "productId": 58168,
+      "aantal": 1
+    },
+    {
+      "productId": 494500,
+      "aantal": 1
+    },
+    {
+      "productId": 238968,
+      "aantal": 1
+    },
+    {
+      "productId": 141565,
+      "aantal": 1
+    },
+    {
+      "productId": 122322,
+      "aantal": 1
+    },
+    {
+      "productId": 563663,
+      "aantal": 2
+    },
+    {
+      "productId": 478210,
+      "aantal": 1
+    },
+    {
+      "productId": 772,
+      "aantal": 1
+    },
+    {
+      "productId": 150182,
+      "aantal": 1
+    },
+    {
+      "productId": 67593,
+      "aantal": 1
+    },
+    {
+      "productId": 462708,
+      "aantal": 1
+    },
+    {
+      "productId": 572142,
+      "aantal": 1
+    },
+    {
+      "productId": 579310,
+      "aantal": 1
+    },
+    {
+      "productId": 388182,
+      "aantal": 1
+    },
+    {
+      "productId": 613004,
+      "aantal": 1
+    },
+    {
+      "productId": 493639,
+      "aantal": 2
+    },
+    {
+      "productId": 493641,
+      "aantal": 2
     }
   ],
   "telling": {

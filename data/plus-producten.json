@@ -27,6 +27,20 @@
     "categorie": "Huishouden › Wasmiddel, wasverzachter › Wasmiddel",
     "slug": "gama-vloeibaar-wasmiddel-kleur-100sc-doos-4500-ml-163096"
   },
+  "163186": {
+    "id": 163186,
+    "titel": "Robijn Klein & krachtig classics stralend wit",
+    "merk": "Robijn",
+    "verpakking": "665 ml",
+    "inhoud": {
+      "waarde": 22,
+      "eenheid": "stuk"
+    },
+    "inhoudHandmatig": true,
+    "bijgewerkt": "2026-12-13",
+    "categorie": "Huishouden › Wasmiddel, wasverzachter › Wasmiddel",
+    "slug": "robijn-klein-krachtig-classics-stralend-wit-wikkel-665-ml-163186"
+  },
   "163188": {
     "id": 163188,
     "titel": "Robijn Klein & krachtig color morgenfris 24sc",
@@ -237,6 +251,20 @@
     "categorie": "Huishouden › Wasmiddel, wasverzachter › Wasmiddel",
     "slug": "plus-vloeibaar-wasmiddel-zwart-25sc-fles-750-ml-373652"
   },
+  "391163": {
+    "id": 391163,
+    "titel": "Robijn Quickwash Optimum White",
+    "merk": "Robijn",
+    "verpakking": "837 ml",
+    "inhoud": {
+      "waarde": 31,
+      "eenheid": "stuk"
+    },
+    "inhoudHandmatig": true,
+    "bijgewerkt": "2026-12-13",
+    "categorie": "Huishouden › Wasmiddel, wasverzachter › Wasmiddel",
+    "slug": "robijn-quickwash-optimum-white-fles-837-ml-391163"
+  },
   "445886": {
     "id": 445886,
     "titel": "PLUS 100% pindakaas met stukjes pinda",
@@ -321,6 +349,48 @@
     "categorie": "Pasta, rijst, wereldkeukens › Aziatische keuken › Sushi benodigdheden",
     "slug": "saitaku-wasabi-mayo-squeeze-fles-160-g-513287"
   },
+  "531174": {
+    "id": 531174,
+    "titel": "PLUS Vloeibaar wasmiddel navulzak wit",
+    "merk": "PLUS",
+    "verpakking": "1500 ml",
+    "inhoud": {
+      "waarde": 27,
+      "eenheid": "stuk"
+    },
+    "inhoudHandmatig": true,
+    "bijgewerkt": "2026-12-13",
+    "categorie": "Huishouden › Wasmiddel, wasverzachter › Wasmiddel",
+    "slug": "plus-vloeibaar-wasmiddel-navulzak-wit-stazak-1500-ml-531174"
+  },
+  "531176": {
+    "id": 531176,
+    "titel": "PLUS Vloeibaar wasmiddel navulzak kleur",
+    "merk": "PLUS",
+    "verpakking": "1500 ml",
+    "inhoud": {
+      "waarde": 27,
+      "eenheid": "stuk"
+    },
+    "inhoudHandmatig": true,
+    "bijgewerkt": "2026-12-13",
+    "categorie": "Huishouden › Wasmiddel, wasverzachter › Wasmiddel",
+    "slug": "plus-vloeibaar-wasmiddel-navulzak-kleur-stazak-1500-ml-531176"
+  },
+  "531178": {
+    "id": 531178,
+    "titel": "PLUS Vloeibaar wasmiddel navulzak zwart",
+    "merk": "PLUS",
+    "verpakking": "1500 ml",
+    "inhoud": {
+      "waarde": 27,
+      "eenheid": "stuk"
+    },
+    "inhoudHandmatig": true,
+    "bijgewerkt": "2026-12-13",
+    "categorie": "Huishouden › Wasmiddel, wasverzachter › Wasmiddel",
+    "slug": "plus-vloeibaar-wasmiddel-navulzak-zwart-stazak-1500-ml-531178"
+  },
   "561123": {
     "id": 561123,
     "titel": "PLUS IJsbergsla",
@@ -334,6 +404,20 @@
     "bijgewerkt": "2026-12-13",
     "categorie": "BBQ › BBQ bijgerechten › BBQ salades",
     "slug": "plus-ijsbergsla-zak-200-g-561123"
+  },
+  "582340": {
+    "id": 582340,
+    "titel": "Yellow Label Sojasaus",
+    "merk": "Yellow Label",
+    "verpakking": "275 g",
+    "inhoud": {
+      "waarde": 250,
+      "eenheid": "ml"
+    },
+    "inhoudHandmatig": true,
+    "bijgewerkt": "2026-12-13",
+    "categorie": "Pasta, rijst, wereldkeukens › Andere wereldkeukens › Surinaamse keuken",
+    "slug": "yellow-label-sojasaus-blik-275-g-582340"
   },
   "593175": {
     "id": 593175,
@@ -447,6 +531,20 @@
     "categorie": "Aardappelen, groente, fruit › Voorgesneden groentemixen › Roerbakgroente, wokgroente",
     "slug": "plus-luxe-wokgroenten-japanse-stijl-zak-400-g-666430"
   },
+  "666887": {
+    "id": 666887,
+    "titel": "PLUS Wokgroenten Japanse stijl",
+    "merk": "PLUS",
+    "verpakking": "400 g",
+    "inhoud": {
+      "waarde": 400,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": false,
+    "bijgewerkt": "2026-12-13",
+    "categorie": "Aardappelen, groente, fruit › Voorgesneden groentemixen › Roerbakgroente, wokgroente",
+    "slug": "plus-wokgroenten-japanse-stijl-zak-400-g-666887"
+  },
   "717983": {
     "id": 717983,
     "titel": "Sum en Sam Kokosmelk  6% vet",
@@ -503,6 +601,34 @@
     "categorie": "Huishouden › Wasmiddel, wasverzachter › Wasmiddel",
     "slug": "plus-vloeibaar-wasmiddel-wit-22sc-fles-1100-ml-815450"
   },
+  "851751": {
+    "id": 851751,
+    "titel": "Kesbeke Augurken zoetzuur",
+    "merk": "Kesbeke",
+    "verpakking": "720 ml",
+    "inhoud": {
+      "waarde": 700,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": true,
+    "bijgewerkt": "2026-12-13",
+    "categorie": "Sauzen, soepen, conserven, smaakmakers › Groenteconserven › Augurken, uitjes conserven",
+    "slug": "kesbeke-augurken-zoetzuur-pot-720-ml-851751"
+  },
+  "899785": {
+    "id": 899785,
+    "titel": "Kuhne Augurken zoetzuur",
+    "merk": "Kuhne",
+    "verpakking": "720 ml",
+    "inhoud": {
+      "waarde": 700,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": true,
+    "bijgewerkt": "2026-12-13",
+    "categorie": "Sauzen, soepen, conserven, smaakmakers › Groenteconserven › Augurken, uitjes conserven",
+    "slug": "kuhne-augurken-zoetzuur-pot-720-ml-899785"
+  },
   "900922": {
     "id": 900922,
     "titel": "PLUS Aardappelpartjes gekruid",
@@ -530,6 +656,34 @@
     "bijgewerkt": "2026-12-13",
     "categorie": "Pasta, rijst, wereldkeukens › Mexicaanse keuken › Wrap, tortilla, burrito, taco",
     "slug": "la-morena-tortilla-volkoren-zak-6-st-908073"
+  },
+  "908077": {
+    "id": 908077,
+    "titel": "La Morena Tortilla volkoren",
+    "merk": "La Morena",
+    "verpakking": "8 st",
+    "inhoud": {
+      "waarde": 320,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": true,
+    "bijgewerkt": "2026-12-13",
+    "categorie": "Pasta, rijst, wereldkeukens › Mexicaanse keuken › Wrap, tortilla, burrito, taco",
+    "slug": "la-morena-tortilla-volkoren-zak-8-st-908077"
+  },
+  "931338": {
+    "id": 931338,
+    "titel": "Neutral Vloeibaar wasmiddel kleur",
+    "merk": "Neutral",
+    "verpakking": "1000 ml",
+    "inhoud": {
+      "waarde": 20,
+      "eenheid": "stuk"
+    },
+    "inhoudHandmatig": true,
+    "bijgewerkt": "2026-12-13",
+    "categorie": "Huishouden › Wasmiddel, wasverzachter › Wasmiddel",
+    "slug": "neutral-vloeibaar-wasmiddel-kleur-fles-1000-ml-931338"
   },
   "942710": {
     "id": 942710,
@@ -586,6 +740,20 @@
     "bijgewerkt": "2026-12-13",
     "categorie": "Huishouden › Wasmiddel, wasverzachter › Wasmiddel",
     "slug": "fleuril-black-vloeibaar-wasmiddel-29sc-fles-1305-ml-966455"
+  },
+  "966457": {
+    "id": 966457,
+    "titel": "Fleuril Wit vloeibaar wasmiddel",
+    "merk": "Fleuril",
+    "verpakking": "1305 ml",
+    "inhoud": {
+      "waarde": 29,
+      "eenheid": "stuk"
+    },
+    "inhoudHandmatig": true,
+    "bijgewerkt": "2026-12-13",
+    "categorie": "Huishouden › Wasmiddel, wasverzachter › Wasmiddel",
+    "slug": "fleuril-wit-vloeibaar-wasmiddel-fles-1305-ml-966457"
   },
   "976807": {
     "id": 976807,

@@ -1,214 +1,283 @@
 [
   {
-    "id": "snoeptomaten",
-    "naam": "Snoeptomaten",
+    "id": "aardappelkroketjes",
+    "naam": "Aardappelkroketjes (diepvries)",
     "eenheid": "g",
     "standaard": false,
+    "voorraadkast": false,
     "producten": [
-      465601,
-      471641
+      772,
+      183521
     ],
-    "zoekterm": "snoepgroente tomaat",
-    "houdbaarheidDagen": 7,
-    "bederfelijk": true,
-    "plusAfgewezen": [
-      923778,
-      731366,
-      444994,
-      684712,
-      787705,
-      787715
-    ]
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [],
+    "zoekterm": "aardappelkroketjes",
+    "houdbaarheidDagen": 270,
+    "bederfelijk": false
   },
   {
-    "id": "waldkorn-brood",
-    "naam": "Waldkorn volkorenbrood (half)",
+    "id": "aardappelpartjes-knoflook-rozemarijn",
+    "naam": "Aardappelpartjes knoflook en rozemarijn (diepvries)",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": false,
+    "producten": [
+      150182
+    ],
+    "afgewezen": [],
+    "plus": [
+      900922
+    ],
+    "plusAfgewezen": [
+      901151,
+      939388,
+      564356,
+      792983,
+      792987
+    ],
+    "zoekterm": "aardappelpartjes knoflook rozemarijn",
+    "houdbaarheidDagen": 270,
+    "bederfelijk": false
+  },
+  {
+    "id": "aubergine",
+    "naam": "Aubergine",
     "eenheid": "stuk",
-    "standaard": true,
+    "standaard": false,
+    "voorraadkast": false,
     "producten": [
-      596720
+      4180
     ],
-    "zoekterm": "waldkorn",
-    "houdbaarheidDagen": 4,
-    "bederfelijk": true,
-    "verbruikPerWeek": 1,
+    "afgewezen": [
+      624570
+    ],
+    "plus": [],
+    "plusAfgewezen": [],
+    "zoekterm": "aubergine",
+    "houdbaarheidDagen": 7,
+    "bederfelijk": true
+  },
+  {
+    "id": "augurken",
+    "naam": "Augurken groot zoetzuur",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": true,
+    "producten": [
+      37734
+    ],
+    "afgewezen": [],
     "plus": [
-      170781
+      899785,
+      851751
     ],
     "plusAfgewezen": [
-      616588,
-      298090,
-      298086,
-      931175,
-      837824,
-      530525,
-      491908
-    ]
+      975629,
+      970169,
+      379674,
+      687627
+    ],
+    "zoekterm": "augurken zoetzuur",
+    "houdbaarheidDagen": 365,
+    "bederfelijk": false,
+    "notitie": "1 grote augurk ≈ 50 g (incl. aandeel nat)."
   },
   {
-    "id": "magere-kwark",
-    "naam": "Magere kwark",
+    "id": "avocado-stukjes",
+    "naam": "Avocadostukjes (diepvries)",
     "eenheid": "g",
-    "standaard": true,
+    "standaard": false,
+    "voorraadkast": false,
     "producten": [
-      458995,
-      387970,
-      429777
+      365661
     ],
-    "zoekterm": "magere kwark",
-    "houdbaarheidDagen": 21,
-    "verbruikPerWeek": 1000,
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [],
+    "zoekterm": "avocado stukjes",
+    "houdbaarheidDagen": 180,
+    "bederfelijk": false
+  },
+  {
+    "id": "basilicum-vers",
+    "naam": "Verse basilicum (bakje)",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": false,
+    "producten": [
+      611642
+    ],
     "afgewezen": [
-      387974,
-      474981,
-      387972,
-      555453
-    ]
-  },
-  {
-    "id": "kattenbakvulling",
-    "naam": "Kattenbakvulling",
-    "eenheid": "ml",
-    "standaard": true,
-    "producten": [
-      601542
+      577132,
+      605149,
+      217337,
+      604919,
+      572077,
+      572085,
+      200649,
+      571244
     ],
-    "zoekterm": "kattenbakvulling",
-    "houdbaarheidDagen": 730,
-    "verbruikPerWeek": 6000,
+    "plus": [],
     "plusAfgewezen": [
-      535410,
-      441726,
-      375253,
-      342361
-    ]
-  },
-  {
-    "id": "tortilla-wraps",
-    "naam": "Tortilla wraps volkoren large",
-    "eenheid": "g",
-    "standaard": true,
-    "producten": [
-      453733
+      246105,
+      474181,
+      445909,
+      832006,
+      276513,
+      486119,
+      369176,
+      851100,
+      978934
     ],
-    "zoekterm": "tortilla wraps volkoren large",
-    "houdbaarheidDagen": 30,
-    "verbruikPerWeek": 370,
-    "afgewezen": [
-      425972,
-      496270,
-      437570,
-      417525,
-      415004,
-      415005,
-      425974,
-      417518,
-      415001
-    ],
-    "plusAfgewezen": [
-      553894,
-      632227,
-      263084
-    ],
-    "plus": [
-      908073,
-      451251
-    ]
-  },
-  {
-    "id": "gerookte-zalm",
-    "naam": "Gerookte zalm",
-    "eenheid": "g",
-    "standaard": true,
-    "producten": [
-      47285,
-      470617,
-      130191,
-      481414,
-      211064,
-      516979,
-      561825,
-      185801
-    ],
-    "zoekterm": "gerookte zalm",
-    "houdbaarheidDagen": 14,
-    "bederfelijk": true,
-    "verbruikPerWeek": 200,
-    "afgewezen": [
-      168829,
-      55671,
-      601221
-    ],
-    "plusAfgewezen": [
-      223895
-    ]
-  },
-  {
-    "id": "rucola",
-    "naam": "Rucola",
-    "eenheid": "g",
-    "standaard": true,
-    "producten": [
-      111767
-    ],
-    "zoekterm": "rucola",
+    "zoekterm": "basilicum",
     "houdbaarheidDagen": 5,
     "bederfelijk": true,
-    "verbruikPerWeek": 85,
-    "plus": [
-      504848
+    "notitie": "1 blaadje ≈ 0,5 g."
+  },
+  {
+    "id": "bloemkool-pizzabodem",
+    "naam": "Bloemkool pizzabodem",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": false,
+    "producten": [
+      386308
     ],
+    "afgewezen": [],
+    "plus": [],
     "plusAfgewezen": [
-      260988
-    ]
-  },
-  {
-    "id": "houdbare-magere-melk",
-    "naam": "Houdbare magere melk",
-    "eenheid": "ml",
-    "standaard": true,
-    "producten": [
-      450536
+      671666,
+      725660,
+      648169,
+      648181,
+      245781,
+      114209,
+      664003,
+      459235,
+      523505,
+      648185,
+      245767
     ],
-    "zoekterm": "houdbare magere melk",
-    "houdbaarheidDagen": 150,
-    "verbruikPerWeek": 2000
+    "zoekterm": "bloemkoolbodem pizza",
+    "houdbaarheidDagen": 10,
+    "bederfelijk": false
   },
   {
-    "id": "houdbare-halfvolle-melk",
-    "naam": "Houdbare halfvolle melk",
-    "eenheid": "ml",
-    "standaard": true,
+    "id": "boemboe-gele-curry",
+    "naam": "Boemboe gele curry",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": false,
     "producten": [
-      450534
+      581524
     ],
-    "zoekterm": "houdbare halfvolle melk",
-    "houdbaarheidDagen": 150,
-    "verbruikPerWeek": 2000
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [
+      564379,
+      576090,
+      943463,
+      113909,
+      943465,
+      406103,
+      279279
+    ],
+    "zoekterm": "boemboe gele curry",
+    "houdbaarheidDagen": 180,
+    "bederfelijk": false
   },
   {
-    "id": "zuivelspread-light",
-    "naam": "Zuivelspread light",
+    "id": "bosui",
+    "naam": "Bosui",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": false,
+    "producten": [
+      169813
+    ],
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [
+      114119
+    ],
+    "zoekterm": "bosui",
+    "houdbaarheidDagen": 5,
+    "bederfelijk": true
+  },
+  {
+    "id": "burrata",
+    "naam": "Burrata",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": false,
+    "producten": [
+      560692
+    ],
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [],
+    "zoekterm": "burrata",
+    "houdbaarheidDagen": 7,
+    "bederfelijk": true
+  },
+  {
+    "id": "chili-olie",
+    "naam": "Crispy chili-olie",
     "eenheid": "g",
     "standaard": true,
+    "voorraadkast": false,
     "producten": [
-      506229
+      591782
     ],
-    "zoekterm": "zuivelspread",
-    "houdbaarheidDagen": 45,
-    "verbruikPerWeek": 200
+    "afgewezen": [],
+    "plus": [
+      594837
+    ],
+    "plusAfgewezen": [],
+    "zoekterm": "chilli oil",
+    "houdbaarheidDagen": 365,
+    "bederfelijk": false,
+    "verbruikPerWeek": 190
+  },
+  {
+    "id": "courgette",
+    "naam": "Courgette",
+    "eenheid": "stuk",
+    "standaard": false,
+    "voorraadkast": false,
+    "producten": [
+      4164
+    ],
+    "afgewezen": [
+      611652,
+      517577
+    ],
+    "plus": [
+      114068
+    ],
+    "plusAfgewezen": [
+      349573,
+      435347,
+      351607,
+      813206,
+      907032
+    ],
+    "zoekterm": "courgette",
+    "houdbaarheidDagen": 7,
+    "bederfelijk": true
   },
   {
     "id": "diepvries-banaan",
     "naam": "Diepvries banaan (plakjes)",
     "eenheid": "g",
     "standaard": true,
+    "voorraadkast": false,
     "producten": [
       582336
     ],
-    "zoekterm": "banaan plakjes",
-    "houdbaarheidDagen": 270,
-    "verbruikPerWeek": 1000,
+    "afgewezen": [],
+    "plus": [],
     "plusAfgewezen": [
       113651,
       687627,
@@ -217,22 +286,24 @@
       507461,
       109906,
       587976
-    ]
+    ],
+    "zoekterm": "banaan plakjes",
+    "houdbaarheidDagen": 270,
+    "bederfelijk": false,
+    "verbruikPerWeek": 1000
   },
   {
     "id": "diepvries-blauwe-bessen",
     "naam": "Diepvries blauwe bessen",
     "eenheid": "g",
     "standaard": true,
+    "voorraadkast": false,
     "producten": [
       376521
     ],
-    "zoekterm": "blauwe bessen",
-    "houdbaarheidDagen": 270,
-    "notitie": "Alleen diepvries als vervanger, geen verse bessen.",
-    "verbruikPerWeek": 1000,
     "afgewezen": [
-      143235
+      143235,
+      177754
     ],
     "plus": [
       244601
@@ -240,34 +311,671 @@
     "plusAfgewezen": [
       479543,
       768770
-    ]
+    ],
+    "zoekterm": "blauwe bessen",
+    "houdbaarheidDagen": 270,
+    "bederfelijk": false,
+    "verbruikPerWeek": 1000,
+    "notitie": "Alleen diepvries als vervanger, geen verse bessen."
   },
   {
-    "id": "chili-olie",
-    "naam": "Crispy chili-olie",
+    "id": "doperwten-diepvries",
+    "naam": "Doperwten fijn (diepvries)",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": false,
+    "producten": [
+      788
+    ],
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [
+      380594,
+      491692,
+      812632
+    ],
+    "zoekterm": "tuinerwten fijn",
+    "houdbaarheidDagen": 270,
+    "bederfelijk": false
+  },
+  {
+    "id": "eieren",
+    "naam": "Scharreleieren M",
+    "eenheid": "stuk",
+    "standaard": true,
+    "voorraadkast": false,
+    "producten": [
+      130273,
+      418209
+    ],
+    "afgewezen": [],
+    "plus": [
+      361094
+    ],
+    "plusAfgewezen": [
+      929580,
+      173283,
+      517374
+    ],
+    "zoekterm": "eieren",
+    "houdbaarheidDagen": 21,
+    "bederfelijk": false,
+    "verbruikPerWeek": 20
+  },
+  {
+    "id": "eiwitrijk-flatbread",
+    "naam": "Eiwitrijke flatbreads",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": false,
+    "producten": [
+      600702
+    ],
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [
+      212199,
+      212197,
+      868631,
+      810765,
+      868627,
+      952156,
+      794666,
+      794668
+    ],
+    "zoekterm": "eiwitrijk flatbread",
+    "houdbaarheidDagen": 5,
+    "bederfelijk": true
+  },
+  {
+    "id": "gember-gehakt",
+    "naam": "Gehakte gember (pot)",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": true,
+    "producten": [
+      122322
+    ],
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [],
+    "zoekterm": "gehakte gember",
+    "houdbaarheidDagen": 180,
+    "bederfelijk": false
+  },
+  {
+    "id": "geraspte-kaas-mild",
+    "naam": "Jonge kaas 48+ (stuk, zelf raspen)",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": false,
+    "producten": [
+      447758
+    ],
+    "afgewezen": [
+      140101,
+      560688,
+      486701,
+      447742,
+      486696
+    ],
+    "plus": [],
+    "plusAfgewezen": [
+      681995,
+      918410,
+      918424,
+      831582,
+      740095,
+      265316,
+      709462,
+      286183,
+      681001,
+      369027,
+      482943,
+      692629
+    ],
+    "zoekterm": "jong 48+ stuk",
+    "houdbaarheidDagen": 28,
+    "bederfelijk": false,
+    "notitie": "Gebruikers raspen zelf en willen een blok van ongeveer 1 kg; kleinere stukken zijn afgewezen om de maat, niet om het product."
+  },
+  {
+    "id": "gerookte-zalm",
+    "naam": "Gerookte zalm",
     "eenheid": "g",
     "standaard": true,
+    "voorraadkast": false,
     "producten": [
-      591782
+      47285,
+      470617,
+      130191,
+      481414,
+      211064,
+      516979,
+      561825,
+      185801,
+      628376
     ],
-    "zoekterm": "chilli oil",
-    "houdbaarheidDagen": 365,
-    "verbruikPerWeek": 190,
+    "afgewezen": [
+      168829,
+      55671,
+      601221,
+      602171,
+      604898
+    ],
+    "plus": [],
+    "plusAfgewezen": [
+      223895
+    ],
+    "zoekterm": "gerookte zalm",
+    "houdbaarheidDagen": 14,
+    "bederfelijk": true,
+    "verbruikPerWeek": 200
+  },
+  {
+    "id": "gorgonzola",
+    "naam": "Gorgonzola",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": false,
+    "producten": [
+      567317
+    ],
+    "afgewezen": [
+      597763
+    ],
+    "plus": [],
+    "plusAfgewezen": [],
+    "zoekterm": "gorgonzola",
+    "houdbaarheidDagen": 28,
+    "bederfelijk": true
+  },
+  {
+    "id": "griekse-yoghurt",
+    "naam": "Griekse yoghurt 2%",
+    "eenheid": "g",
+    "standaard": true,
+    "voorraadkast": false,
+    "producten": [
+      407959,
+      498204
+    ],
+    "afgewezen": [
+      469187,
+      141799
+    ],
+    "plus": [],
+    "plusAfgewezen": [
+      527499
+    ],
+    "zoekterm": "griekse yoghurt",
+    "houdbaarheidDagen": 21,
+    "bederfelijk": false,
+    "verbruikPerWeek": 1000
+  },
+  {
+    "id": "griekse-yoghurt-0",
+    "naam": "Yoghurt Griekse stijl 0% vet",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": false,
+    "producten": [
+      228639
+    ],
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [],
+    "zoekterm": "yoghurt griekse stijl 0%",
+    "houdbaarheidDagen": 14,
+    "bederfelijk": true
+  },
+  {
+    "id": "groene-pesto",
+    "naam": "Groene pesto",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": false,
+    "producten": [
+      170655,
+      217297
+    ],
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [],
+    "zoekterm": "groene pesto",
+    "houdbaarheidDagen": 60,
+    "bederfelijk": true,
+    "notitie": "Na openen ±1 week houdbaar."
+  },
+  {
+    "id": "groentebouillon",
+    "naam": "Groentebouillon (blokjes)",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": true,
+    "producten": [
+      492034
+    ],
+    "afgewezen": [],
     "plus": [
-      594837
-    ]
+      272772,
+      471953,
+      976807,
+      797827
+    ],
+    "plusAfgewezen": [
+      710272,
+      359052
+    ],
+    "zoekterm": "bouillon groente",
+    "houdbaarheidDagen": 365,
+    "bederfelijk": false
+  },
+  {
+    "id": "gyoza-vegan",
+    "naam": "Vegan gyoza (diepvries)",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": false,
+    "producten": [
+      565212
+    ],
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [
+      965582,
+      898358,
+      957334,
+      375211,
+      593964,
+      594033,
+      466802,
+      593958,
+      678509,
+      641440,
+      835826
+    ],
+    "zoekterm": "bibigo gyoza vegan",
+    "houdbaarheidDagen": 180,
+    "bederfelijk": false
+  },
+  {
+    "id": "hamburgerbroodjes",
+    "naam": "Luxe hamburgerbroodjes",
+    "eenheid": "stuk",
+    "standaard": false,
+    "voorraadkast": false,
+    "producten": [
+      478210
+    ],
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [
+      862259,
+      489202,
+      572469,
+      796764,
+      194524,
+      242096,
+      298346,
+      177797,
+      347174,
+      232634
+    ],
+    "zoekterm": "luxe hamburger broodjes",
+    "houdbaarheidDagen": 5,
+    "bederfelijk": true
+  },
+  {
+    "id": "havermout",
+    "naam": "Volkoren havermout",
+    "eenheid": "g",
+    "standaard": true,
+    "voorraadkast": false,
+    "producten": [
+      569985
+    ],
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [],
+    "zoekterm": "havermout",
+    "houdbaarheidDagen": 300,
+    "bederfelijk": false,
+    "verbruikPerWeek": 1000
+  },
+  {
+    "id": "honing",
+    "naam": "Honing",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": true,
+    "producten": [
+      563730,
+      479788
+    ],
+    "afgewezen": [
+      171171,
+      629236,
+      128873,
+      418196,
+      141799,
+      604912,
+      606672,
+      457589,
+      457591,
+      429247,
+      606838,
+      161501,
+      161503,
+      460875,
+      460888,
+      549901,
+      589367
+    ],
+    "plus": [],
+    "plusAfgewezen": [],
+    "zoekterm": "honing",
+    "houdbaarheidDagen": 730,
+    "bederfelijk": false
+  },
+  {
+    "id": "houdbare-halfvolle-melk",
+    "naam": "Houdbare halfvolle melk",
+    "eenheid": "ml",
+    "standaard": true,
+    "voorraadkast": false,
+    "producten": [
+      450534
+    ],
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [],
+    "zoekterm": "houdbare halfvolle melk",
+    "houdbaarheidDagen": 150,
+    "bederfelijk": false,
+    "verbruikPerWeek": 2000
+  },
+  {
+    "id": "houdbare-magere-melk",
+    "naam": "Houdbare magere melk",
+    "eenheid": "ml",
+    "standaard": true,
+    "voorraadkast": false,
+    "producten": [
+      450536
+    ],
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [],
+    "zoekterm": "houdbare magere melk",
+    "houdbaarheidDagen": 150,
+    "bederfelijk": false,
+    "verbruikPerWeek": 2000
+  },
+  {
+    "id": "ijsbergsla-gesneden",
+    "naam": "Fijngesneden ijsbergsla",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": false,
+    "producten": [
+      193247
+    ],
+    "afgewezen": [],
+    "plus": [
+      561123,
+      205183
+    ],
+    "plusAfgewezen": [
+      683886,
+      346400,
+      273724,
+      416275,
+      416285,
+      208119
+    ],
+    "zoekterm": "ijsbergsla fijngesneden",
+    "houdbaarheidDagen": 4,
+    "bederfelijk": true
+  },
+  {
+    "id": "kattenbakvulling",
+    "naam": "Kattenbakvulling",
+    "eenheid": "ml",
+    "standaard": true,
+    "voorraadkast": false,
+    "producten": [
+      601542
+    ],
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [
+      535410,
+      441726,
+      375253,
+      342361
+    ],
+    "zoekterm": "kattenbakvulling",
+    "houdbaarheidDagen": 730,
+    "bederfelijk": false,
+    "verbruikPerWeek": 6000
+  },
+  {
+    "id": "ketchup",
+    "naam": "Tomatenketchup",
+    "eenheid": "ml",
+    "standaard": false,
+    "voorraadkast": true,
+    "producten": [
+      403602
+    ],
+    "afgewezen": [],
+    "plus": [
+      942710,
+      942715
+    ],
+    "plusAfgewezen": [
+      196251
+    ],
+    "zoekterm": "tomaten ketchup",
+    "houdbaarheidDagen": 180,
+    "bederfelijk": false
+  },
+  {
+    "id": "ketjap-manis",
+    "naam": "Ketjap manis",
+    "eenheid": "ml",
+    "standaard": false,
+    "voorraadkast": true,
+    "producten": [
+      388293,
+      167782
+    ],
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [],
+    "zoekterm": "ketjap manis",
+    "houdbaarheidDagen": 365,
+    "bederfelijk": false
+  },
+  {
+    "id": "knoflook-gehakt",
+    "naam": "Gehakte knoflook (pot)",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": true,
+    "producten": [
+      122302
+    ],
+    "afgewezen": [],
+    "plus": [
+      622059
+    ],
+    "plusAfgewezen": [],
+    "zoekterm": "gehakte knoflook",
+    "houdbaarheidDagen": 180,
+    "bederfelijk": false
+  },
+  {
+    "id": "kokosmelk-light",
+    "naam": "Kokosmelk light",
+    "eenheid": "ml",
+    "standaard": false,
+    "voorraadkast": false,
+    "producten": [
+      592089,
+      621697,
+      553394
+    ],
+    "afgewezen": [],
+    "plus": [
+      717983
+    ],
+    "plusAfgewezen": [
+      388267,
+      145701,
+      579010,
+      276573
+    ],
+    "zoekterm": "kokosmelk light",
+    "houdbaarheidDagen": 300,
+    "bederfelijk": false
+  },
+  {
+    "id": "komkommer",
+    "naam": "Komkommer",
+    "eenheid": "stuk",
+    "standaard": true,
+    "voorraadkast": false,
+    "producten": [
+      54074
+    ],
+    "afgewezen": [
+      197384,
+      610093,
+      610095
+    ],
+    "plus": [],
+    "plusAfgewezen": [
+      308208,
+      308210,
+      517766,
+      289042,
+      746796,
+      246431,
+      207538,
+      387225
+    ],
+    "zoekterm": "komkommer",
+    "houdbaarheidDagen": 7,
+    "bederfelijk": true,
+    "verbruikPerWeek": 2
+  },
+  {
+    "id": "koolmix",
+    "naam": "Koolmix",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": false,
+    "producten": [
+      572142
+    ],
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [],
+    "zoekterm": "koolmix",
+    "houdbaarheidDagen": 4,
+    "bederfelijk": true
+  },
+  {
+    "id": "koriander-vers",
+    "naam": "Verse koriander (bakje)",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": false,
+    "producten": [
+      238968
+    ],
+    "afgewezen": [
+      197964,
+      602231
+    ],
+    "plus": [
+      613184
+    ],
+    "plusAfgewezen": [
+      132619,
+      714334,
+      836830,
+      625161,
+      215277,
+      978709
+    ],
+    "zoekterm": "koriander",
+    "houdbaarheidDagen": 5,
+    "bederfelijk": true
+  },
+  {
+    "id": "magere-kwark",
+    "naam": "Magere kwark",
+    "eenheid": "g",
+    "standaard": true,
+    "voorraadkast": false,
+    "producten": [
+      458995,
+      387970,
+      429777
+    ],
+    "afgewezen": [
+      387974,
+      474981,
+      387972,
+      555453
+    ],
+    "plus": [],
+    "plusAfgewezen": [],
+    "zoekterm": "magere kwark",
+    "houdbaarheidDagen": 21,
+    "bederfelijk": false,
+    "verbruikPerWeek": 1000
+  },
+  {
+    "id": "mango-diepvries",
+    "naam": "Mangostukjes (diepvries)",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": false,
+    "producten": [
+      445512
+    ],
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [
+      852877,
+      445886,
+      706553,
+      943561,
+      510449,
+      620788,
+      927363,
+      599442,
+      703391
+    ],
+    "zoekterm": "mangostukjes",
+    "houdbaarheidDagen": 270,
+    "bederfelijk": false
   },
   {
     "id": "nakd-appel-kaneel",
     "naam": "Nakd. reep appel & kaneel",
     "eenheid": "stuk",
     "standaard": true,
+    "voorraadkast": false,
     "producten": [
       589071
     ],
-    "zoekterm": "nakd apple cinnamon",
-    "houdbaarheidDagen": 180,
-    "verbruikPerWeek": 3,
+    "afgewezen": [],
+    "plus": [],
     "plusAfgewezen": [
       136641,
       187142,
@@ -278,119 +986,84 @@
       206938,
       203051,
       566558
-    ]
+    ],
+    "zoekterm": "nakd apple cinnamon",
+    "houdbaarheidDagen": 180,
+    "bederfelijk": false,
+    "verbruikPerWeek": 3
   },
   {
     "id": "nakd-blueberry-muffin",
     "naam": "Nakd. reep blueberry muffin",
     "eenheid": "stuk",
     "standaard": true,
+    "voorraadkast": false,
     "producten": [
       439266
     ],
-    "zoekterm": "nakd blueberry",
-    "houdbaarheidDagen": 180,
-    "verbruikPerWeek": 4,
+    "afgewezen": [],
     "plus": [
       298003
-    ]
+    ],
+    "plusAfgewezen": [],
+    "zoekterm": "nakd blueberry",
+    "houdbaarheidDagen": 180,
+    "bederfelijk": false,
+    "verbruikPerWeek": 4
   },
   {
-    "id": "wasmiddel-zwart",
-    "naam": "Wasmiddel zwart & donker",
-    "eenheid": "stuk",
-    "standaard": true,
+    "id": "olijfolie",
+    "naam": "Olijfolie (traditioneel)",
+    "eenheid": "ml",
+    "standaard": false,
+    "voorraadkast": true,
     "producten": [
-      570820,
-      220558
+      58055,
+      48896
     ],
-    "zoekterm": "wasmiddel zwart",
-    "houdbaarheidDagen": 730,
-    "notitie": "Eenheid = wasbeurt.",
-    "verbruikPerWeek": 5.6,
-    "plus": [
-      373652,
-      183926,
-      791315,
-      183928,
-      966455
-    ]
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [],
+    "zoekterm": "olijfolie traditioneel",
+    "houdbaarheidDagen": 540,
+    "bederfelijk": false
   },
   {
-    "id": "wasmiddel-kleur",
-    "naam": "Wasmiddel kleur",
-    "eenheid": "stuk",
-    "standaard": true,
+    "id": "paprikapoeder",
+    "naam": "Paprikapoeder mild",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": true,
     "producten": [
-      594568,
-      220557,
-      196782
+      197977
     ],
-    "zoekterm": "wasmiddel kleur",
-    "houdbaarheidDagen": 730,
-    "notitie": "Eenheid = wasbeurt.",
-    "verbruikPerWeek": 5.6,
-    "afgewezen": [
-      505220,
-      381434
-    ],
-    "plus": [
-      494362,
-      163188,
-      163192,
-      163096,
-      228535,
-      622032,
-      962369,
-      244668
-    ],
+    "afgewezen": [],
+    "plus": [],
     "plusAfgewezen": [
-      622028,
-      918953
-    ]
-  },
-  {
-    "id": "wasmiddel-wit",
-    "naam": "Wasmiddel wit",
-    "eenheid": "stuk",
-    "standaard": true,
-    "producten": [
-      594570,
-      220556,
-      232035
+      560632,
+      923736,
+      560638,
+      633767,
+      155635,
+      455440,
+      249444,
+      798015,
+      910268
     ],
-    "zoekterm": "wasmiddel wit",
-    "houdbaarheidDagen": 730,
-    "notitie": "Eenheid = wasbeurt.",
-    "verbruikPerWeek": 5.6,
-    "afgewezen": [
-      505220,
-      505203,
-      381435
-    ],
-    "plus": [
-      617258,
-      815450,
-      593175,
-      290277
-    ],
-    "plusAfgewezen": [
-      752394,
-      290261
-    ]
+    "zoekterm": "paprika mild gemalen",
+    "houdbaarheidDagen": 365,
+    "bederfelijk": false
   },
   {
     "id": "pindakaas",
     "naam": "Pindakaas 100% met stukjes",
     "eenheid": "g",
     "standaard": true,
+    "voorraadkast": false,
     "producten": [
       503358,
       474399
     ],
-    "zoekterm": "pindakaas",
-    "houdbaarheidDagen": 270,
-    "verbruikPerWeek": 1000,
     "afgewezen": [
       616420,
       3579,
@@ -408,286 +1081,23 @@
       288751,
       445868,
       288743
-    ]
-  },
-  {
-    "id": "havermout",
-    "naam": "Volkoren havermout",
-    "eenheid": "g",
-    "standaard": true,
-    "producten": [
-      569985
     ],
-    "zoekterm": "havermout",
-    "houdbaarheidDagen": 300,
-    "verbruikPerWeek": 1000
-  },
-  {
-    "id": "walnoten",
-    "naam": "Walnoten (ongebrand)",
-    "eenheid": "g",
-    "standaard": true,
-    "producten": [
-      460465,
-      559293
-    ],
-    "zoekterm": "walnoten",
-    "houdbaarheidDagen": 150,
-    "verbruikPerWeek": 500,
-    "plusAfgewezen": [
-      196316,
-      136462,
-      673793
-    ]
-  },
-  {
-    "id": "eieren",
-    "naam": "Scharreleieren M",
-    "eenheid": "stuk",
-    "standaard": true,
-    "producten": [
-      130273,
-      418209
-    ],
-    "zoekterm": "eieren",
-    "houdbaarheidDagen": 21,
-    "verbruikPerWeek": 20,
-    "plus": [
-      361094
-    ],
-    "plusAfgewezen": [
-      929580,
-      173283,
-      517374
-    ]
-  },
-  {
-    "id": "protein-mousse-chocolade",
-    "naam": "Protein mousse chocolade",
-    "eenheid": "g",
-    "standaard": true,
-    "producten": [
-      556294,
-      585900
-    ],
-    "zoekterm": "protein mousse",
-    "houdbaarheidDagen": 21,
-    "verbruikPerWeek": 2000,
-    "afgewezen": [
-      585901
-    ],
-    "notitie": "10 bakjes per week (2 per dag, 5 dagen)."
-  },
-  {
-    "id": "griekse-yoghurt",
-    "naam": "Griekse yoghurt 2%",
-    "eenheid": "g",
-    "standaard": true,
-    "producten": [
-      407959,
-      498204
-    ],
-    "zoekterm": "griekse yoghurt",
-    "houdbaarheidDagen": 21,
-    "verbruikPerWeek": 1000,
-    "afgewezen": [
-      469187,
-      141799
-    ],
-    "plusAfgewezen": [
-      527499
-    ]
-  },
-  {
-    "id": "komkommer",
-    "naam": "Komkommer",
-    "eenheid": "stuk",
-    "standaard": true,
-    "producten": [
-      54074
-    ],
-    "zoekterm": "komkommer",
-    "houdbaarheidDagen": 7,
-    "bederfelijk": true,
-    "verbruikPerWeek": 2,
-    "afgewezen": [
-      197384,
-      610093
-    ],
-    "plusAfgewezen": [
-      308208,
-      308210,
-      517766,
-      289042,
-      746796,
-      246431,
-      207538,
-      387225
-    ]
-  },
-  {
-    "id": "bloemkool-pizzabodem",
-    "naam": "Bloemkool pizzabodem",
-    "eenheid": "g",
-    "producten": [
-      386308
-    ],
-    "zoekterm": "bloemkoolbodem pizza",
-    "houdbaarheidDagen": 10,
-    "plusAfgewezen": [
-      671666,
-      725660,
-      648169,
-      648181,
-      245781,
-      114209,
-      664003,
-      459235,
-      523505,
-      648185,
-      245767
-    ]
-  },
-  {
-    "id": "gorgonzola",
-    "naam": "Gorgonzola",
-    "eenheid": "g",
-    "producten": [
-      567317
-    ],
-    "zoekterm": "gorgonzola",
-    "houdbaarheidDagen": 28,
-    "bederfelijk": true
-  },
-  {
-    "id": "courgette",
-    "naam": "Courgette",
-    "eenheid": "stuk",
-    "producten": [
-      4164
-    ],
-    "zoekterm": "courgette",
-    "houdbaarheidDagen": 7,
-    "bederfelijk": true,
-    "plus": [
-      114068
-    ],
-    "plusAfgewezen": [
-      349573,
-      435347,
-      351607,
-      813206,
-      907032
-    ]
-  },
-  {
-    "id": "basilicum-vers",
-    "naam": "Verse basilicum (bakje)",
-    "eenheid": "g",
-    "producten": [
-      611642
-    ],
-    "zoekterm": "basilicum",
-    "houdbaarheidDagen": 5,
-    "bederfelijk": true,
-    "notitie": "1 blaadje ≈ 0,5 g.",
-    "plusAfgewezen": [
-      246105,
-      474181,
-      445909,
-      832006,
-      276513,
-      486119,
-      369176,
-      851100
-    ]
-  },
-  {
-    "id": "groene-pesto",
-    "naam": "Groene pesto",
-    "eenheid": "g",
-    "producten": [
-      170655
-    ],
-    "zoekterm": "groene pesto",
-    "houdbaarheidDagen": 60,
-    "bederfelijk": true,
-    "notitie": "Na openen ±1 week houdbaar."
-  },
-  {
-    "id": "doperwten-diepvries",
-    "naam": "Doperwten fijn (diepvries)",
-    "eenheid": "g",
-    "producten": [
-      788
-    ],
-    "zoekterm": "tuinerwten fijn",
+    "zoekterm": "pindakaas",
     "houdbaarheidDagen": 270,
-    "plusAfgewezen": [
-      380594,
-      491692,
-      812632
-    ]
-  },
-  {
-    "id": "burrata",
-    "naam": "Burrata",
-    "eenheid": "g",
-    "producten": [
-      560692
-    ],
-    "zoekterm": "burrata",
-    "houdbaarheidDagen": 7,
-    "bederfelijk": true
-  },
-  {
-    "id": "aubergine",
-    "naam": "Aubergine",
-    "eenheid": "stuk",
-    "producten": [
-      4180
-    ],
-    "zoekterm": "aubergine",
-    "houdbaarheidDagen": 7,
-    "bederfelijk": true
-  },
-  {
-    "id": "geraspte-kaas-mild",
-    "naam": "Geraspte kaas mild 45+",
-    "eenheid": "g",
-    "producten": [
-      140101,
-      560688
-    ],
-    "zoekterm": "geraspt mild 45+",
-    "houdbaarheidDagen": 21,
-    "plusAfgewezen": [
-      740095,
-      265316,
-      681001,
-      369027,
-      482943
-    ]
-  },
-  {
-    "id": "volkoren-penne",
-    "naam": "Volkoren penne",
-    "eenheid": "g",
-    "producten": [
-      58168
-    ],
-    "zoekterm": "volkoren penne",
-    "houdbaarheidDagen": 365
+    "bederfelijk": false,
+    "verbruikPerWeek": 1000
   },
   {
     "id": "pompoen-diepvries",
     "naam": "Pompoenstukjes (diepvries)",
     "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": false,
     "producten": [
       553673
     ],
-    "zoekterm": "pompoen stukjes",
-    "houdbaarheidDagen": 270,
+    "afgewezen": [],
+    "plus": [],
     "plusAfgewezen": [
       623406,
       195871,
@@ -695,408 +1105,185 @@
       371312,
       630317,
       233165
-    ]
-  },
-  {
-    "id": "zilvervliesrijst",
-    "naam": "Zilvervliesrijst",
-    "eenheid": "g",
-    "producten": [
-      162513
     ],
-    "zoekterm": "zilvervliesrijst",
-    "houdbaarheidDagen": 365
-  },
-  {
-    "id": "wasabi-mayo",
-    "naam": "Wasabi-mayo",
-    "eenheid": "ml",
-    "producten": [
-      494500
-    ],
-    "zoekterm": "wasabi mayo",
-    "houdbaarheidDagen": 180,
-    "voorraadkast": true,
-    "plus": [
-      513287
-    ]
-  },
-  {
-    "id": "avocado-stukjes",
-    "naam": "Avocadostukjes (diepvries)",
-    "eenheid": "g",
-    "producten": [
-      365661
-    ],
-    "zoekterm": "avocado stukjes",
-    "houdbaarheidDagen": 180
-  },
-  {
-    "id": "koriander-vers",
-    "naam": "Verse koriander (bakje)",
-    "eenheid": "g",
-    "producten": [
-      238968
-    ],
-    "zoekterm": "koriander",
-    "houdbaarheidDagen": 5,
-    "bederfelijk": true,
-    "plus": [
-      613184
-    ],
-    "plusAfgewezen": [
-      132619,
-      714334,
-      836830,
-      625161,
-      215277
-    ]
-  },
-  {
-    "id": "mango-diepvries",
-    "naam": "Mangostukjes (diepvries)",
-    "eenheid": "g",
-    "producten": [
-      445512
-    ],
-    "zoekterm": "mangostukjes",
+    "zoekterm": "pompoen stukjes",
     "houdbaarheidDagen": 270,
-    "plusAfgewezen": [
-      852877,
-      445886,
-      706553,
-      943561,
-      510449,
-      620788,
-      927363,
-      599442,
-      703391
-    ]
+    "bederfelijk": false
   },
   {
-    "id": "wilde-zalm-diepvries",
-    "naam": "Wilde zalmfilets (diepvries)",
+    "id": "protein-mousse-chocolade",
+    "naam": "Protein mousse chocolade",
     "eenheid": "g",
+    "standaard": true,
+    "voorraadkast": false,
     "producten": [
-      141565
+      556294,
+      585900
     ],
-    "zoekterm": "wilde zalmfilets",
-    "houdbaarheidDagen": 180,
-    "plus": [
-      220165
-    ]
+    "afgewezen": [
+      585901
+    ],
+    "plus": [],
+    "plusAfgewezen": [],
+    "zoekterm": "protein mousse",
+    "houdbaarheidDagen": 21,
+    "bederfelijk": false,
+    "verbruikPerWeek": 2000,
+    "notitie": "10 bakjes per week (2 per dag, 5 dagen)."
   },
   {
-    "id": "ketjap-manis",
-    "naam": "Ketjap manis",
-    "eenheid": "ml",
-    "producten": [
-      388293,
-      167782
-    ],
-    "zoekterm": "ketjap manis",
-    "houdbaarheidDagen": 365,
-    "voorraadkast": true
-  },
-  {
-    "id": "sojasaus",
-    "naam": "Sojasaus",
-    "eenheid": "ml",
-    "producten": [
-      496227
-    ],
-    "zoekterm": "sojasaus",
-    "houdbaarheidDagen": 365,
-    "voorraadkast": true
-  },
-  {
-    "id": "ketchup",
-    "naam": "Tomatenketchup",
-    "eenheid": "ml",
-    "producten": [
-      403602
-    ],
-    "zoekterm": "tomaten ketchup",
-    "houdbaarheidDagen": 180,
-    "voorraadkast": true,
-    "plus": [
-      942710,
-      942715
-    ],
-    "plusAfgewezen": [
-      196251
-    ]
-  },
-  {
-    "id": "paprikapoeder",
-    "naam": "Paprikapoeder mild",
-    "eenheid": "g",
-    "producten": [
-      197977
-    ],
-    "zoekterm": "paprika mild gemalen",
-    "houdbaarheidDagen": 365,
-    "voorraadkast": true,
-    "plusAfgewezen": [
-      560632,
-      923736,
-      560638,
-      633767,
-      155635,
-      455440,
-      249444,
-      798015,
-      910268
-    ]
-  },
-  {
-    "id": "knoflook-gehakt",
-    "naam": "Gehakte knoflook (pot)",
-    "eenheid": "g",
-    "producten": [
-      122302
-    ],
-    "zoekterm": "gehakte knoflook",
-    "houdbaarheidDagen": 180,
-    "voorraadkast": true,
-    "plus": [
-      622059
-    ]
-  },
-  {
-    "id": "gember-gehakt",
-    "naam": "Gehakte gember (pot)",
-    "eenheid": "g",
-    "producten": [
-      122322
-    ],
-    "zoekterm": "gehakte gember",
-    "houdbaarheidDagen": 180,
-    "voorraadkast": true
-  },
-  {
-    "id": "vega-crispy-burger",
-    "naam": "Plantaardige krokante kipschnitzel",
+    "id": "puntpaprika",
+    "naam": "Rode puntpaprika",
     "eenheid": "stuk",
+    "standaard": false,
+    "voorraadkast": false,
     "producten": [
-      563704,
-      397382,
-      563663
+      579310
     ],
-    "zoekterm": "plantaardige krokante kipschnitzel",
-    "houdbaarheidDagen": 10,
-    "plus": [
-      593958
-    ]
-  },
-  {
-    "id": "hamburgerbroodjes",
-    "naam": "Luxe hamburgerbroodjes",
-    "eenheid": "stuk",
-    "producten": [
-      478210
+    "afgewezen": [
+      123865
     ],
-    "zoekterm": "luxe hamburger broodjes",
-    "houdbaarheidDagen": 5,
+    "plus": [],
+    "plusAfgewezen": [
+      455440
+    ],
+    "zoekterm": "puntpaprika",
+    "houdbaarheidDagen": 7,
     "bederfelijk": true,
+    "notitie": "Altijd de zak van 500 g (±4 stuks), niet het pak met 2 stuks."
+  },
+  {
+    "id": "ramen-noedels",
+    "naam": "Verse ramen noedels",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": false,
+    "producten": [
+      591792
+    ],
+    "afgewezen": [],
+    "plus": [],
     "plusAfgewezen": [
-      862259,
-      489202,
-      572469,
-      796764,
-      194524,
-      242096,
-      298346,
-      177797,
-      347174,
-      232634
-    ]
-  },
-  {
-    "id": "aardappelkroketjes",
-    "naam": "Aardappelkroketjes (diepvries)",
-    "eenheid": "g",
-    "producten": [
-      772
+      223889,
+      223898
     ],
-    "zoekterm": "aardappelkroketjes",
-    "houdbaarheidDagen": 270
-  },
-  {
-    "id": "aardappelpartjes-knoflook-rozemarijn",
-    "naam": "Aardappelpartjes knoflook en rozemarijn (diepvries)",
-    "eenheid": "g",
-    "producten": [
-      150182
-    ],
-    "zoekterm": "aardappelpartjes knoflook rozemarijn",
-    "houdbaarheidDagen": 270,
-    "plusAfgewezen": [
-      901151,
-      939388,
-      564356,
-      792983,
-      792987
-    ],
-    "plus": [
-      900922
-    ]
-  },
-  {
-    "id": "veldsla",
-    "naam": "Veldsla",
-    "eenheid": "g",
-    "producten": [
-      67593
-    ],
-    "zoekterm": "veldsla",
-    "houdbaarheidDagen": 4,
-    "bederfelijk": true
-  },
-  {
-    "id": "witte-kaas",
-    "naam": "Witte kaas 40+",
-    "eenheid": "g",
-    "producten": [
-      462708
-    ],
-    "zoekterm": "witte kaas",
-    "houdbaarheidDagen": 30,
-    "bederfelijk": true
-  },
-  {
-    "id": "augurken",
-    "naam": "Augurken groot zoetzuur",
-    "eenheid": "g",
-    "producten": [
-      37734
-    ],
-    "zoekterm": "augurken zoetzuur",
-    "houdbaarheidDagen": 365,
-    "voorraadkast": true,
-    "notitie": "1 grote augurk ≈ 50 g (incl. aandeel nat).",
-    "plusAfgewezen": [
-      975629,
-      970169,
-      379674,
-      687627
-    ]
-  },
-  {
-    "id": "koolmix",
-    "naam": "Koolmix",
-    "eenheid": "g",
-    "producten": [
-      572142
-    ],
-    "zoekterm": "koolmix",
-    "houdbaarheidDagen": 4,
+    "zoekterm": "ramen noedels kant en klaar",
+    "houdbaarheidDagen": 21,
     "bederfelijk": true
   },
   {
     "id": "rijstazijn",
     "naam": "Rijstazijn",
     "eenheid": "ml",
+    "standaard": false,
+    "voorraadkast": true,
     "producten": [
       553418
     ],
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [],
     "zoekterm": "rijstazijn",
     "houdbaarheidDagen": 365,
-    "voorraadkast": true
+    "bederfelijk": false
   },
   {
-    "id": "puntpaprika",
-    "naam": "Rode puntpaprika",
-    "eenheid": "stuk",
-    "producten": [
-      579310
-    ],
-    "zoekterm": "puntpaprika",
-    "houdbaarheidDagen": 7,
-    "bederfelijk": true,
-    "notitie": "Altijd de zak van 500 g (±4 stuks), niet het pak met 2 stuks.",
-    "afgewezen": [
-      123865
-    ],
-    "plusAfgewezen": [
-      455440
-    ]
-  },
-  {
-    "id": "vega-shoarma",
-    "naam": "Plantaardige shoarma",
+    "id": "roomboter",
+    "naam": "Roomboter ongezouten",
     "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": true,
     "producten": [
-      563706,
-      564794,
-      502068
+      514748,
+      429615,
+      548039
     ],
-    "zoekterm": "terra plantaardige shoarma",
-    "houdbaarheidDagen": 14,
-    "plusAfgewezen": [
-      459235,
-      432363,
-      288439,
-      289172,
-      432361
-    ]
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [],
+    "zoekterm": "roomboter ongezouten",
+    "houdbaarheidDagen": 60,
+    "bederfelijk": false
   },
   {
-    "id": "ijsbergsla-gesneden",
-    "naam": "Fijngesneden ijsbergsla",
+    "id": "rucola",
+    "naam": "Rucola",
     "eenheid": "g",
+    "standaard": true,
+    "voorraadkast": false,
     "producten": [
-      193247
+      111767
     ],
-    "zoekterm": "ijsbergsla fijngesneden",
-    "houdbaarheidDagen": 4,
-    "bederfelijk": true,
+    "afgewezen": [],
     "plus": [
-      561123,
-      205183
+      504848
     ],
     "plusAfgewezen": [
-      683886,
-      346400,
-      273724,
-      416275,
-      416285,
-      208119
-    ]
+      260988
+    ],
+    "zoekterm": "rucola",
+    "houdbaarheidDagen": 5,
+    "bederfelijk": true,
+    "verbruikPerWeek": 85
   },
   {
-    "id": "honing",
-    "naam": "Honing",
+    "id": "snoeptomaten",
+    "naam": "Snoeptomaten",
     "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": false,
     "producten": [
-      563730,
-      479788
+      465601,
+      471641
     ],
-    "zoekterm": "honing",
-    "houdbaarheidDagen": 730,
-    "voorraadkast": true
-  },
-  {
-    "id": "griekse-yoghurt-0",
-    "naam": "Yoghurt Griekse stijl 0% vet",
-    "eenheid": "g",
-    "producten": [
-      228639
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [
+      923778,
+      731366,
+      444994,
+      684712,
+      787705,
+      787715
     ],
-    "zoekterm": "yoghurt griekse stijl 0%",
-    "houdbaarheidDagen": 14,
+    "zoekterm": "snoepgroente tomaat",
+    "houdbaarheidDagen": 7,
     "bederfelijk": true
+  },
+  {
+    "id": "sojasaus",
+    "naam": "Sojasaus",
+    "eenheid": "ml",
+    "standaard": false,
+    "voorraadkast": true,
+    "producten": [
+      496227
+    ],
+    "afgewezen": [],
+    "plus": [
+      582340
+    ],
+    "plusAfgewezen": [],
+    "zoekterm": "sojasaus",
+    "houdbaarheidDagen": 365,
+    "bederfelijk": false
   },
   {
     "id": "sweet-chilisaus",
     "naam": "Sweet chilisaus",
     "eenheid": "ml",
+    "standaard": false,
+    "voorraadkast": true,
     "producten": [
       388182
     ],
-    "zoekterm": "sweet chili",
-    "houdbaarheidDagen": 365,
-    "voorraadkast": true,
+    "afgewezen": [
+      620813,
+      550278,
+      562283,
+      626228
+    ],
+    "plus": [],
     "plusAfgewezen": [
       151316,
       681911,
@@ -1106,56 +1293,363 @@
       398622,
       195801,
       713661
-    ]
+    ],
+    "zoekterm": "sweet chili",
+    "houdbaarheidDagen": 365,
+    "bederfelijk": false
   },
   {
-    "id": "eiwitrijk-flatbread",
-    "naam": "Eiwitrijke flatbreads",
+    "id": "tortilla-wraps",
+    "naam": "Tortilla wraps volkoren large",
     "eenheid": "g",
+    "standaard": true,
+    "voorraadkast": false,
     "producten": [
-      600702
+      453733
     ],
-    "zoekterm": "eiwitrijk flatbread",
-    "houdbaarheidDagen": 5,
-    "bederfelijk": true,
+    "afgewezen": [
+      425972,
+      496270,
+      437570,
+      417525,
+      415004,
+      415005,
+      425974,
+      417518,
+      415001
+    ],
+    "plus": [
+      908073,
+      451251,
+      908077
+    ],
     "plusAfgewezen": [
-      212199,
-      212197,
-      868631,
-      810765,
-      868627,
-      952156,
-      794666,
-      794668
-    ]
+      553894,
+      632227,
+      263084
+    ],
+    "zoekterm": "tortilla wraps volkoren large",
+    "houdbaarheidDagen": 30,
+    "bederfelijk": false,
+    "verbruikPerWeek": 370
   },
   {
-    "id": "ramen-noedels",
-    "naam": "Verse ramen noedels",
-    "eenheid": "g",
+    "id": "vega-crispy-burger",
+    "naam": "Plantaardige krokante kipschnitzel",
+    "eenheid": "stuk",
+    "standaard": false,
+    "voorraadkast": false,
     "producten": [
-      591792
+      563704,
+      397382,
+      563663
     ],
-    "zoekterm": "ramen noedels kant en klaar",
-    "houdbaarheidDagen": 21,
-    "bederfelijk": true,
+    "afgewezen": [],
+    "plus": [
+      593958
+    ],
+    "plusAfgewezen": [],
+    "zoekterm": "plantaardige krokante kipschnitzel",
+    "houdbaarheidDagen": 10,
+    "bederfelijk": false
+  },
+  {
+    "id": "vega-shoarma",
+    "naam": "Plantaardige shoarma",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": false,
+    "producten": [
+      563706,
+      564794,
+      502068
+    ],
+    "afgewezen": [],
+    "plus": [],
     "plusAfgewezen": [
-      223889,
-      223898
-    ]
+      459235,
+      432363,
+      288439,
+      289172,
+      432361
+    ],
+    "zoekterm": "terra plantaardige shoarma",
+    "houdbaarheidDagen": 14,
+    "bederfelijk": false
+  },
+  {
+    "id": "veldsla",
+    "naam": "Veldsla",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": false,
+    "producten": [
+      67593
+    ],
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [],
+    "zoekterm": "veldsla",
+    "houdbaarheidDagen": 4,
+    "bederfelijk": true
+  },
+  {
+    "id": "volkoren-penne",
+    "naam": "Volkoren penne",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": false,
+    "producten": [
+      58168
+    ],
+    "afgewezen": [
+      587621
+    ],
+    "plus": [],
+    "plusAfgewezen": [],
+    "zoekterm": "volkoren penne",
+    "houdbaarheidDagen": 365,
+    "bederfelijk": false
+  },
+  {
+    "id": "waldkorn-brood",
+    "naam": "Waldkorn volkorenbrood (half)",
+    "eenheid": "stuk",
+    "standaard": false,
+    "voorraadkast": false,
+    "producten": [
+      596720
+    ],
+    "afgewezen": [],
+    "plus": [
+      170781
+    ],
+    "plusAfgewezen": [
+      616588,
+      298090,
+      298086,
+      931175,
+      837824,
+      530525,
+      491908
+    ],
+    "zoekterm": "waldkorn",
+    "houdbaarheidDagen": 4,
+    "bederfelijk": true,
+    "verbruikPerWeek": 1
+  },
+  {
+    "id": "walnoten",
+    "naam": "Walnoten (ongebrand)",
+    "eenheid": "g",
+    "standaard": true,
+    "voorraadkast": false,
+    "producten": [
+      460465,
+      559293
+    ],
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [
+      196316,
+      136462,
+      673793
+    ],
+    "zoekterm": "walnoten",
+    "houdbaarheidDagen": 150,
+    "bederfelijk": false,
+    "verbruikPerWeek": 500
+  },
+  {
+    "id": "wasabi-mayo",
+    "naam": "Wasabi-mayo",
+    "eenheid": "ml",
+    "standaard": false,
+    "voorraadkast": true,
+    "producten": [
+      494500
+    ],
+    "afgewezen": [],
+    "plus": [
+      513287
+    ],
+    "plusAfgewezen": [],
+    "zoekterm": "wasabi mayo",
+    "houdbaarheidDagen": 180,
+    "bederfelijk": false
+  },
+  {
+    "id": "wasmiddel-kleur",
+    "naam": "Wasmiddel kleur",
+    "eenheid": "stuk",
+    "standaard": true,
+    "voorraadkast": false,
+    "producten": [
+      594568,
+      220557,
+      196782
+    ],
+    "afgewezen": [
+      505220,
+      381434
+    ],
+    "plus": [
+      494362,
+      163188,
+      163192,
+      163096,
+      228535,
+      622032,
+      962369,
+      244668,
+      931338,
+      531176
+    ],
+    "plusAfgewezen": [
+      622028,
+      918953
+    ],
+    "zoekterm": "wasmiddel kleur",
+    "houdbaarheidDagen": 730,
+    "bederfelijk": false,
+    "verbruikPerWeek": 5.6,
+    "notitie": "Eenheid = wasbeurt."
+  },
+  {
+    "id": "wasmiddel-wit",
+    "naam": "Wasmiddel wit",
+    "eenheid": "stuk",
+    "standaard": true,
+    "voorraadkast": false,
+    "producten": [
+      594570,
+      220556,
+      232035,
+      626548,
+      503096,
+      211030
+    ],
+    "afgewezen": [
+      505220,
+      505203,
+      381435,
+      226255,
+      503098,
+      548458
+    ],
+    "plus": [
+      617258,
+      815450,
+      593175,
+      290277,
+      531174,
+      163186,
+      966457,
+      391163
+    ],
+    "plusAfgewezen": [
+      752394,
+      290261,
+      391165,
+      244668
+    ],
+    "zoekterm": "wasmiddel wit",
+    "houdbaarheidDagen": 730,
+    "bederfelijk": false,
+    "verbruikPerWeek": 5.6,
+    "notitie": "Eenheid = wasbeurt."
+  },
+  {
+    "id": "wasmiddel-zwart",
+    "naam": "Wasmiddel zwart & donker",
+    "eenheid": "stuk",
+    "standaard": true,
+    "voorraadkast": false,
+    "producten": [
+      570820,
+      220558
+    ],
+    "afgewezen": [],
+    "plus": [
+      373652,
+      183926,
+      791315,
+      183928,
+      966455,
+      531178
+    ],
+    "plusAfgewezen": [],
+    "zoekterm": "wasmiddel zwart",
+    "houdbaarheidDagen": 730,
+    "bederfelijk": false,
+    "verbruikPerWeek": 5.6,
+    "notitie": "Eenheid = wasbeurt."
+  },
+  {
+    "id": "wilde-zalm-diepvries",
+    "naam": "Wilde zalmfilets (diepvries)",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": false,
+    "producten": [
+      141565
+    ],
+    "afgewezen": [],
+    "plus": [
+      220165
+    ],
+    "plusAfgewezen": [],
+    "zoekterm": "wilde zalmfilets",
+    "houdbaarheidDagen": 180,
+    "bederfelijk": false
+  },
+  {
+    "id": "witte-kaas",
+    "naam": "Witte kaas 40+",
+    "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": false,
+    "producten": [
+      462708
+    ],
+    "afgewezen": [
+      605181
+    ],
+    "plus": [],
+    "plusAfgewezen": [],
+    "zoekterm": "witte kaas",
+    "houdbaarheidDagen": 30,
+    "bederfelijk": true
+  },
+  {
+    "id": "wittewijnazijn",
+    "naam": "Witte wijnazijn",
+    "eenheid": "ml",
+    "standaard": false,
+    "voorraadkast": true,
+    "producten": [
+      185775
+    ],
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [],
+    "zoekterm": "witte wijnazijn",
+    "houdbaarheidDagen": 730,
+    "bederfelijk": false
   },
   {
     "id": "wokgroente-japans-champignons-peultjes",
     "naam": "Wokgroente Japans (champignons, peultjes)",
     "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": false,
     "producten": [
       185768
     ],
-    "zoekterm": "luxe wok japans champignons peultjes",
-    "houdbaarheidDagen": 4,
-    "bederfelijk": true,
+    "afgewezen": [],
     "plus": [
-      666430
+      666430,
+      666887
     ],
     "plusAfgewezen": [
       666432,
@@ -1164,161 +1658,74 @@
       158233,
       212193,
       761309
-    ]
+    ],
+    "zoekterm": "luxe wok japans champignons peultjes",
+    "houdbaarheidDagen": 4,
+    "bederfelijk": true
   },
   {
-    "id": "gyoza-vegan",
-    "naam": "Vegan gyoza (diepvries)",
+    "id": "zilvervliesrijst",
+    "naam": "Zilvervliesrijst",
     "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": false,
     "producten": [
-      565212
+      162513
     ],
-    "zoekterm": "bibigo gyoza vegan",
-    "houdbaarheidDagen": 180,
-    "plusAfgewezen": [
-      965582,
-      898358,
-      957334,
-      375211,
-      593964,
-      594033,
-      466802,
-      593958,
-      678509,
-      641440,
-      835826
-    ]
-  },
-  {
-    "id": "kokosmelk-light",
-    "naam": "Kokosmelk light",
-    "eenheid": "ml",
-    "producten": [
-      592089,
-      621697,
-      553394
-    ],
-    "zoekterm": "kokosmelk light",
-    "houdbaarheidDagen": 300,
-    "plus": [
-      717983
-    ],
-    "plusAfgewezen": [
-      388267,
-      145701,
-      579010,
-      276573
-    ]
-  },
-  {
-    "id": "boemboe-gele-curry",
-    "naam": "Boemboe gele curry",
-    "eenheid": "g",
-    "producten": [
-      581524
-    ],
-    "zoekterm": "boemboe gele curry",
-    "houdbaarheidDagen": 180,
-    "plusAfgewezen": [
-      564379,
-      576090,
-      943463,
-      113909,
-      943465,
-      406103,
-      279279
-    ]
-  },
-  {
-    "id": "groentebouillon",
-    "naam": "Groentebouillon (blokjes)",
-    "eenheid": "g",
-    "producten": [
-      492034
-    ],
-    "zoekterm": "bouillon groente",
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [],
+    "zoekterm": "zilvervliesrijst",
     "houdbaarheidDagen": 365,
-    "voorraadkast": true,
-    "plusAfgewezen": [
-      710272,
-      359052
-    ],
-    "plus": [
-      272772,
-      471953,
-      976807,
-      797827
-    ]
-  },
-  {
-    "id": "bosui",
-    "naam": "Bosui",
-    "eenheid": "g",
-    "producten": [
-      169813
-    ],
-    "zoekterm": "bosui",
-    "houdbaarheidDagen": 5,
-    "bederfelijk": true,
-    "plusAfgewezen": [
-      114119
-    ]
-  },
-  {
-    "id": "olijfolie",
-    "naam": "Olijfolie (traditioneel)",
-    "eenheid": "ml",
-    "producten": [
-      58055,
-      48896
-    ],
-    "zoekterm": "olijfolie traditioneel",
-    "houdbaarheidDagen": 540,
-    "voorraadkast": true
-  },
-  {
-    "id": "roomboter",
-    "naam": "Roomboter ongezouten",
-    "eenheid": "g",
-    "producten": [
-      514748,
-      429615
-    ],
-    "zoekterm": "roomboter ongezouten",
-    "houdbaarheidDagen": 60,
-    "voorraadkast": true
-  },
-  {
-    "id": "wittewijnazijn",
-    "naam": "Witte wijnazijn",
-    "eenheid": "ml",
-    "producten": [
-      185775
-    ],
-    "zoekterm": "witte wijnazijn",
-    "houdbaarheidDagen": 730,
-    "voorraadkast": true
+    "bederfelijk": false
   },
   {
     "id": "zout",
     "naam": "Keukenzout",
     "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": true,
     "producten": [
       3372
     ],
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [],
     "zoekterm": "keukenzout",
     "houdbaarheidDagen": 1825,
-    "voorraadkast": true
+    "bederfelijk": false
+  },
+  {
+    "id": "zuivelspread-light",
+    "naam": "Zuivelspread light",
+    "eenheid": "g",
+    "standaard": true,
+    "voorraadkast": false,
+    "producten": [
+      506229
+    ],
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [],
+    "zoekterm": "zuivelspread",
+    "houdbaarheidDagen": 45,
+    "bederfelijk": false,
+    "verbruikPerWeek": 200
   },
   {
     "id": "zwarte-peper",
     "naam": "Zwarte peper gemalen",
     "eenheid": "g",
+    "standaard": false,
+    "voorraadkast": true,
     "producten": [
       197974
     ],
+    "afgewezen": [],
+    "plus": [],
+    "plusAfgewezen": [],
     "zoekterm": "zwarte peper gemalen",
     "houdbaarheidDagen": 730,
-    "voorraadkast": true
+    "bederfelijk": false
   }
 ]
