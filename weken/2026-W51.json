@@ -110,17 +110,6 @@
       "besparing": 0
     },
     {
-      "productId": 130273,
-      "winkel": "ah",
-      "titel": "AH Verse scharreleieren M",
-      "artikel": "eieren",
-      "aantal": 1,
-      "kosten": 6.99,
-      "reden": "nodig",
-      "toelichting": "normale prijs: €0,35/stuk, 1× (14 stuks nodig, 6 stuks extra)",
-      "besparing": 0
-    },
-    {
       "productId": 600702,
       "winkel": "ah",
       "titel": "AH Eiwitrijk flatbread",
@@ -551,8 +540,162 @@
     "zout": 100,
     "zwarte-peper": 10
   },
-  "totaal": 133.21,
+  "totaal": 126.22,
   "besparing": 4.94,
   "totaalPlus": 0,
-  "plusVoordeel": 0
+  "plusVoordeel": 0,
+  "ontvangen": [
+    {
+      "productId": 150182,
+      "aantal": 1
+    },
+    {
+      "productId": 611642,
+      "aantal": 1
+    },
+    {
+      "productId": 169813,
+      "aantal": 1
+    },
+    {
+      "productId": 560692,
+      "aantal": 1
+    },
+    {
+      "productId": 582336,
+      "aantal": 1
+    },
+    {
+      "productId": 376521,
+      "aantal": 1
+    },
+    {
+      "productId": 600702,
+      "aantal": 1
+    },
+    {
+      "productId": 447758,
+      "aantal": 1
+    },
+    {
+      "productId": 47285,
+      "aantal": 1
+    },
+    {
+      "productId": 407959,
+      "aantal": 1
+    },
+    {
+      "productId": 228639,
+      "aantal": 1
+    },
+    {
+      "productId": 565212,
+      "aantal": 1
+    },
+    {
+      "productId": 450534,
+      "aantal": 2
+    },
+    {
+      "productId": 450536,
+      "aantal": 2
+    },
+    {
+      "productId": 193247,
+      "aantal": 1
+    },
+    {
+      "productId": 601542,
+      "aantal": 1
+    },
+    {
+      "productId": 54074,
+      "aantal": 4
+    },
+    {
+      "productId": 238968,
+      "aantal": 2
+    },
+    {
+      "productId": 458995,
+      "aantal": 1
+    },
+    {
+      "productId": 589071,
+      "aantal": 1
+    },
+    {
+      "productId": 439266,
+      "aantal": 1
+    },
+    {
+      "productId": 553673,
+      "aantal": 1
+    },
+    {
+      "productId": 556294,
+      "aantal": 6
+    },
+    {
+      "productId": 429615,
+      "aantal": 1
+    },
+    {
+      "productId": 111767,
+      "aantal": 2
+    },
+    {
+      "productId": 471641,
+      "aantal": 2
+    },
+    {
+      "productId": 563704,
+      "aantal": 1
+    },
+    {
+      "productId": 564794,
+      "aantal": 4
+    },
+    {
+      "productId": 67593,
+      "aantal": 1
+    },
+    {
+      "productId": 58168,
+      "aantal": 1
+    },
+    {
+      "productId": 460465,
+      "aantal": 1
+    },
+    {
+      "productId": 594568,
+      "aantal": 1
+    },
+    {
+      "productId": 570820,
+      "aantal": 1
+    },
+    {
+      "productId": 141565,
+      "aantal": 1
+    },
+    {
+      "productId": 462708,
+      "aantal": 1
+    },
+    {
+      "productId": 185768,
+      "aantal": 1
+    },
+    {
+      "productId": 162513,
+      "aantal": 1
+    },
+    {
+      "productId": 506229,
+      "aantal": 2
+    }
+  ]
 }
