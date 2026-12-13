@@ -436,5 +436,118 @@
     ],
     "ahLijst": "https://www.ah.nl/favorieten/lijst/bf9ca6cf-b1cf-45e1-b4db-d9315e4fce84",
     "toegevoegd": "2026-11-15"
+  },
+  {
+    "id": "vega-flatbreads-shoarma",
+    "naam": "Vega flatbreads met vega shoarma",
+    "maaltijd": "diner",
+    "porties": 2,
+    "bron": "eigen",
+    "tags": [
+      "vega",
+      "flatbread"
+    ],
+    "ingredienten": [
+      {
+        "artikel": "eiwitrijk-flatbread",
+        "hoeveelheid": 320,
+        "omschrijving": "1 pak (4 stuks)"
+      },
+      {
+        "artikel": "vega-shoarma",
+        "hoeveelheid": 300
+      },
+      {
+        "artikel": "snoeptomaten",
+        "hoeveelheid": 100,
+        "omschrijving": "handvol"
+      },
+      {
+        "artikel": "komkommer",
+        "hoeveelheid": 0.5
+      },
+      {
+        "artikel": "koriander-vers",
+        "hoeveelheid": 15,
+        "omschrijving": "1 bakje"
+      },
+      {
+        "artikel": "griekse-yoghurt-0",
+        "hoeveelheid": 200
+      },
+      {
+        "artikel": "honing",
+        "hoeveelheid": 21,
+        "omschrijving": "3 theelepels"
+      },
+      {
+        "artikel": "rucola",
+        "hoeveelheid": 40,
+        "omschrijving": "2 handjes"
+      },
+      {
+        "artikel": "witte-kaas",
+        "hoeveelheid": 50,
+        "omschrijving": "1/4 blok"
+      }
+    ],
+    "ahLijst": "https://www.ah.nl/favorieten/lijst/68f7e9b5-16b6-4c70-935e-c7bddfc20ba6",
+    "toegevoegd": "2026-12-13"
+  },
+  {
+    "id": "currysoep-noedels-gyoza",
+    "naam": "Currysoep met noedels & gyoza",
+    "maaltijd": "diner",
+    "porties": 2,
+    "bron": "eigen",
+    "tags": [
+      "vega",
+      "noedels",
+      "soep"
+    ],
+    "ingredienten": [
+      {
+        "artikel": "ramen-noedels",
+        "hoeveelheid": 200,
+        "omschrijving": "1 pak"
+      },
+      {
+        "artikel": "wokgroente-japans-champignons-peultjes",
+        "hoeveelheid": 400,
+        "omschrijving": "1 pak"
+      },
+      {
+        "artikel": "gyoza-vegan",
+        "hoeveelheid": 225,
+        "omschrijving": "3/4 pak"
+      },
+      {
+        "artikel": "kokosmelk-light",
+        "hoeveelheid": 200,
+        "omschrijving": "1 pakje"
+      },
+      {
+        "artikel": "boemboe-gele-curry",
+        "hoeveelheid": 95,
+        "omschrijving": "1 pakje"
+      },
+      {
+        "artikel": "groentebouillon",
+        "hoeveelheid": 10,
+        "omschrijving": "1 blokje"
+      },
+      {
+        "artikel": "sojasaus",
+        "hoeveelheid": 30,
+        "omschrijving": "2 eetlepels"
+      },
+      {
+        "artikel": "ketjap-manis",
+        "hoeveelheid": 30,
+        "omschrijving": "2 eetlepels"
+      }
+    ],
+    "ahLijst": "https://www.ah.nl/favorieten/lijst/e0726a82-893b-4601-96a7-15d1318186aa",
+    "toegevoegd": "2026-12-13"
   }
 ]

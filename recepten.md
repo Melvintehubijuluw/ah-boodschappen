@@ -2,7 +2,7 @@
 
 > Automatisch gemaakt uit `data/recepten.json`. Niet met de hand bewerken: gebruik `/recept` of vraag het Claude.
 
-**7 van 18 recepten**: tot 18 mogen recepten vaker terugkomen.
+**9 van 18 recepten**: tot 18 mogen recepten vaker terugkomen.
 
 | Recept | Tags | Laatst gegeten | AH-lijstje |
 |---|---|---|---|
@@ -13,6 +13,8 @@
 | [Aziatische burgers](#aziatische-burgers) | vega, aardappel, burger | 2026-W47 | [lijstje](https://www.ah.nl/favorieten/lijst/74255efe-8585-48a8-b612-caed47e21aed) |
 | [Vega schnitzels met salade en aardappelpartjes](#vega-schnitzels-aardappelpartjes) | vega, aardappel | 2026-W47 | [lijstje](https://www.ah.nl/favorieten/lijst/9ca4cfe2-7a75-47d9-ac0c-1b40d3f9e43e) |
 | [Vega shoarma wraps](#vega-shoarma-wraps) | vega, wraps | nog niet | [lijstje](https://www.ah.nl/favorieten/lijst/bf9ca6cf-b1cf-45e1-b4db-d9315e4fce84) |
+| [Vega flatbreads met vega shoarma](#vega-flatbreads-shoarma) | vega, flatbread | nog niet | [lijstje](https://www.ah.nl/favorieten/lijst/68f7e9b5-16b6-4c70-935e-c7bddfc20ba6) |
+| [Currysoep met noedels & gyoza](#currysoep-noedels-gyoza) | vega, noedels, soep | nog niet | [lijstje](https://www.ah.nl/favorieten/lijst/e0726a82-893b-4601-96a7-15d1318186aa) |
 
 <a id="groene-pizza"></a>
 ## Groene pizza
@@ -164,7 +166,7 @@
 **Ingrediënten**
 
 - 370 g Tortilla wraps volkoren large — 1 pak · AH: AH Tortilla wraps volkoren large
-- 350 g Plantaardige shoarma — 2 pakjes · AH: Vivera Plantaardige shoarma
+- 350 g Plantaardige shoarma — 2 pakjes · AH: AH Terra Plantaardige shoarma
 - 0,5 stuks Komkommer — AH: AH Komkommer
 - 100 g Fijngesneden ijsbergsla — 1 zakje · AH: AH Fijngesneden ijsbergsla
 - 21 g Honing — 3 theelepels · voorraadkast · AH: AH Honing vloeibaar mild en zoet
@@ -173,3 +175,44 @@
 - 5 g Crispy chili-olie — 1 theelepel · AH: Go-Tan Crispy chilli oil
 - 2,5 g Paprikapoeder mild — 1 theelepel · voorraadkast · AH: AH Paprika mild gemalen
 - 15 ml Sweet chilisaus — beetje · voorraadkast · AH: AH Sweet chili sauce
+
+<a id="vega-flatbreads-shoarma"></a>
+## Vega flatbreads met vega shoarma
+
+**Maaltijd:** diner  
+**Porties:** 2  
+**Tags:** vega, flatbread  
+**Bron:** eigen recept  
+**AH-lijstje:** https://www.ah.nl/favorieten/lijst/68f7e9b5-16b6-4c70-935e-c7bddfc20ba6
+
+**Ingrediënten**
+
+- 320 g Eiwitrijke flatbreads — 1 pak (4 stuks) · AH: AH Eiwitrijk flatbread
+- 300 g Plantaardige shoarma — AH: AH Terra Plantaardige shoarma
+- 100 g Snoeptomaten — handvol · AH: AH Snoepgroente tomaat
+- 0,5 stuks Komkommer — AH: AH Komkommer
+- 15 g Verse koriander (bakje) — 1 bakje · AH: AH Koriander
+- 200 g Yoghurt Griekse stijl 0% vet — AH: AH Yoghurt Griekse stijl 0% vet
+- 21 g Honing — 3 theelepels · voorraadkast · AH: AH Honing vloeibaar mild en zoet
+- 40 g Rucola — 2 handjes · AH: AH Rucola
+- 50 g Witte kaas 40+ — 1/4 blok · AH: AH Witte kaas 40+
+
+<a id="currysoep-noedels-gyoza"></a>
+## Currysoep met noedels & gyoza
+
+**Maaltijd:** diner  
+**Porties:** 2  
+**Tags:** vega, noedels, soep  
+**Bron:** eigen recept  
+**AH-lijstje:** https://www.ah.nl/favorieten/lijst/e0726a82-893b-4601-96a7-15d1318186aa
+
+**Ingrediënten**
+
+- 200 g Verse ramen noedels — 1 pak · AH: AH Ramen noedels kant en klaar
+- 400 g Wokgroente Japans (champignons, peultjes) — 1 pak · AH: AH Luxe wok Japans champignons peultjes
+- 225 g Vegan gyoza (diepvries) — 3/4 pak · AH: Bibigo Gyoza vegan korean style BBQ
+- 200 ml Kokosmelk light — 1 pakje · AH: AH Biologisch Kokosmelk light 6% vet
+- 95 g Boemboe gele curry — 1 pakje · AH: AH Boemboe gele curry
+- 10 g Groentebouillon (blokjes) — 1 blokje · voorraadkast · AH: AH Bouillon groente
+- 30 ml Sojasaus — 2 eetlepels · voorraadkast · AH: AH Sojasaus
+- 30 ml Ketjap manis — 2 eetlepels · voorraadkast · AH: AH Ketjap manis

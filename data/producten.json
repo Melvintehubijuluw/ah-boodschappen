@@ -81,7 +81,7 @@
       "eenheid": "stuk"
     },
     "inhoudHandmatig": false,
-    "bijgewerkt": "2026-11-15"
+    "bijgewerkt": "2026-12-13"
   },
   "58168": {
     "id": 58168,
@@ -117,7 +117,7 @@
       "eenheid": "g"
     },
     "inhoudHandmatig": false,
-    "bijgewerkt": "2026-11-15"
+    "bijgewerkt": "2026-12-13"
   },
   "122302": {
     "id": 122302,
@@ -251,6 +251,18 @@
     "inhoudHandmatig": false,
     "bijgewerkt": "2026-11-15"
   },
+  "185768": {
+    "id": 185768,
+    "titel": "AH Luxe wok Japans champignons peultjes",
+    "merk": "AH",
+    "verpakking": "400 g",
+    "inhoud": {
+      "waarde": 400,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": false,
+    "bijgewerkt": "2026-12-13"
+  },
   "185801": {
     "id": 185801,
     "titel": "AH Excellent Gerookte sockeye zalm",
@@ -357,7 +369,7 @@
       "eenheid": "g"
     },
     "inhoudHandmatig": false,
-    "bijgewerkt": "2026-11-15"
+    "bijgewerkt": "2026-12-13"
   },
   "232035": {
     "id": 232035,
@@ -381,7 +393,7 @@
       "eenheid": "g"
     },
     "inhoudHandmatig": false,
-    "bijgewerkt": "2026-11-15"
+    "bijgewerkt": "2026-12-13"
   },
   "365661": {
     "id": 365661,
@@ -453,7 +465,7 @@
       "eenheid": "ml"
     },
     "inhoudHandmatig": false,
-    "bijgewerkt": "2026-11-15"
+    "bijgewerkt": "2026-12-13"
   },
   "403602": {
     "id": 403602,
@@ -609,7 +621,7 @@
       "eenheid": "g"
     },
     "inhoudHandmatig": false,
-    "bijgewerkt": "2026-11-15"
+    "bijgewerkt": "2026-12-13"
   },
   "465601": {
     "id": 465601,
@@ -645,7 +657,7 @@
       "eenheid": "g"
     },
     "inhoudHandmatig": false,
-    "bijgewerkt": "2026-11-15"
+    "bijgewerkt": "2026-12-13"
   },
   "474399": {
     "id": 474399,
@@ -695,6 +707,18 @@
     "inhoudHandmatig": false,
     "bijgewerkt": "2026-11-15"
   },
+  "492034": {
+    "id": 492034,
+    "titel": "AH Bouillon groente",
+    "merk": "AH",
+    "verpakking": "120 g",
+    "inhoud": {
+      "waarde": 120,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": false,
+    "bijgewerkt": "2026-12-13"
+  },
   "494500": {
     "id": 494500,
     "titel": "Mayoneur Wasabi mayo",
@@ -717,7 +741,7 @@
       "eenheid": "ml"
     },
     "inhoudHandmatig": false,
-    "bijgewerkt": "2026-11-15"
+    "bijgewerkt": "2026-12-13"
   },
   "498204": {
     "id": 498204,
@@ -778,6 +802,18 @@
     },
     "inhoudHandmatig": false,
     "bijgewerkt": "2026-11-15"
+  },
+  "553394": {
+    "id": 553394,
+    "titel": "AH Kokosmelk light",
+    "merk": "AH",
+    "verpakking": "0,5 l",
+    "inhoud": {
+      "waarde": 500,
+      "eenheid": "ml"
+    },
+    "inhoudHandmatig": false,
+    "bijgewerkt": "2026-12-13"
   },
   "553418": {
     "id": 553418,
@@ -875,6 +911,18 @@
     "inhoudHandmatig": false,
     "bijgewerkt": "2026-11-15"
   },
+  "563706": {
+    "id": 563706,
+    "titel": "AH Terra Plantaardige shoarma",
+    "merk": "AH Terra",
+    "verpakking": "300 g",
+    "inhoud": {
+      "waarde": 300,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": false,
+    "bijgewerkt": "2026-12-13"
+  },
   "563730": {
     "id": 563730,
     "titel": "AH Honing vloeibaar mild en zoet",
@@ -885,7 +933,31 @@
       "eenheid": "g"
     },
     "inhoudHandmatig": false,
-    "bijgewerkt": "2026-11-15"
+    "bijgewerkt": "2026-12-13"
+  },
+  "564794": {
+    "id": 564794,
+    "titel": "AH Terra Plantaardige shoarma",
+    "merk": "AH Terra",
+    "verpakking": "175 g",
+    "inhoud": {
+      "waarde": 175,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": false,
+    "bijgewerkt": "2026-12-13"
+  },
+  "565212": {
+    "id": 565212,
+    "titel": "Bibigo Gyoza vegan korean style BBQ",
+    "merk": "Bibigo",
+    "verpakking": "300 g",
+    "inhoud": {
+      "waarde": 300,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": false,
+    "bijgewerkt": "2026-12-13"
   },
   "567317": {
     "id": 567317,
@@ -947,6 +1019,18 @@
     "inhoudHandmatig": true,
     "bijgewerkt": "2026-11-15"
   },
+  "581524": {
+    "id": 581524,
+    "titel": "AH Boemboe gele curry",
+    "merk": "AH",
+    "verpakking": "95 g",
+    "inhoud": {
+      "waarde": 95,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": false,
+    "bijgewerkt": "2026-12-13"
+  },
   "582336": {
     "id": 582336,
     "titel": "AH Zakje met banaan plakjes",
@@ -995,6 +1079,30 @@
     "inhoudHandmatig": false,
     "bijgewerkt": "2026-11-15"
   },
+  "591792": {
+    "id": 591792,
+    "titel": "AH Ramen noedels kant en klaar",
+    "merk": "AH",
+    "verpakking": "200 g",
+    "inhoud": {
+      "waarde": 200,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": false,
+    "bijgewerkt": "2026-12-13"
+  },
+  "592089": {
+    "id": 592089,
+    "titel": "AH Biologisch Kokosmelk light 6% vet",
+    "merk": "AH Biologisch",
+    "verpakking": "200 ml",
+    "inhoud": {
+      "waarde": 200,
+      "eenheid": "ml"
+    },
+    "inhoudHandmatig": false,
+    "bijgewerkt": "2026-12-13"
+  },
   "594568": {
     "id": 594568,
     "titel": "AH Puur wasmiddel kleur navulling",
@@ -1031,6 +1139,30 @@
     "inhoudHandmatig": false,
     "bijgewerkt": "2026-11-15"
   },
+  "597627": {
+    "id": 597627,
+    "titel": "AH Ramen noedels",
+    "merk": "AH",
+    "verpakking": "250 g",
+    "inhoud": {
+      "waarde": 250,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": false,
+    "bijgewerkt": "2026-12-13"
+  },
+  "600702": {
+    "id": 600702,
+    "titel": "AH Eiwitrijk flatbread",
+    "merk": "AH",
+    "verpakking": "4 stuks",
+    "inhoud": {
+      "waarde": 320,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": false,
+    "bijgewerkt": "2026-12-13"
+  },
   "601542": {
     "id": 601542,
     "titel": "AH Kattenbakvulling extra hygiene",
@@ -1054,5 +1186,17 @@
     },
     "inhoudHandmatig": false,
     "bijgewerkt": "2026-11-15"
+  },
+  "621697": {
+    "id": 621697,
+    "titel": "AH Biologisch Kokosmelk light 6% vet 2-pack",
+    "merk": "AH Biologisch",
+    "verpakking": "2 stuks",
+    "inhoud": {
+      "waarde": 400,
+      "eenheid": "ml"
+    },
+    "inhoudHandmatig": true,
+    "bijgewerkt": "2026-12-13"
   }
 }

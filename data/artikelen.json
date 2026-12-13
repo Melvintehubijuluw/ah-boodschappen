@@ -746,9 +746,11 @@
     "naam": "Plantaardige shoarma",
     "eenheid": "g",
     "producten": [
+      563706,
+      564794,
       502068
     ],
-    "zoekterm": "vivera shoarma",
+    "zoekterm": "terra plantaardige shoarma",
     "houdbaarheidDagen": 14
   },
   {
@@ -793,6 +795,82 @@
       388182
     ],
     "zoekterm": "sweet chili",
+    "houdbaarheidDagen": 365,
+    "voorraadkast": true
+  },
+  {
+    "id": "eiwitrijk-flatbread",
+    "naam": "Eiwitrijke flatbreads",
+    "eenheid": "g",
+    "producten": [
+      600702
+    ],
+    "zoekterm": "eiwitrijk flatbread",
+    "houdbaarheidDagen": 5,
+    "bederfelijk": true
+  },
+  {
+    "id": "ramen-noedels",
+    "naam": "Verse ramen noedels",
+    "eenheid": "g",
+    "producten": [
+      591792
+    ],
+    "zoekterm": "ramen noedels kant en klaar",
+    "houdbaarheidDagen": 21,
+    "bederfelijk": true
+  },
+  {
+    "id": "wokgroente-japans-champignons-peultjes",
+    "naam": "Wokgroente Japans (champignons, peultjes)",
+    "eenheid": "g",
+    "producten": [
+      185768
+    ],
+    "zoekterm": "luxe wok japans champignons peultjes",
+    "houdbaarheidDagen": 4,
+    "bederfelijk": true
+  },
+  {
+    "id": "gyoza-vegan",
+    "naam": "Vegan gyoza (diepvries)",
+    "eenheid": "g",
+    "producten": [
+      565212
+    ],
+    "zoekterm": "bibigo gyoza vegan",
+    "houdbaarheidDagen": 180
+  },
+  {
+    "id": "kokosmelk-light",
+    "naam": "Kokosmelk light",
+    "eenheid": "ml",
+    "producten": [
+      592089,
+      621697,
+      553394
+    ],
+    "zoekterm": "kokosmelk light",
+    "houdbaarheidDagen": 300
+  },
+  {
+    "id": "boemboe-gele-curry",
+    "naam": "Boemboe gele curry",
+    "eenheid": "g",
+    "producten": [
+      581524
+    ],
+    "zoekterm": "boemboe gele curry",
+    "houdbaarheidDagen": 180
+  },
+  {
+    "id": "groentebouillon",
+    "naam": "Groentebouillon (blokjes)",
+    "eenheid": "g",
+    "producten": [
+      492034
+    ],
+    "zoekterm": "bouillon groente",
     "houdbaarheidDagen": 365,
     "voorraadkast": true
   }
