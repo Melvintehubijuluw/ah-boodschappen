@@ -197,6 +197,22 @@ export function meetVenster(artikel: Artikel): number {
   return (artikel.houdbaarheidDagen ?? 0) >= LANG_HOUDBAAR_DAGEN ? 13 : 4;
 }
 
+/** Verbruik meten we alleen over ongeveer één week. */
+export const MIN_MEETDAGEN = 3;
+/**
+ * Langer dan dit tussen twee tellingen zitten er waarschijnlijk leveringen of aankopen tussen die het systeem niet kent
+ * (overgeslagen weken, een bestelling buiten de app, de bakker). Het gemeten verbruik valt dan te laag uit en er wordt te weinig besteld.
+ */
+export const MAX_MEETDAGEN = 10;
+
+/** Waarom het verbruik niet gemeten wordt, of null als meten kan. */
+export function nietMeetbaar(dagenSindsTelling: number): string | null {
+  if (dagenSindsTelling < MIN_MEETDAGEN) return `vorige telling is pas ${dagenSindsTelling} dag(en) oud (minimaal ${MIN_MEETDAGEN})`;
+  if (dagenSindsTelling > MAX_MEETDAGEN)
+    return `vorige telling is ${dagenSindsTelling} dagen oud (maximaal ${MAX_MEETDAGEN}); tussendoor gekochte of geleverde producten kent het systeem niet, dus het weekverbruik blijft zoals het was`;
+  return null;
+}
+
 /** Nieuwe meting toevoegen (max 13 bewaard); gemiddelde over de laatste `venster` weken, op 1 decimaal. */
 export function werkVerbruikBij(historie: number[], gemeten: number, venster = 4): { historie: number[]; gemiddelde: number } {
   const nieuw = [...historie, Math.max(0, gemeten)].slice(-13);

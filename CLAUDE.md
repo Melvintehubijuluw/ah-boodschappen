@@ -49,7 +49,7 @@ Wekelijkse Albert Heijn-bestelling voor een huishouden van 2 personen. Claude pl
 **Voorraad en verbruik**
 - Laat eerst de verwachte voorraad zien. De gebruiker stuurt foto's (via Remote Control vanaf de telefoon) en correcties in vrije tekst. Vraag alleen naar twijfelgevallen.
 - Schattingen volstaan. Reken foto's en tekst om naar g, ml of stuks.
-- Het verbruik van standaardproducten leert het systeem zelf: een gemiddelde over de laatste 4 weken (`voorraad telling`).
+- Het verbruik van standaardproducten leert het systeem zelf: een gemiddelde over de laatste 4 weken (`voorraad telling`). Het meet alleen als de vorige telling 3 tot 10 dagen oud is. Na een langere pauze kent het systeem niet alles wat tussendoor gekocht is, en dan blijft het verbruik staan.
 - Houd bederfelijke restjes bij. Recepten die ze opmaken krijgen voorrang.
 
 **Geld besparen**

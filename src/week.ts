@@ -26,7 +26,7 @@ import {
   volgendeMaandag,
 } from "./data/store.js";
 import { parseActie } from "./domain/actie.js";
-import { bepaalAankoop, maxVoorraad, meetVenster, werkVerbruikBij, type Aankoop, type Behoefte, type Kandidaat } from "./domain/bestellen.js";
+import { bepaalAankoop, maxVoorraad, meetVenster, nietMeetbaar, werkVerbruikBij, type Aankoop, type Behoefte, type Kandidaat } from "./domain/bestellen.js";
 import { besluitPlus, plusVoordeel, type ArtikelKeuze, type PlusBesluit } from "./domain/winkels.js";
 import { formatEuro, inhoudVanProduct } from "./domain/eenheden.js";
 import { dagVolgorde, kiesMenu, type PlanContext, type ReceptScore } from "./domain/planner.js";
@@ -350,7 +350,10 @@ export function verwachteVoorraad(w: Week): VerwachtRegel[] {
  * Verwerkt de telling: niet genoemde artikelen krijgen de verwachte waarde.
  * Voor standaardartikelen wordt het gemeten weekverbruik bijgewerkt.
  */
-export function verwerkTelling(w: Week, correcties: Record<string, number>): { verbruik: { artikel: string; gemeten: number; gemiddelde: number }[] } {
+export function verwerkTelling(
+  w: Week,
+  correcties: Record<string, number>,
+): { verbruik: { artikel: string; gemeten: number; gemiddelde: number }[]; nietGemeten: string | null } {
   const verwacht = verwachteVoorraad(w);
   const voorraad = laadVoorraad();
   const artikelen = laadArtikelen();
@@ -363,7 +366,8 @@ export function verwerkTelling(w: Week, correcties: Record<string, number>): { v
   const verbruik: { artikel: string; gemeten: number; gemiddelde: number }[] = [];
   const eerdereTelling = voorraad.geteld !== "1970-01-01";
   const dagen = eerdereTelling ? dagenTussen(voorraad.geteld, vandaag()) : 0;
-  if (eerdereTelling && dagen >= 3) {
+  const nietGemeten = eerdereTelling ? nietMeetbaar(dagen) : "er is nog geen eerdere telling";
+  if (nietGemeten === null) {
     for (const r of verwacht) {
       const a = r.artikel;
       if (!a.standaard) continue;
@@ -379,7 +383,7 @@ export function verwerkTelling(w: Week, correcties: Record<string, number>): { v
   }
   bewaarVoorraad({ geteld: vandaag(), artikelen: nieuw });
   bewaarWeek({ ...w, telling: nieuw });
-  return { verbruik };
+  return { verbruik, nietGemeten };
 }
 
 // ---------- Menu ----------

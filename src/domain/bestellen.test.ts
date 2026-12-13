@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { Artikel } from "../data/schema.js";
 import type { ProductPrijs } from "../types.js";
-import { bepaalAankoop, maxVoorraad, werkVerbruikBij, type Behoefte, type Kandidaat } from "./bestellen.js";
+import { bepaalAankoop, maxVoorraad, nietMeetbaar, werkVerbruikBij, type Behoefte, type Kandidaat } from "./bestellen.js";
 import { maakPrijs } from "./testdata.js";
 
 // Huishouden: AH houdbare melk huismerk €0,79 per 1 L. Hoeveelheden in ml.
@@ -166,5 +166,23 @@ describe("werkVerbruikBij", () => {
     expect(werkVerbruikBij([], 3000)).toEqual({ historie: [3000], gemiddelde: 3000 });
     expect(werkVerbruikBij([1000], 2000).gemiddelde).toBe(1500);
     expect(werkVerbruikBij([1, 1], 2).gemiddelde).toBe(1.3);
+  });
+});
+
+describe("nietMeetbaar", () => {
+  it("meet bij een telling van ongeveer een week oud", () => {
+    expect(nietMeetbaar(3)).toBeNull();
+    expect(nietMeetbaar(7)).toBeNull();
+    expect(nietMeetbaar(10)).toBeNull();
+  });
+
+  it("meet niet als de vorige telling te vers is", () => {
+    expect(nietMeetbaar(2)).toMatch(/pas 2 dag/);
+  });
+
+  it("meet niet na een lange pauze: tussendoor gekochte producten zouden het verbruik te laag maken", () => {
+    // Week 51 (2026): telling van 15 nov, nieuwe telling 13 dec, met een AH-bestelling van 2 dec buiten het systeem om.
+    expect(nietMeetbaar(28)).toMatch(/28 dagen oud/);
+    expect(nietMeetbaar(11)).not.toBeNull();
   });
 });

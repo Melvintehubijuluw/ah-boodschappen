@@ -327,8 +327,9 @@ voorraad
   .option(...leverOptie)
   .action((p: string[] = [], o) => {
     const artikelen = new Map(laadArtikelen().map((a) => [a.id, a]));
-    const { verbruik } = verwerkTelling(week(o), paren(p, artikelen));
+    const { verbruik, nietGemeten } = verwerkTelling(week(o), paren(p, artikelen));
     console.log("Telling opgeslagen.");
+    if (nietGemeten) console.log(`Verbruik niet gemeten: ${nietGemeten}.`);
     for (const v of verbruik) {
       const e = artikelen.get(v.artikel)!.eenheid;
       console.log(`${v.artikel}: deze week ${formatHoeveelheid(Math.round(v.gemeten), e)}, gemiddeld ${formatHoeveelheid(Math.round(v.gemiddelde), e)}/week`);
