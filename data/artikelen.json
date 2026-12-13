@@ -10,7 +10,15 @@
     ],
     "zoekterm": "snoepgroente tomaat",
     "houdbaarheidDagen": 7,
-    "bederfelijk": true
+    "bederfelijk": true,
+    "plusAfgewezen": [
+      923778,
+      731366,
+      444994,
+      684712,
+      787705,
+      787715
+    ]
   },
   {
     "id": "waldkorn-brood",
@@ -23,7 +31,19 @@
     "zoekterm": "waldkorn",
     "houdbaarheidDagen": 4,
     "bederfelijk": true,
-    "verbruikPerWeek": 1
+    "verbruikPerWeek": 1,
+    "plus": [
+      170781
+    ],
+    "plusAfgewezen": [
+      616588,
+      298090,
+      298086,
+      931175,
+      837824,
+      530525,
+      491908
+    ]
   },
   {
     "id": "magere-kwark",
@@ -78,6 +98,11 @@
       425974,
       417518,
       415001
+    ],
+    "plusAfgewezen": [
+      553894,
+      632227,
+      263084
     ]
   },
   {
@@ -103,6 +128,9 @@
       168829,
       55671,
       601221
+    ],
+    "plusAfgewezen": [
+      223895
     ]
   },
   {
@@ -116,7 +144,13 @@
     "zoekterm": "rucola",
     "houdbaarheidDagen": 5,
     "bederfelijk": true,
-    "verbruikPerWeek": 85
+    "verbruikPerWeek": 85,
+    "plus": [
+      504848
+    ],
+    "plusAfgewezen": [
+      260988
+    ]
   },
   {
     "id": "houdbare-magere-melk",
@@ -164,7 +198,16 @@
     ],
     "zoekterm": "banaan plakjes",
     "houdbaarheidDagen": 270,
-    "verbruikPerWeek": 1000
+    "verbruikPerWeek": 1000,
+    "plusAfgewezen": [
+      113651,
+      687627,
+      537883,
+      619131,
+      507461,
+      109906,
+      587976
+    ]
   },
   {
     "id": "diepvries-blauwe-bessen",
@@ -180,6 +223,13 @@
     "verbruikPerWeek": 1000,
     "afgewezen": [
       143235
+    ],
+    "plus": [
+      244601
+    ],
+    "plusAfgewezen": [
+      479543,
+      768770
     ]
   },
   {
@@ -192,7 +242,10 @@
     ],
     "zoekterm": "chilli oil",
     "houdbaarheidDagen": 365,
-    "verbruikPerWeek": 190
+    "verbruikPerWeek": 190,
+    "plus": [
+      594837
+    ]
   },
   {
     "id": "nakd-appel-kaneel",
@@ -204,7 +257,18 @@
     ],
     "zoekterm": "nakd apple cinnamon",
     "houdbaarheidDagen": 180,
-    "verbruikPerWeek": 3
+    "verbruikPerWeek": 3,
+    "plusAfgewezen": [
+      136641,
+      187142,
+      402728,
+      364341,
+      849479,
+      602116,
+      206938,
+      203051,
+      566558
+    ]
   },
   {
     "id": "nakd-blueberry-muffin",
@@ -216,7 +280,10 @@
     ],
     "zoekterm": "nakd blueberry",
     "houdbaarheidDagen": 180,
-    "verbruikPerWeek": 4
+    "verbruikPerWeek": 4,
+    "plus": [
+      298003
+    ]
   },
   {
     "id": "wasmiddel-zwart",
@@ -230,7 +297,14 @@
     "zoekterm": "wasmiddel zwart",
     "houdbaarheidDagen": 730,
     "notitie": "Eenheid = wasbeurt.",
-    "verbruikPerWeek": 5.6
+    "verbruikPerWeek": 5.6,
+    "plus": [
+      373652,
+      183926,
+      791315,
+      183928,
+      966455
+    ]
   },
   {
     "id": "wasmiddel-kleur",
@@ -249,6 +323,20 @@
     "afgewezen": [
       505220,
       381434
+    ],
+    "plus": [
+      494362,
+      163188,
+      163192,
+      163096,
+      228535,
+      622032,
+      962369,
+      244668
+    ],
+    "plusAfgewezen": [
+      622028,
+      918953
     ]
   },
   {
@@ -269,6 +357,16 @@
       505220,
       505203,
       381435
+    ],
+    "plus": [
+      617258,
+      815450,
+      593175,
+      290277
+    ],
+    "plusAfgewezen": [
+      752394,
+      290261
     ]
   },
   {
@@ -291,6 +389,15 @@
       129311,
       429174,
       628064
+    ],
+    "plus": [
+      445886
+    ],
+    "plusAfgewezen": [
+      288676,
+      288751,
+      445868,
+      288743
     ]
   },
   {
@@ -316,7 +423,12 @@
     ],
     "zoekterm": "walnoten",
     "houdbaarheidDagen": 150,
-    "verbruikPerWeek": 500
+    "verbruikPerWeek": 500,
+    "plusAfgewezen": [
+      196316,
+      136462,
+      673793
+    ]
   },
   {
     "id": "eieren",
@@ -329,7 +441,15 @@
     ],
     "zoekterm": "eieren",
     "houdbaarheidDagen": 21,
-    "verbruikPerWeek": 20
+    "verbruikPerWeek": 20,
+    "plus": [
+      361094
+    ],
+    "plusAfgewezen": [
+      929580,
+      173283,
+      517374
+    ]
   },
   {
     "id": "protein-mousse-chocolade",
@@ -363,6 +483,9 @@
     "afgewezen": [
       469187,
       141799
+    ],
+    "plusAfgewezen": [
+      527499
     ]
   },
   {
@@ -380,6 +503,16 @@
     "afgewezen": [
       197384,
       610093
+    ],
+    "plusAfgewezen": [
+      308208,
+      308210,
+      517766,
+      289042,
+      746796,
+      246431,
+      207538,
+      387225
     ]
   },
   {
@@ -390,7 +523,20 @@
       386308
     ],
     "zoekterm": "bloemkoolbodem pizza",
-    "houdbaarheidDagen": 10
+    "houdbaarheidDagen": 10,
+    "plusAfgewezen": [
+      671666,
+      725660,
+      648169,
+      648181,
+      245781,
+      114209,
+      664003,
+      459235,
+      523505,
+      648185,
+      245767
+    ]
   },
   {
     "id": "gorgonzola",
@@ -412,7 +558,17 @@
     ],
     "zoekterm": "courgette",
     "houdbaarheidDagen": 7,
-    "bederfelijk": true
+    "bederfelijk": true,
+    "plus": [
+      114068
+    ],
+    "plusAfgewezen": [
+      349573,
+      435347,
+      351607,
+      813206,
+      907032
+    ]
   },
   {
     "id": "basilicum-vers",
@@ -424,7 +580,17 @@
     "zoekterm": "basilicum",
     "houdbaarheidDagen": 5,
     "bederfelijk": true,
-    "notitie": "1 blaadje ≈ 0,5 g."
+    "notitie": "1 blaadje ≈ 0,5 g.",
+    "plusAfgewezen": [
+      246105,
+      474181,
+      445909,
+      832006,
+      276513,
+      486119,
+      369176,
+      851100
+    ]
   },
   {
     "id": "groene-pesto",
@@ -446,7 +612,12 @@
       788
     ],
     "zoekterm": "tuinerwten fijn",
-    "houdbaarheidDagen": 270
+    "houdbaarheidDagen": 270,
+    "plusAfgewezen": [
+      380594,
+      491692,
+      812632
+    ]
   },
   {
     "id": "burrata",
@@ -479,7 +650,14 @@
       560688
     ],
     "zoekterm": "geraspt mild 45+",
-    "houdbaarheidDagen": 21
+    "houdbaarheidDagen": 21,
+    "plusAfgewezen": [
+      740095,
+      265316,
+      681001,
+      369027,
+      482943
+    ]
   },
   {
     "id": "volkoren-penne",
@@ -499,7 +677,15 @@
       553673
     ],
     "zoekterm": "pompoen stukjes",
-    "houdbaarheidDagen": 270
+    "houdbaarheidDagen": 270,
+    "plusAfgewezen": [
+      623406,
+      195871,
+      873291,
+      371312,
+      630317,
+      233165
+    ]
   },
   {
     "id": "zilvervliesrijst",
@@ -520,7 +706,10 @@
     ],
     "zoekterm": "wasabi mayo",
     "houdbaarheidDagen": 180,
-    "voorraadkast": true
+    "voorraadkast": true,
+    "plus": [
+      513287
+    ]
   },
   {
     "id": "avocado-stukjes",
@@ -541,7 +730,17 @@
     ],
     "zoekterm": "koriander",
     "houdbaarheidDagen": 5,
-    "bederfelijk": true
+    "bederfelijk": true,
+    "plus": [
+      613184
+    ],
+    "plusAfgewezen": [
+      132619,
+      714334,
+      836830,
+      625161,
+      215277
+    ]
   },
   {
     "id": "mango-diepvries",
@@ -551,7 +750,18 @@
       445512
     ],
     "zoekterm": "mangostukjes",
-    "houdbaarheidDagen": 270
+    "houdbaarheidDagen": 270,
+    "plusAfgewezen": [
+      852877,
+      445886,
+      706553,
+      943561,
+      510449,
+      620788,
+      927363,
+      599442,
+      703391
+    ]
   },
   {
     "id": "wilde-zalm-diepvries",
@@ -561,7 +771,10 @@
       141565
     ],
     "zoekterm": "wilde zalmfilets",
-    "houdbaarheidDagen": 180
+    "houdbaarheidDagen": 180,
+    "plus": [
+      220165
+    ]
   },
   {
     "id": "ketjap-manis",
@@ -595,7 +808,14 @@
     ],
     "zoekterm": "tomaten ketchup",
     "houdbaarheidDagen": 180,
-    "voorraadkast": true
+    "voorraadkast": true,
+    "plus": [
+      942710,
+      942715
+    ],
+    "plusAfgewezen": [
+      196251
+    ]
   },
   {
     "id": "paprikapoeder",
@@ -606,7 +826,18 @@
     ],
     "zoekterm": "paprika mild gemalen",
     "houdbaarheidDagen": 365,
-    "voorraadkast": true
+    "voorraadkast": true,
+    "plusAfgewezen": [
+      560632,
+      923736,
+      560638,
+      633767,
+      155635,
+      455440,
+      249444,
+      798015,
+      910268
+    ]
   },
   {
     "id": "knoflook-gehakt",
@@ -617,7 +848,10 @@
     ],
     "zoekterm": "gehakte knoflook",
     "houdbaarheidDagen": 180,
-    "voorraadkast": true
+    "voorraadkast": true,
+    "plus": [
+      622059
+    ]
   },
   {
     "id": "gember-gehakt",
@@ -640,7 +874,10 @@
       563663
     ],
     "zoekterm": "plantaardige krokante kipschnitzel",
-    "houdbaarheidDagen": 10
+    "houdbaarheidDagen": 10,
+    "plus": [
+      593958
+    ]
   },
   {
     "id": "hamburgerbroodjes",
@@ -651,7 +888,19 @@
     ],
     "zoekterm": "luxe hamburger broodjes",
     "houdbaarheidDagen": 5,
-    "bederfelijk": true
+    "bederfelijk": true,
+    "plusAfgewezen": [
+      862259,
+      489202,
+      572469,
+      796764,
+      194524,
+      242096,
+      298346,
+      177797,
+      347174,
+      232634
+    ]
   },
   {
     "id": "aardappelkroketjes",
@@ -671,7 +920,14 @@
       150182
     ],
     "zoekterm": "aardappelpartjes knoflook rozemarijn",
-    "houdbaarheidDagen": 270
+    "houdbaarheidDagen": 270,
+    "plusAfgewezen": [
+      901151,
+      939388,
+      564356,
+      792983,
+      792987
+    ]
   },
   {
     "id": "veldsla",
@@ -705,7 +961,13 @@
     "zoekterm": "augurken zoetzuur",
     "houdbaarheidDagen": 365,
     "voorraadkast": true,
-    "notitie": "1 grote augurk ≈ 50 g (incl. aandeel nat)."
+    "notitie": "1 grote augurk ≈ 50 g (incl. aandeel nat).",
+    "plusAfgewezen": [
+      975629,
+      970169,
+      379674,
+      687627
+    ]
   },
   {
     "id": "koolmix",
@@ -754,7 +1016,14 @@
       502068
     ],
     "zoekterm": "terra plantaardige shoarma",
-    "houdbaarheidDagen": 14
+    "houdbaarheidDagen": 14,
+    "plusAfgewezen": [
+      459235,
+      432363,
+      288439,
+      289172,
+      432361
+    ]
   },
   {
     "id": "ijsbergsla-gesneden",
@@ -765,7 +1034,19 @@
     ],
     "zoekterm": "ijsbergsla fijngesneden",
     "houdbaarheidDagen": 4,
-    "bederfelijk": true
+    "bederfelijk": true,
+    "plus": [
+      561123,
+      205183
+    ],
+    "plusAfgewezen": [
+      683886,
+      346400,
+      273724,
+      416275,
+      416285,
+      208119
+    ]
   },
   {
     "id": "honing",
@@ -799,7 +1080,17 @@
     ],
     "zoekterm": "sweet chili",
     "houdbaarheidDagen": 365,
-    "voorraadkast": true
+    "voorraadkast": true,
+    "plusAfgewezen": [
+      151316,
+      681911,
+      966045,
+      430267,
+      390794,
+      398622,
+      195801,
+      713661
+    ]
   },
   {
     "id": "eiwitrijk-flatbread",
@@ -810,7 +1101,17 @@
     ],
     "zoekterm": "eiwitrijk flatbread",
     "houdbaarheidDagen": 5,
-    "bederfelijk": true
+    "bederfelijk": true,
+    "plusAfgewezen": [
+      212199,
+      212197,
+      868631,
+      810765,
+      868627,
+      952156,
+      794666,
+      794668
+    ]
   },
   {
     "id": "ramen-noedels",
@@ -821,7 +1122,11 @@
     ],
     "zoekterm": "ramen noedels kant en klaar",
     "houdbaarheidDagen": 21,
-    "bederfelijk": true
+    "bederfelijk": true,
+    "plusAfgewezen": [
+      223889,
+      223898
+    ]
   },
   {
     "id": "wokgroente-japans-champignons-peultjes",
@@ -832,7 +1137,18 @@
     ],
     "zoekterm": "luxe wok japans champignons peultjes",
     "houdbaarheidDagen": 4,
-    "bederfelijk": true
+    "bederfelijk": true,
+    "plus": [
+      666430
+    ],
+    "plusAfgewezen": [
+      666432,
+      232634,
+      158235,
+      158233,
+      212193,
+      761309
+    ]
   },
   {
     "id": "gyoza-vegan",
@@ -842,7 +1158,20 @@
       565212
     ],
     "zoekterm": "bibigo gyoza vegan",
-    "houdbaarheidDagen": 180
+    "houdbaarheidDagen": 180,
+    "plusAfgewezen": [
+      965582,
+      898358,
+      957334,
+      375211,
+      593964,
+      594033,
+      466802,
+      593958,
+      678509,
+      641440,
+      835826
+    ]
   },
   {
     "id": "kokosmelk-light",
@@ -854,7 +1183,16 @@
       553394
     ],
     "zoekterm": "kokosmelk light",
-    "houdbaarheidDagen": 300
+    "houdbaarheidDagen": 300,
+    "plus": [
+      717983
+    ],
+    "plusAfgewezen": [
+      388267,
+      145701,
+      579010,
+      276573
+    ]
   },
   {
     "id": "boemboe-gele-curry",
@@ -864,7 +1202,16 @@
       581524
     ],
     "zoekterm": "boemboe gele curry",
-    "houdbaarheidDagen": 180
+    "houdbaarheidDagen": 180,
+    "plusAfgewezen": [
+      564379,
+      576090,
+      943463,
+      113909,
+      943465,
+      406103,
+      279279
+    ]
   },
   {
     "id": "groentebouillon",
@@ -875,7 +1222,11 @@
     ],
     "zoekterm": "bouillon groente",
     "houdbaarheidDagen": 365,
-    "voorraadkast": true
+    "voorraadkast": true,
+    "plusAfgewezen": [
+      710272,
+      359052
+    ]
   },
   {
     "id": "bosui",
