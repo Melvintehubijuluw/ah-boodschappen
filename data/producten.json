@@ -23,6 +23,18 @@
     "inhoudHandmatig": false,
     "bijgewerkt": "2026-11-15"
   },
+  "3372": {
+    "id": 3372,
+    "titel": "AH Keukenzout met jodium",
+    "merk": "AH",
+    "verpakking": "1 kg",
+    "inhoud": {
+      "waarde": 1000,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": false,
+    "bijgewerkt": "2026-12-13"
+  },
   "4164": {
     "id": 4164,
     "titel": "AH Courgette",
@@ -71,6 +83,18 @@
     "inhoudHandmatig": false,
     "bijgewerkt": "2026-11-15"
   },
+  "48896": {
+    "id": 48896,
+    "titel": "AH Olijfolie traditioneel",
+    "merk": "AH",
+    "verpakking": "0,5 l",
+    "inhoud": {
+      "waarde": 500,
+      "eenheid": "ml"
+    },
+    "inhoudHandmatig": false,
+    "bijgewerkt": "2026-12-13"
+  },
   "54074": {
     "id": 54074,
     "titel": "AH Komkommer",
@@ -79,6 +103,18 @@
     "inhoud": {
       "waarde": 1,
       "eenheid": "stuk"
+    },
+    "inhoudHandmatig": false,
+    "bijgewerkt": "2026-12-13"
+  },
+  "58055": {
+    "id": 58055,
+    "titel": "AH Olijfolie traditioneel",
+    "merk": "AH",
+    "verpakking": "1 l",
+    "inhoud": {
+      "waarde": 1000,
+      "eenheid": "ml"
     },
     "inhoudHandmatig": false,
     "bijgewerkt": "2026-12-13"
@@ -105,7 +141,7 @@
       "eenheid": "g"
     },
     "inhoudHandmatig": false,
-    "bijgewerkt": "2026-11-15"
+    "bijgewerkt": "2026-12-13"
   },
   "111767": {
     "id": 111767,
@@ -177,7 +213,7 @@
       "eenheid": "stuk"
     },
     "inhoudHandmatig": false,
-    "bijgewerkt": "2026-11-15"
+    "bijgewerkt": "2026-12-13"
   },
   "140101": {
     "id": 140101,
@@ -213,7 +249,7 @@
       "eenheid": "g"
     },
     "inhoudHandmatig": false,
-    "bijgewerkt": "2026-11-15"
+    "bijgewerkt": "2026-12-13"
   },
   "162513": {
     "id": 162513,
@@ -239,6 +275,18 @@
     "inhoudHandmatig": false,
     "bijgewerkt": "2026-11-15"
   },
+  "169813": {
+    "id": 169813,
+    "titel": "AH Bosui",
+    "merk": "AH",
+    "verpakking": "per bosje",
+    "inhoud": {
+      "waarde": 125,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": false,
+    "bijgewerkt": "2026-12-13"
+  },
   "170655": {
     "id": 170655,
     "titel": "AH Groene pesto",
@@ -259,6 +307,18 @@
     "inhoud": {
       "waarde": 400,
       "eenheid": "g"
+    },
+    "inhoudHandmatig": false,
+    "bijgewerkt": "2026-12-13"
+  },
+  "185775": {
+    "id": 185775,
+    "titel": "AH Biologisch Witte wijnazijn",
+    "merk": "AH Biologisch",
+    "verpakking": "250 ml",
+    "inhoud": {
+      "waarde": 250,
+      "eenheid": "ml"
     },
     "inhoudHandmatig": false,
     "bijgewerkt": "2026-12-13"
@@ -298,6 +358,18 @@
     },
     "inhoudHandmatig": true,
     "bijgewerkt": "2026-11-15"
+  },
+  "197974": {
+    "id": 197974,
+    "titel": "AH Zwarte peper gemalen",
+    "merk": "AH",
+    "verpakking": "50 g",
+    "inhoud": {
+      "waarde": 50,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": false,
+    "bijgewerkt": "2026-12-13"
   },
   "197977": {
     "id": 197977,
@@ -467,6 +539,18 @@
     "inhoudHandmatig": false,
     "bijgewerkt": "2026-12-13"
   },
+  "397382": {
+    "id": 397382,
+    "titel": "Vivera Plantaardige kipkrokant schnitzel",
+    "merk": "Vivera",
+    "verpakking": "200 g",
+    "inhoud": {
+      "waarde": 2,
+      "eenheid": "stuk"
+    },
+    "inhoudHandmatig": false,
+    "bijgewerkt": "2026-12-13"
+  },
   "403602": {
     "id": 403602,
     "titel": "AH Tomaten ketchup",
@@ -514,6 +598,30 @@
     },
     "inhoudHandmatig": false,
     "bijgewerkt": "2026-11-15"
+  },
+  "418209": {
+    "id": 418209,
+    "titel": "Natuurfarm de Boed Maïs scharreleieren M L",
+    "merk": "Natuurfarm de Boed",
+    "verpakking": "30 stuks",
+    "inhoud": {
+      "waarde": 30,
+      "eenheid": "stuk"
+    },
+    "inhoudHandmatig": true,
+    "bijgewerkt": "2026-12-13"
+  },
+  "429615": {
+    "id": 429615,
+    "titel": "De Zaanse Hoeve Roomboter ongezouten",
+    "merk": "De Zaanse Hoeve",
+    "verpakking": "250 g",
+    "inhoud": {
+      "waarde": 250,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": false,
+    "bijgewerkt": "2026-12-13"
   },
   "429777": {
     "id": 429777,
@@ -633,7 +741,7 @@
       "eenheid": "g"
     },
     "inhoudHandmatig": false,
-    "bijgewerkt": "2026-11-15"
+    "bijgewerkt": "2026-12-13"
   },
   "470617": {
     "id": 470617,
@@ -791,6 +899,18 @@
     "inhoudHandmatig": false,
     "bijgewerkt": "2026-11-15"
   },
+  "514748": {
+    "id": 514748,
+    "titel": "De Zaanse Hoeve Ongezouten roomboter",
+    "merk": "De Zaanse Hoeve",
+    "verpakking": "500 g",
+    "inhoud": {
+      "waarde": 500,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": false,
+    "bijgewerkt": "2026-12-13"
+  },
   "516979": {
     "id": 516979,
     "titel": "AH Gerookte zalm 30% verlaagd in zout",
@@ -909,7 +1029,19 @@
       "eenheid": "stuk"
     },
     "inhoudHandmatig": false,
-    "bijgewerkt": "2026-11-15"
+    "bijgewerkt": "2026-12-13"
+  },
+  "563704": {
+    "id": 563704,
+    "titel": "AH Terra Plantaardige krokante kipschnitzel",
+    "merk": "AH Terra",
+    "verpakking": "220 g",
+    "inhoud": {
+      "waarde": 2,
+      "eenheid": "stuk"
+    },
+    "inhoudHandmatig": true,
+    "bijgewerkt": "2026-12-13"
   },
   "563706": {
     "id": 563706,
@@ -1138,18 +1270,6 @@
     },
     "inhoudHandmatig": false,
     "bijgewerkt": "2026-11-15"
-  },
-  "597627": {
-    "id": 597627,
-    "titel": "AH Ramen noedels",
-    "merk": "AH",
-    "verpakking": "250 g",
-    "inhoud": {
-      "waarde": 250,
-      "eenheid": "g"
-    },
-    "inhoudHandmatig": false,
-    "bijgewerkt": "2026-12-13"
   },
   "600702": {
     "id": 600702,

@@ -324,7 +324,8 @@
     "eenheid": "stuk",
     "standaard": true,
     "producten": [
-      130273
+      130273,
+      418209
     ],
     "zoekterm": "eieren",
     "houdbaarheidDagen": 21,
@@ -631,13 +632,15 @@
   },
   {
     "id": "vega-crispy-burger",
-    "naam": "Plantaardige crispy chicken burger",
+    "naam": "Plantaardige krokante kipschnitzel",
     "eenheid": "stuk",
     "producten": [
+      563704,
+      397382,
       563663
     ],
-    "zoekterm": "vivera crispy chicken",
-    "houdbaarheidDagen": 14
+    "zoekterm": "plantaardige krokante kipschnitzel",
+    "houdbaarheidDagen": 10
   },
   {
     "id": "hamburgerbroodjes",
@@ -872,6 +875,74 @@
     ],
     "zoekterm": "bouillon groente",
     "houdbaarheidDagen": 365,
+    "voorraadkast": true
+  },
+  {
+    "id": "bosui",
+    "naam": "Bosui",
+    "eenheid": "g",
+    "producten": [
+      169813
+    ],
+    "zoekterm": "bosui",
+    "houdbaarheidDagen": 5,
+    "bederfelijk": true
+  },
+  {
+    "id": "olijfolie",
+    "naam": "Olijfolie (traditioneel)",
+    "eenheid": "ml",
+    "producten": [
+      58055,
+      48896
+    ],
+    "zoekterm": "olijfolie traditioneel",
+    "houdbaarheidDagen": 540,
+    "voorraadkast": true
+  },
+  {
+    "id": "roomboter",
+    "naam": "Roomboter ongezouten",
+    "eenheid": "g",
+    "producten": [
+      514748,
+      429615
+    ],
+    "zoekterm": "roomboter ongezouten",
+    "houdbaarheidDagen": 60,
+    "voorraadkast": true
+  },
+  {
+    "id": "wittewijnazijn",
+    "naam": "Witte wijnazijn",
+    "eenheid": "ml",
+    "producten": [
+      185775
+    ],
+    "zoekterm": "witte wijnazijn",
+    "houdbaarheidDagen": 730,
+    "voorraadkast": true
+  },
+  {
+    "id": "zout",
+    "naam": "Keukenzout",
+    "eenheid": "g",
+    "producten": [
+      3372
+    ],
+    "zoekterm": "keukenzout",
+    "houdbaarheidDagen": 1825,
+    "voorraadkast": true
+  },
+  {
+    "id": "zwarte-peper",
+    "naam": "Zwarte peper gemalen",
+    "eenheid": "g",
+    "producten": [
+      197974
+    ],
+    "zoekterm": "zwarte peper gemalen",
+    "houdbaarheidDagen": 730,
     "voorraadkast": true
   }
 ]

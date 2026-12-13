@@ -549,5 +549,83 @@
     ],
     "ahLijst": "https://www.ah.nl/favorieten/lijst/e0726a82-893b-4601-96a7-15d1318186aa",
     "toegevoegd": "2026-12-13"
+  },
+  {
+    "id": "mediterraans-roerei-witte-kaas",
+    "naam": "Mediterraans roerei met witte kaas",
+    "maaltijd": "diner",
+    "porties": 2,
+    "bron": "https://www.hellofresh.nl/recipes/mediterranean-style-scrambled-eggs-65eefb2203841ae151ba992c",
+    "tags": [
+      "vega",
+      "ei",
+      "aardappel"
+    ],
+    "ingredienten": [
+      {
+        "artikel": "komkommer",
+        "hoeveelheid": 1
+      },
+      {
+        "artikel": "snoeptomaten",
+        "hoeveelheid": 250,
+        "omschrijving": "i.p.v. 3 tomaten"
+      },
+      {
+        "artikel": "bosui",
+        "hoeveelheid": 31,
+        "omschrijving": "1/4 bosje"
+      },
+      {
+        "artikel": "veldsla",
+        "hoeveelheid": 40,
+        "omschrijving": "i.p.v. mesclun"
+      },
+      {
+        "artikel": "eieren",
+        "hoeveelheid": 4
+      },
+      {
+        "artikel": "witte-kaas",
+        "hoeveelheid": 100
+      },
+      {
+        "artikel": "aardappelpartjes-knoflook-rozemarijn",
+        "hoeveelheid": 600,
+        "omschrijving": "1 zak, i.p.v. ovenaardappelparten"
+      },
+      {
+        "artikel": "vega-crispy-burger",
+        "hoeveelheid": 2,
+        "omschrijving": "1 pak, toegevoegd"
+      },
+      {
+        "artikel": "olijfolie",
+        "hoeveelheid": 15,
+        "omschrijving": "1 eetlepel"
+      },
+      {
+        "artikel": "roomboter",
+        "hoeveelheid": 15,
+        "omschrijving": "1 eetlepel"
+      },
+      {
+        "artikel": "wittewijnazijn",
+        "hoeveelheid": 5,
+        "omschrijving": "1 theelepel"
+      },
+      {
+        "artikel": "zout",
+        "hoeveelheid": 2,
+        "omschrijving": "naar smaak"
+      },
+      {
+        "artikel": "zwarte-peper",
+        "hoeveelheid": 1,
+        "omschrijving": "naar smaak"
+      }
+    ],
+    "ahLijst": "https://www.ah.nl/favorieten/lijst/18b0fc3f-e585-49a4-9a2d-ed4186bad87a",
+    "toegevoegd": "2026-12-13"
   }
 ]

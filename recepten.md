@@ -2,7 +2,7 @@
 
 > Automatisch gemaakt uit `data/recepten.json`. Niet met de hand bewerken: gebruik `/recept` of vraag het Claude.
 
-**9 van 18 recepten**: tot 18 mogen recepten vaker terugkomen.
+**10 van 18 recepten**: tot 18 mogen recepten vaker terugkomen.
 
 | Recept | Tags | Laatst gegeten | AH-lijstje |
 |---|---|---|---|
@@ -15,6 +15,7 @@
 | [Vega shoarma wraps](#vega-shoarma-wraps) | vega, wraps | nog niet | [lijstje](https://www.ah.nl/favorieten/lijst/bf9ca6cf-b1cf-45e1-b4db-d9315e4fce84) |
 | [Vega flatbreads met vega shoarma](#vega-flatbreads-shoarma) | vega, flatbread | nog niet | [lijstje](https://www.ah.nl/favorieten/lijst/68f7e9b5-16b6-4c70-935e-c7bddfc20ba6) |
 | [Currysoep met noedels & gyoza](#currysoep-noedels-gyoza) | vega, noedels, soep | nog niet | [lijstje](https://www.ah.nl/favorieten/lijst/e0726a82-893b-4601-96a7-15d1318186aa) |
+| [Mediterraans roerei met witte kaas](#mediterraans-roerei-witte-kaas) | vega, ei, aardappel | nog niet | [lijstje](https://www.ah.nl/favorieten/lijst/18b0fc3f-e585-49a4-9a2d-ed4186bad87a) |
 
 <a id="groene-pizza"></a>
 ## Groene pizza
@@ -116,7 +117,7 @@
 
 **Ingrediënten**
 
-- 2 stuks Plantaardige crispy chicken burger — 1 pak · AH: Vivera Plantaardige crispy chicken burger
+- 2 stuks Plantaardige krokante kipschnitzel — 1 pak · AH: AH Terra Plantaardige krokante kipschnitzel
 - 2 stuks Luxe hamburgerbroodjes — 2 broodjes · AH: AH Luxe hamburger broodjes
 - 600 g Aardappelkroketjes (diepvries) — 1 zak · AH: AH Aardappelkroketjes
 - 42,5 g Veldsla — ½ zak · AH: AH Veldsla
@@ -147,7 +148,7 @@
 
 - 100 g Augurken groot zoetzuur — 2 augurken · voorraadkast · AH: AH Augurken groot zoetzuur
 - 600 g Aardappelpartjes knoflook en rozemarijn (diepvries) — 1 zak · AH: AH Aardappelpartjes knoflook en rozemarijn
-- 2 stuks Plantaardige crispy chicken burger — 1 pak · AH: Vivera Plantaardige crispy chicken burger
+- 2 stuks Plantaardige krokante kipschnitzel — 1 pak · AH: AH Terra Plantaardige krokante kipschnitzel
 - 42,5 g Veldsla — ½ zak · AH: AH Veldsla
 - 250 g Snoeptomaten — AH: AH Snoepgroente tomaat
 - 100 g Witte kaas 40+ — ½ pakje · AH: AH Witte kaas 40+
@@ -216,3 +217,28 @@
 - 10 g Groentebouillon (blokjes) — 1 blokje · voorraadkast · AH: AH Bouillon groente
 - 30 ml Sojasaus — 2 eetlepels · voorraadkast · AH: AH Sojasaus
 - 30 ml Ketjap manis — 2 eetlepels · voorraadkast · AH: AH Ketjap manis
+
+<a id="mediterraans-roerei-witte-kaas"></a>
+## Mediterraans roerei met witte kaas
+
+**Maaltijd:** diner  
+**Porties:** 2  
+**Tags:** vega, ei, aardappel  
+**Bron:** [www.hellofresh.nl](https://www.hellofresh.nl/recipes/mediterranean-style-scrambled-eggs-65eefb2203841ae151ba992c)  
+**AH-lijstje:** https://www.ah.nl/favorieten/lijst/18b0fc3f-e585-49a4-9a2d-ed4186bad87a
+
+**Ingrediënten**
+
+- 1 stuk Komkommer — AH: AH Komkommer
+- 250 g Snoeptomaten — i.p.v. 3 tomaten · AH: AH Snoepgroente tomaat
+- 31 g Bosui — 1/4 bosje · AH: AH Bosui
+- 40 g Veldsla — i.p.v. mesclun · AH: AH Veldsla
+- 4 stuks Scharreleieren M — AH: AH Verse scharreleieren M
+- 100 g Witte kaas 40+ — AH: AH Witte kaas 40+
+- 600 g Aardappelpartjes knoflook en rozemarijn (diepvries) — 1 zak, i.p.v. ovenaardappelparten · AH: AH Aardappelpartjes knoflook en rozemarijn
+- 2 stuks Plantaardige krokante kipschnitzel — 1 pak, toegevoegd · AH: AH Terra Plantaardige krokante kipschnitzel
+- 15 ml Olijfolie (traditioneel) — 1 eetlepel · voorraadkast · AH: AH Olijfolie traditioneel
+- 15 g Roomboter ongezouten — 1 eetlepel · voorraadkast · AH: De Zaanse Hoeve Ongezouten roomboter
+- 5 ml Witte wijnazijn — 1 theelepel · voorraadkast · AH: AH Biologisch Witte wijnazijn
+- 2 g Keukenzout — naar smaak · voorraadkast · AH: AH Keukenzout met jodium
+- 1 g Zwarte peper gemalen — naar smaak · voorraadkast · AH: AH Zwarte peper gemalen
