@@ -238,7 +238,7 @@
     "zoekterm": "chilli oil",
     "houdbaarheidDagen": 365,
     "bederfelijk": false,
-    "verbruikPerWeek": 190
+    "verbruikPerWeek": 25
   },
   {
     "id": "courgette",
@@ -345,10 +345,11 @@
     "standaard": true,
     "voorraadkast": false,
     "producten": [
-      130273,
+      130273
+    ],
+    "afgewezen": [
       418209
     ],
-    "afgewezen": [],
     "plus": [
       361094
     ],
@@ -360,7 +361,8 @@
     "zoekterm": "eieren",
     "houdbaarheidDagen": 21,
     "bederfelijk": false,
-    "verbruikPerWeek": 20
+    "verbruikPerWeek": 20,
+    "notitie": "Doos van 20 (standaardlijst); de 30-doos is afgewezen om de maat."
   },
   {
     "id": "eiwitrijk-flatbread",
@@ -1128,7 +1130,7 @@
     "zoekterm": "protein mousse",
     "houdbaarheidDagen": 21,
     "bederfelijk": false,
-    "verbruikPerWeek": 2000,
+    "verbruikPerWeek": 1200,
     "notitie": "10 bakjes per week (2 per dag, 5 dagen)."
   },
   {

@@ -88,17 +88,6 @@
       "besparing": 0
     },
     {
-      "productId": 591782,
-      "winkel": "ah",
-      "titel": "Go-Tan Crispy chilli oil",
-      "artikel": "chili-olie",
-      "aantal": 1,
-      "kosten": 4.15,
-      "reden": "nodig",
-      "toelichting": "normale prijs: €21,84/kg, 1× (100 g nodig, 90 g extra)",
-      "besparing": 0
-    },
-    {
       "productId": 582336,
       "winkel": "ah",
       "titel": "AH Zakje met banaan plakjes",
@@ -121,14 +110,14 @@
       "besparing": 0
     },
     {
-      "productId": 418209,
+      "productId": 130273,
       "winkel": "ah",
-      "titel": "Natuurfarm de Boed Maïs scharreleieren M L",
+      "titel": "AH Verse scharreleieren M",
       "artikel": "eieren",
       "aantal": 1,
-      "kosten": 8.49,
+      "kosten": 6.99,
       "reden": "nodig",
-      "toelichting": "normale prijs: €0,28/stuk, 1× (14 stuks nodig, 16 stuks extra)",
+      "toelichting": "normale prijs: €0,35/stuk, 1× (14 stuks nodig, 6 stuks extra)",
       "besparing": 0
     },
     {
@@ -312,10 +301,10 @@
       "winkel": "ah",
       "titel": "AH Protein mousse chocoladesmaak",
       "artikel": "protein-mousse-chocolade",
-      "aantal": 10,
-      "kosten": 14.9,
+      "aantal": 6,
+      "kosten": 8.94,
       "reden": "nodig",
-      "toelichting": "normale prijs: €7,45/kg, 10×",
+      "toelichting": "normale prijs: €7,45/kg, 6×",
       "besparing": 0
     },
     {
@@ -562,7 +551,7 @@
     "zout": 100,
     "zwarte-peper": 10
   },
-  "totaal": 144.82,
+  "totaal": 133.21,
   "besparing": 4.94,
   "totaalPlus": 0,
   "plusVoordeel": 0
