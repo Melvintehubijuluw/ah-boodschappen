@@ -75,7 +75,13 @@
     ],
     "zoekterm": "kattenbakvulling",
     "houdbaarheidDagen": 730,
-    "verbruikPerWeek": 6000
+    "verbruikPerWeek": 6000,
+    "plusAfgewezen": [
+      535410,
+      441726,
+      375253,
+      342361
+    ]
   },
   {
     "id": "tortilla-wraps",
@@ -103,6 +109,10 @@
       553894,
       632227,
       263084
+    ],
+    "plus": [
+      908073,
+      451251
     ]
   },
   {
@@ -927,6 +937,9 @@
       564356,
       792983,
       792987
+    ],
+    "plus": [
+      900922
     ]
   },
   {
@@ -1004,6 +1017,9 @@
     "notitie": "Altijd de zak van 500 g (±4 stuks), niet het pak met 2 stuks.",
     "afgewezen": [
       123865
+    ],
+    "plusAfgewezen": [
+      455440
     ]
   },
   {
@@ -1226,6 +1242,12 @@
     "plusAfgewezen": [
       710272,
       359052
+    ],
+    "plus": [
+      272772,
+      471953,
+      976807,
+      797827
     ]
   },
   {
@@ -1237,7 +1259,10 @@
     ],
     "zoekterm": "bosui",
     "houdbaarheidDagen": 5,
-    "bederfelijk": true
+    "bederfelijk": true,
+    "plusAfgewezen": [
+      114119
+    ]
   },
   {
     "id": "olijfolie",

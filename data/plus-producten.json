@@ -167,6 +167,20 @@
     "categorie": "Huishouden › Wasmiddel, wasverzachter › Wasmiddel",
     "slug": "witte-reus-vloeibaar-wasmiddel-kleur-19sc-fles-855-ml-244668"
   },
+  "272772": {
+    "id": 272772,
+    "titel": "PLUS Bouillonblokjes groenten",
+    "merk": "PLUS",
+    "verpakking": "12 st",
+    "inhoud": {
+      "waarde": 120,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": true,
+    "bijgewerkt": "2026-12-13",
+    "categorie": "Sauzen, soepen, conserven, smaakmakers › Soep › Bouillon, fond",
+    "slug": "plus-bouillonblokjes-groenten-doos-12-st-272772"
+  },
   "290277": {
     "id": 290277,
     "titel": "Witte Reus Vloeibaar wasmiddel wit 19sc",
@@ -236,6 +250,34 @@
     "bijgewerkt": "2026-12-13",
     "categorie": "Broodbeleg, ontbijtgranen › Broodbeleg zoet, hartig › Pindakaas",
     "slug": "plus-100-pindakaas-met-stukjes-pinda-pot-350-g-445886"
+  },
+  "451251": {
+    "id": 451251,
+    "titel": "Santa Maria Tortilla wrap met volkorentarwe L 6st",
+    "merk": "Santa Maria",
+    "verpakking": "6 st",
+    "inhoud": {
+      "waarde": 370,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": true,
+    "bijgewerkt": "2026-12-13",
+    "categorie": "Pasta, rijst, wereldkeukens › Mexicaanse keuken › Wrap, tortilla, burrito, taco",
+    "slug": "santa-maria-tortilla-wrap-met-volkorentarwe-l-6st-zak-6-st-451251"
+  },
+  "471953": {
+    "id": 471953,
+    "titel": "Maggi Bouillon groente veg 12 blokjes",
+    "merk": "Maggi",
+    "verpakking": "12 st",
+    "inhoud": {
+      "waarde": 120,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": true,
+    "bijgewerkt": "2026-12-13",
+    "categorie": "Sauzen, soepen, conserven, smaakmakers › Soep › Bouillon, fond",
+    "slug": "maggi-bouillon-groente-veg-12-blokjes-doos-12-st-471953"
   },
   "494362": {
     "id": 494362,
@@ -433,6 +475,20 @@
     "categorie": "Huishouden › Wasmiddel, wasverzachter › Wasmiddel",
     "slug": "robijn-vloeibaar-k-k-black-velvet-beauty-fles-665-ml-791315"
   },
+  "797827": {
+    "id": 797827,
+    "titel": "Knorr Bouillon groenten",
+    "merk": "Knorr",
+    "verpakking": "15 st",
+    "inhoud": {
+      "waarde": 150,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": true,
+    "bijgewerkt": "2026-12-13",
+    "categorie": "Sauzen, soepen, conserven, smaakmakers › Soep › Bouillon, fond",
+    "slug": "knorr-bouillon-groenten-doos-15-st-797827"
+  },
   "815450": {
     "id": 815450,
     "titel": "PLUS Vloeibaar wasmiddel wit 22sc",
@@ -446,6 +502,34 @@
     "bijgewerkt": "2026-12-13",
     "categorie": "Huishouden › Wasmiddel, wasverzachter › Wasmiddel",
     "slug": "plus-vloeibaar-wasmiddel-wit-22sc-fles-1100-ml-815450"
+  },
+  "900922": {
+    "id": 900922,
+    "titel": "PLUS Aardappelpartjes gekruid",
+    "merk": "PLUS",
+    "verpakking": "500 g",
+    "inhoud": {
+      "waarde": 500,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": false,
+    "bijgewerkt": "2026-12-13",
+    "categorie": "Aardappelen, groente, fruit › Aardappelen › Krieltjes, partjes",
+    "slug": "plus-aardappelpartjes-gekruid-zak-500-g-900922"
+  },
+  "908073": {
+    "id": 908073,
+    "titel": "La Morena Tortilla volkoren",
+    "merk": "La Morena",
+    "verpakking": "6 st",
+    "inhoud": {
+      "waarde": 370,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": true,
+    "bijgewerkt": "2026-12-13",
+    "categorie": "Pasta, rijst, wereldkeukens › Mexicaanse keuken › Wrap, tortilla, burrito, taco",
+    "slug": "la-morena-tortilla-volkoren-zak-6-st-908073"
   },
   "942710": {
     "id": 942710,
@@ -502,5 +586,19 @@
     "bijgewerkt": "2026-12-13",
     "categorie": "Huishouden › Wasmiddel, wasverzachter › Wasmiddel",
     "slug": "fleuril-black-vloeibaar-wasmiddel-29sc-fles-1305-ml-966455"
+  },
+  "976807": {
+    "id": 976807,
+    "titel": "Maggi Groentebouillon 8 blokjes",
+    "merk": "Maggi",
+    "verpakking": "8 st",
+    "inhoud": {
+      "waarde": 80,
+      "eenheid": "g"
+    },
+    "inhoudHandmatig": true,
+    "bijgewerkt": "2026-12-13",
+    "categorie": "Sauzen, soepen, conserven, smaakmakers › Soep › Bouillon, fond",
+    "slug": "maggi-groentebouillon-8-blokjes-doos-8-st-976807"
   }
 }
