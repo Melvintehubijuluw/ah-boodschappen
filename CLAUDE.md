@@ -1,6 +1,6 @@
 # AH-boodschappenbesteller
 
-Wekelijkse Albert Heijn-bestelling voor een huishouden van 2 personen. Claude plant het menu, houdt de voorraad bij, zoekt de bonus uit en vult de winkelmand op ah.nl. **Afrekenen en een bezorgmoment kiezen doet de gebruiker altijd zelf.** Alle tekst naar de gebruiker en alle bestanden zijn in het Nederlands.
+Wekelijkse Albert Heijn-bestelling voor een huishouden van 2 personen. Claude plant het menu, houdt de voorraad bij, zoekt de bonus uit en vult de winkelmand op ah.nl. Wat bij PLUS goedkoper is, halen de gebruikers zelf op zondag (afvinklijst). **Afrekenen en een bezorgmoment kiezen doet de gebruiker altijd zelf.** Alle tekst naar de gebruiker en alle bestanden zijn in het Nederlands.
 
 ## Commando's (skills)
 
@@ -32,6 +32,16 @@ Wekelijkse Albert Heijn-bestelling voor een huishouden van 2 personen. Claude pl
 - **Basisingrediënten** (zout, olie, kruiden, bouillon) staan in het recept met `voorraadkast: true`. Bestel ze alleen als de voorraad laag is.
 - **Online recepten:** sla alleen de ingrediënten op en link naar de bron. Neem de bereidingstekst niet over (auteursrecht). Bij eigen recepten mag de bereiding er wel in.
 
+**PLUS (zelf halen)**
+- Winkel: PLUS Berkenbosch, Molenlaan 8, Beetsterzwaag (winkelnummer 905). De gebruikers gaan er op **zondag** heen, op de fiets of met de auto. Ze bestellen nooit online bij PLUS.
+- PLUS-acties lopen van woensdag t/m dinsdag. Telt de actie die geldt op de zondag vóór de AH-bezorging.
+- Per artikel wint de laagste prijs per eenheid over AH en PLUS. Bij gelijke prijs wint AH.
+- **Drempel:** we gaan alleen naar PLUS als dat samen minstens **€5** bespaart, of als er iets nodig is dat alleen PLUS heeft. Anders gaat alles naar AH.
+- Verse producten mogen ook van PLUS komen.
+- PLUS geeft maximaal 5 dezelfde aanbiedingen per klant; bij 6 of meer vervalt de korting.
+- PLUS-producten koppelen volgt dezelfde vervangersregel (zelfde product, ander merk of verpakking): `plus` en `plusAfgewezen` in het artikel.
+- Het AH-minimum van €50 geldt alleen voor het AH-deel.
+
 **Standaardlijst**
 - Op ah.nl staat het lijstje "Standaardlijst": https://www.ah.nl/favorieten/lijst/0cbfb39e-0394-42fb-afa3-113f4eefe30c
 - De gebruikers voegen daar zelf producten aan toe of halen ze weg. Elke `/weekbestelling` begint daarom met `web standaardlijst` en daarna `standaardlijst '<json>'`, om de standaardartikelen bij te werken.
@@ -56,6 +66,7 @@ Wekelijkse Albert Heijn-bestelling voor een huishouden van 2 personen. Claude pl
 
 - `npm run ah -- <opdracht>` is de CLI (`src/cli.ts`). `npm run ah -- --help` toont alle opdrachten. Alle rekenwerk zit in de CLI: reken niet zelf, maar draai de CLI en presenteer het resultaat.
 - **Bonus, prijzen en zoeken** gaan via de AH-app-API zonder login (`src/ah/`). Een wekelijkse steekproef tegen ah.nl is gewenst: wijken prijzen af, meld het dan.
+- **PLUS** gaat via de zoekfunctie van plus.nl zonder login (`src/plus/`), met onze winkel ingesteld. plus.nl draait op OutSystems; de versiecodes in elk verzoek ververst de client zelf als PLUS de site bijwerkt. `npm run ah -- prijzen` zoekt bij PLUS op de zoekterm van elk artikel. Live-test: `PLUS_LIVE=1 npx vitest run src/plus`. Werkt PLUS niet, dan rekent het advies alleen met AH.
 - **Ingelogde acties** (winkelmand, favorietenlijstjes) gaan via **Claude in Chrome** op een ah.nl-tabblad.
   - `npm run ah -- web <opdracht>` geeft JavaScript dat je met `javascript_tool` uitvoert. Het gebruikt het `/gql`-adres van de website met de login-cookies van de gebruiker.
   - Voer nooit wachtwoorden in. Is de gebruiker uitgelogd, vraag dan om in te loggen.
@@ -63,6 +74,7 @@ Wekelijkse Albert Heijn-bestelling voor een huishouden van 2 personen. Claude pl
 - **Data** (alles JSON, gevalideerd met zod in `src/data/schema.ts`):
   - `data/artikelen.json`: behoeften los van merk. `producten[0]` is het standaardproduct, de rest zijn goedgekeurde vervangers.
   - `data/producten.json`: AH-producten met inhoud per verpakking.
+  - `data/plus-producten.json`: PLUS-producten (sleutel = PLUS-artikelnummer) met inhoud en afdeling.
   - `data/recepten.json`: bron van `recepten.md`. Bewerk `recepten.md` nooit met de hand; draai `recepten-md`.
   - `data/voorraad.json`: laatste telling.
   - `data/vooruit.json`: vooruit gekochte producten.

@@ -30,6 +30,7 @@ Bepaal per ingrediënt het artikel, een behoefte los van merk (zie `data/artikel
 1. Zoek per nieuw artikel met `npm run ah -- zoek <term> -n 10`.
 2. Kies het **goedkoopste geschikte** product op prijs per eenheid. Let op een passende verpakking: een grote pot is goedkoper per kg, maar alleen zinvol als het opraakt of lang houdbaar is.
 3. Draai `npm run ah -- product <id...>` om het product vast te leggen en de inhoud te controleren. Is de inhoud onbekend, gebruik `--inhoud`.
+   - Het AH-product blijft het standaardproduct (voor het AH-lijstje). PLUS-producten koppelt `/weekbestelling` via `plus-kandidaten`. Zoek alleen nu al bij PLUS (`plus-zoek`) als de gebruiker daarom vraagt.
 4. Laat de gebruiker één overzicht zien met per ingrediënt: hoeveelheid, gekozen product, prijs, prijs per eenheid en "voorraadkast" waar dat geldt. De gebruiker keurt goed of past aan.
 
 ## 4. Opslaan

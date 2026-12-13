@@ -1,5 +1,5 @@
 // Kiest per artikel welk product en hoeveel we bestellen, inclusief inslaan bij echte bonus.
-import type { Artikel } from "../data/schema.js";
+import type { Artikel, Winkel } from "../data/schema.js";
 import type { Actie, Eenheid, ProductPrijs } from "../types.js";
 import { parseActie } from "./actie.js";
 import { formatEenheidsprijs, formatEuro, formatHoeveelheid } from "./eenheden.js";
@@ -11,6 +11,10 @@ export interface Kandidaat {
   /** Inhoud per verpakking, in de eenheid van het artikel. */
   inhoud: number;
   prijs: ProductPrijs;
+  /** Standaard "ah". */
+  winkel?: Winkel;
+  /** Maximaal aantal verpakkingen (PLUS: max 5 dezelfde aanbiedingen, anders vervalt de korting). */
+  maxAantal?: number;
 }
 
 export interface Behoefte {
@@ -25,6 +29,7 @@ export interface Behoefte {
 
 export interface Aankoop {
   productId: number;
+  winkel: Winkel;
   titel: string;
   aantal: number;
   kosten: number;
@@ -46,6 +51,8 @@ interface Optie {
   k: Kandidaat;
   actie: Actie;
   groep: number;
+  /** Maximaal aantal verpakkingen. */
+  max: number;
 }
 
 const kostenVan = (o: Optie, aantal: number): number => kosten(aantal, o.k.prijs, o.actie);
@@ -72,7 +79,7 @@ export function bepaalAankoop(
       meldingen.push(`${k.titel}: actie "${actie.omschrijving}" niet herkend, gerekend zonder actie.`);
       actie = { soort: "geen" };
     }
-    geldig.push({ k, actie, groep: actie.soort === "groep" ? actie.aantal : 1 });
+    geldig.push({ k, actie, groep: actie.soort === "groep" ? actie.aantal : 1, max: k.maxAantal ?? Infinity });
   }
   if (geldig.length === 0) {
     if (tekort > 0 || kandidaten.length > 0) meldingen.push(`${b.artikelId}: geen bruikbaar product gevonden.`);
@@ -88,6 +95,7 @@ export function bepaalAankoop(
     let besteKosten = Infinity;
     for (const o of geldig) {
       const aantal = Math.ceil(tekort / o.k.inhoud - EPS);
+      if (aantal > o.max) continue;
       const nuttig = Math.min(aantal * o.k.inhoud, max);
       const kst = kostenVan(o, aantal);
       const score = kst / nuttig;
@@ -102,7 +110,7 @@ export function bepaalAankoop(
       const { o, aantal } = basis;
       const grens = kostenVan(o, aantal) + 0.005;
       for (let q = aantal + o.groep - 1; q > aantal; q--) {
-        if (kostenVan(o, q) <= grens && q * o.k.inhoud <= max + EPS) {
+        if (q <= o.max && kostenVan(o, q) <= grens && q * o.k.inhoud <= max + EPS) {
           basis = { o, aantal: q };
           break;
         }
@@ -125,10 +133,11 @@ export function bepaalAankoop(
     }
     if (keuze) {
       let aantal = Math.floor(max / keuze.k.inhoud + EPS);
+      aantal = Math.min(aantal, keuze.max);
       aantal = Math.floor(aantal / keuze.groep) * keuze.groep;
       aantal = Math.max(aantal, Math.ceil(tekort / keuze.k.inhoud - EPS));
       const basisHoeveelheid = basis ? basis.aantal * basis.o.k.inhoud : 0;
-      if (aantal > 0 && aantal * keuze.k.inhoud > basisHoeveelheid + EPS) inslaan = { o: keuze, aantal };
+      if (aantal > 0 && aantal <= keuze.max && aantal * keuze.k.inhoud > basisHoeveelheid + EPS) inslaan = { o: keuze, aantal };
     }
   }
 
@@ -159,6 +168,7 @@ function maakAankoop(o: Optie, aantal: number, tekort: number, referentie: numbe
 
   return {
     productId: o.k.productId,
+    winkel: o.k.winkel ?? "ah",
     titel: o.k.titel,
     aantal,
     kosten: kst,

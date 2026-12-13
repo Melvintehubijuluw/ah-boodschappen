@@ -1,6 +1,6 @@
 ---
 name: weekbestelling
-description: De wekelijkse AH-bestelling, van voorraad tot gevulde winkelmand. Gebruik bij /weekbestelling, "weekmenu", "boodschappen bestellen" of na de zondagsherinnering.
+description: De wekelijkse AH-bestelling plus de PLUS-boodschappen, van voorraad tot gevulde winkelmand en afvinklijst. Gebruik bij /weekbestelling, "weekmenu", "boodschappen bestellen" of na de zondagsherinnering.
 ---
 
 # Weekbestelling
@@ -10,7 +10,8 @@ Volg de stappen in volgorde. De afspraken in `CLAUDE.md` gelden. Reken niet zelf
 ## 0. Voorbereiden
 1. Draai `git pull`, en daarna `npm run ah -- status` en `npm run ah -- controle`.
    - Meldt `controle` problemen (inhoud onbekend, houdbaarheid of verbruik ontbreekt), los ze eerst op. Schat de houdbaarheid zelf voorzichtig in; vraag het verbruik aan de gebruiker.
-2. Draai `npm run ah -- prijzen` (bonus en prijzen van de bezorgweek; standaard bezorging op de eerstvolgende maandag).
+2. Draai `npm run ah -- prijzen`. Dat haalt de AH-bonus en -prijzen van de bezorgweek op (standaard bezorging op de eerstvolgende maandag), en de PLUS-prijzen en -acties voor de zondag ervoor bij PLUS Beetsterzwaag.
+   - Mislukt PLUS, dan meldt de CLI dat en rekent het advies alleen met AH. Meld het de gebruiker en ga door.
 3. Open in Claude in Chrome een nieuw tabblad op `https://www.ah.nl/`. Controleer of de gebruiker is ingelogd. Zo niet, vraag de gebruiker in te loggen en wacht.
 4. **Standaardlijstje bijwerken** (de gebruikers voegen daar zelf producten aan toe of halen ze weg):
    - Voer de output van `npm run ah -- web standaardlijst` uit met `javascript_tool`.
@@ -46,6 +47,14 @@ Sla deze stap over als `status` geen vorige week toont.
    - Bij nee: voeg de productId toe aan `afgewezen`.
    - Bij twijfel: vraag het de gebruiker.
 
+## 4b. PLUS-producten koppelen
+1. Draai `npm run ah -- plus-kandidaten`. Je ziet per artikel de PLUS-producten die per eenheid goedkoper zijn dan de normale AH-prijs en nog niet beoordeeld zijn.
+2. Beoordeel ze met dezelfde regel als bij vervangers: **hetzelfde product**, ander merk of andere verpakking.
+   - Bij ja: zet het PLUS-artikelnummer in `plus` van het artikel in `data/artikelen.json` en draai `npm run ah -- plus-product <nummer>`. Is de inhoud onbekend (bijv. "Per kilo" bij een stuksartikel), zet die met `--inhoud`.
+   - Bij nee: zet het nummer in `plusAfgewezen`.
+   - Bij twijfel: vraag het de gebruiker.
+3. Wil de gebruiker een bepaald PLUS-product, zoek dan met `npm run ah -- plus-zoek <term>`.
+
 ## 5. Menu
 1. Draai `npm run ah -- menu`. Laat het voorstel zien met per dag het recept en de reden (bonus, lang niet gegeten, restjes, vastgezet). Houd rekening met de `notitie` van recepten in `data/recepten.json` (bijv. "vaak 2× per week") en pas het voorstel daarop aan.
 2. Bekijk ook vooruit-kansen. Is een bonusingrediënt van een ander recept lang genoeg houdbaar voor volgende week (bijv. verse ravioli, ±10 dagen), stel dan voor het vooruit te kopen.
@@ -53,25 +62,32 @@ Sla deze stap over als `status` geen vorige week toont.
 4. Leg vast: `npm run ah -- menu-zet maandag=<id> dinsdag=<id> ... [--dubbel <ids>] [--vooruit <ids>]`.
 
 ## 6. Bestelling
-1. Draai `npm run ah -- advies`. Laat zien:
+1. Draai `npm run ah -- advies`. De CLI kiest per artikel de goedkoopste winkel en beslist of de PLUS-rit de moeite waard is: alleen als PLUS samen minstens €5 bespaart, of als er iets nodig is dat alleen PLUS heeft. Anders gaat alles naar AH. Laat zien:
+   - Het PLUS-besluit (de regel "Naar PLUS: ..." of "Niet naar PLUS: ...") en, als we gaan, wat er bij PLUS gehaald wordt.
    - Nodig deze week (kort).
    - **Inslaan** apart, met besparing. Is het meer dan €50 extra, meld het bovenaan.
    - Vooruit.
-   - Totaal en besparing.
+   - Totaal, gesplitst in AH en PLUS, en de besparing.
    - Meldingen.
-2. **Onder €50:** kies uit de aanvulsuggesties (bonus eerst, alleen dingen die toch nodig zijn), draai `advies --extra <id>=<aantal> ...` en laat het opnieuw zien. Lukt aanvullen niet zinvol, meld het.
+2. **AH onder €50:** het minimum geldt alleen voor de AH-bestelling. Kies uit de aanvulsuggesties (bonus eerst, alleen dingen die toch nodig zijn), draai `advies --extra <id>=<aantal> ...` en laat het opnieuw zien. Lukt aanvullen niet zinvol, meld het.
 3. Vraag akkoord. Pas aan waar de gebruiker dat wil: menu opnieuw vastleggen of `--extra`.
 
 ## 7. Winkelmand vullen
 1. Lees eerst de huidige mand: draai `npm run ah -- web mand` en voer de output uit met `javascript_tool` op het ah.nl-tabblad. Zitten er al producten in, vraag dan of die moeten blijven. Wat er al in zit wordt niet weggehaald; onze producten komen erbij.
-2. Draai `npm run ah -- web vul-mand` en voer het script uit.
+2. Draai `npm run ah -- web vul-mand` en voer het script uit. Alleen de AH-regels gaan in de mand; de PLUS-regels komen op de afvinklijst.
    - Controleer `fouten` en `afwijkingen` in het resultaat.
    - Bij afwijkingen: open `https://www.ah.nl/mandje`, corrigeer met de hand en meld het.
 3. Noem het totaal uit de mand. Zeg dat de gebruiker zelf een bezorgmoment kiest en afrekent.
+
+## 7b. PLUS-afvinklijst
+Sla deze stap over als er geen PLUS-regels zijn.
+1. Draai `npm run ah -- plus-lijst` en laat de lijst zien: per afdeling, met aantallen, prijzen en acties.
+2. De lijst staat ook in `weken/<week>.md`. Na `afronden` en `git push` is die op de telefoon te openen via GitHub.
+3. PLUS geeft maximaal 5 dezelfde aanbiedingen per klant; de CLI houdt daar al rekening mee.
 
 ## 8. Afronden
 1. Draai `npm run ah -- afronden`. Dat schrijft `weken/<week>.md` en zet de status op `besteld`.
 2. Draai `npm run ah -- recepten-md` (de "laatst gegeten"-kolom wordt bijgewerkt).
 3. Draai `npm test`, dan `git add -A`, `git commit -m "Week <week>: bestelling klaargezet"` en `git push`. Zonder push stuurt de cloud-taak om 19:00 een herinnering.
 4. Sluit het Chrome-tabblad dat je opende.
-5. Sluit af met een korte samenvatting: menu, totaal, besparing en wat er is ingeslagen of vooruit gekocht.
+5. Sluit af met een korte samenvatting: menu, totaal (AH en PLUS), besparing, wat er bij PLUS gehaald wordt en wat er is ingeslagen of vooruit gekocht.

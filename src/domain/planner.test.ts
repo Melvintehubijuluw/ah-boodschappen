@@ -108,6 +108,8 @@ describe("dagVolgorde", () => {
     voorraadkast: false,
     producten: [1],
     afgewezen: [],
+    plus: [],
+    plusAfgewezen: [],
     bederfelijk: false,
     verbruikHistorie: [],
     ...deel,

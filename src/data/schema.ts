@@ -18,6 +18,10 @@ export const ArtikelSchema = z.object({
   producten: z.array(z.number().int()).min(1),
   /** Producten die bewust géén vervanger zijn (worden niet opnieuw voorgesteld). */
   afgewezen: z.array(z.number().int()).default([]),
+  /** Goedgekeurde PLUS-producten (PLUS-artikelnummers): hetzelfde product als `producten`, ander merk of verpakking mag. */
+  plus: z.array(z.number().int()).default([]),
+  /** PLUS-producten die bewust géén vervanger zijn (worden niet opnieuw voorgesteld). */
+  plusAfgewezen: z.array(z.number().int()).default([]),
   /** Zoekwoorden om bonusvervangers te vinden, bijv. "houdbare halfvolle melk". */
   zoekterm: z.string().optional(),
   /** Voorzichtige schatting van de houdbaarheid ongeopend, in dagen. */
@@ -46,6 +50,18 @@ export const ProductSchema = z.object({
   bijgewerkt: z.string(),
 });
 export type Product = z.infer<typeof ProductSchema>;
+
+/** Bekende PLUS-producten; `id` is het PLUS-artikelnummer. */
+export const PlusProductSchema = ProductSchema.extend({
+  /** Categoriepad op plus.nl, voor de volgorde van de afvinklijst. */
+  categorie: z.string().nullable().default(null),
+  slug: z.string().default(""),
+});
+export type PlusProduct = z.infer<typeof PlusProductSchema>;
+
+/** ah = in de AH-winkelmand (bezorgd op maandag), plus = zelf halen bij PLUS op zondag. */
+export const WinkelSchema = z.enum(["ah", "plus"]);
+export type Winkel = z.infer<typeof WinkelSchema>;
 
 export const IngredientSchema = z.object({
   artikel: z.string(),
@@ -88,6 +104,7 @@ export const VooruitSchema = z.array(
   z.object({
     artikel: z.string(),
     productId: z.number().int(),
+    winkel: WinkelSchema.default("ah"),
     hoeveelheid: z.number().positive(),
     recept: z.string(),
     besteldInWeek: z.string(),
@@ -97,7 +114,9 @@ export const VooruitSchema = z.array(
 export type Vooruit = z.infer<typeof VooruitSchema>;
 
 export const BestelRegelSchema = z.object({
+  /** AH-productnummer, of PLUS-artikelnummer bij `winkel: "plus"`. */
   productId: z.number().int(),
+  winkel: WinkelSchema.default("ah"),
   titel: z.string(),
   artikel: z.string().nullable(),
   aantal: z.number().int().positive(),
@@ -106,6 +125,8 @@ export const BestelRegelSchema = z.object({
   reden: z.enum(["nodig", "inslaan", "vooruit", "aanvulling"]),
   toelichting: z.string().optional(),
   besparing: z.number().default(0),
+  /** Alleen bij PLUS: hoeveel goedkoper dan het beste AH-alternatief. */
+  plusVoordeel: z.number().optional(),
 });
 export type BestelRegel = z.infer<typeof BestelRegelSchema>;
 
@@ -139,5 +160,9 @@ export const WeekSchema = z.object({
   telling: z.record(z.string(), z.number().nonnegative()).optional(),
   totaal: z.number().optional(),
   besparing: z.number().optional(),
+  /** Deel van `totaal` dat bij PLUS gehaald wordt. */
+  totaalPlus: z.number().optional(),
+  /** Wat de PLUS-boodschappen opleveren ten opzichte van alles bij AH. */
+  plusVoordeel: z.number().optional(),
 });
 export type Week = z.infer<typeof WeekSchema>;

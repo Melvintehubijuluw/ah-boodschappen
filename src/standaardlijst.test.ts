@@ -10,6 +10,8 @@ const artikel = (id: string, producten: number[], standaard = true): Artikel => 
   voorraadkast: false,
   producten,
   afgewezen: [],
+  plus: [],
+  plusAfgewezen: [],
   bederfelijk: false,
   verbruikHistorie: [],
 });

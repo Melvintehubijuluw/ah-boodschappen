@@ -3,34 +3,44 @@ import { writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { Command } from "commander";
 import { productPrijzen, zoekProducten } from "./ah/index.js";
+import { PLUS_WINKEL, zoekPlus, type PlusProductPrijs } from "./plus/index.js";
 import type { Artikel, Week } from "./data/schema.js";
 import {
   ROOT,
   WEKEN,
   alleWeken,
+  bewaarPlusProducten,
   bewaarProducten,
   bewaarVoorraad,
   bewaarWeek,
   laadArtikelen,
+  laadPlusProducten,
   laadProducten,
   laadRecepten,
   laadVoorraad,
+  leesCache,
+  schrijfCache,
   volgendeMaandag,
 } from "./data/store.js";
 import { formatEenheidsprijs, formatEuro, formatHoeveelheid, inhoudVanProduct, parseHoeveelheid } from "./domain/eenheden.js";
 import { regulierePrijs } from "./domain/prijs.js";
 import { renderReceptenMd } from "./render/recepten-md.js";
 import { renderWeekMd } from "./render/week-md.js";
+import { renderPlusLijst } from "./render/plus-lijst.js";
 import { STANDAARD_LIJST, vergelijkStandaardlijst } from "./standaardlijst.js";
 import { scriptAlleLijsten, scriptLeesLijst, scriptLeesMand, scriptMaakLijst, scriptVulMand } from "./web/scripts.js";
 import {
   bonusKandidaten,
   bonusUitCache,
+  haalPlusPrijzen,
   haalPrijzen,
   huidigeWeek,
   maakAdvies,
   menuVoorstel,
   periodeVan,
+  plusKandidaten,
+  plusMomentVan,
+  registreerPlusProducten,
   registreerProducten,
   rondWeekAf,
   verwachteVoorraad,
@@ -80,14 +90,23 @@ program
 
 program
   .command("prijzen")
-  .description("Haal prijzen en bonus op voor de bonusweek van de bezorgdatum")
+  .description("Haal AH-prijzen en bonus op voor de bezorgweek, en PLUS-prijzen en acties voor de zondag ervoor")
+  .option("--zonder-plus", "PLUS overslaan")
   .option(...leverOptie)
   .action(async (o) => {
     const w = week(o);
     const periode = await periodeVan(w);
     const r = await haalPrijzen(periode, w.persoonlijkeBonus.map((p) => p.productId));
     bewaarWeek(w);
-    console.log(`Bonusweek ${periode.start} t/m ${periode.eind}: ${r.prijzen} productprijzen, ${r.bonus} bonusproducten.`);
+    console.log(`AH-bonusweek ${periode.start} t/m ${periode.eind}: ${r.prijzen} productprijzen, ${r.bonus} bonusproducten.`);
+    if (o.zonderPlus) return;
+    try {
+      const p = await haalPlusPrijzen(w);
+      console.log(`PLUS-actieweek ${p.periode.start} t/m ${p.periode.eind} (${PLUS_WINKEL.naam}): ${p.prijzen} producten gevonden.`);
+      if (p.ontbrekend.length) console.log(`PLUS-producten niet gevonden: ${p.ontbrekend.join("; ")}`);
+    } catch (e) {
+      console.log(`PLUS-prijzen ophalen mislukt (${e instanceof Error ? e.message : e}). Het advies rekent dan alleen met AH.`);
+    }
   });
 
 program
@@ -153,6 +172,83 @@ program
     for (const p of bonusUitCache(periode).filter((b) => woorden.every((w) => b.titel.toLowerCase().includes(w)))) {
       console.log(`${p.productId}\t${formatEuro(p.nu ?? p.prijs)}\t${p.verpakking}\t${p.titel}\t[${p.actieOmschrijving ?? ""}]`);
     }
+  });
+
+// ---------- PLUS ----------
+
+/** Zoekresultaten van `plus-zoek` en `prijzen`, om met `plus-product` vast te leggen. */
+function bekendePlusPrijzen(w: Week): Map<number, PlusProductPrijs> {
+  const { periode } = plusMomentVan(w);
+  const lijst = [...(leesCache<PlusProductPrijs[]>("plus-laatst-gezocht.json") ?? []), ...(leesCache<PlusProductPrijs[]>(`plus-prijzen-${periode.start}.json`) ?? [])];
+  return new Map(lijst.map((p) => [p.productId, p]));
+}
+
+function plusRegel(p: PlusProductPrijs, eenheid?: Artikel["eenheid"]): string {
+  const inhoud = inhoudVanProduct(p.verpakking, null);
+  const stuk = p.nu ?? p.prijs;
+  const per = inhoud && (!eenheid || inhoud.eenheid === eenheid) ? formatEenheidsprijs(stuk / inhoud.waarde, inhoud.eenheid) : "inhoud?";
+  return `${p.productId}\t${formatEuro(stuk)}\t${per}\t${p.verpakking}\t${p.titel}${p.actieOmschrijving ? `\t[${p.actieOmschrijving}]` : ""}`;
+}
+
+program
+  .command("plus-zoek <term...>")
+  .description(`Zoek PLUS-producten (${PLUS_WINKEL.naam}) met prijs per eenheid en actie op de boodschappenzondag`)
+  .option("-p, --paginas <n>", "aantal pagina's van 12 resultaten", "1")
+  .option(...leverOptie)
+  .action(async (term: string[], o) => {
+    const { dag, periode } = plusMomentVan(week(o));
+    const resultaten = await zoekPlus(term.join(" "), periode, dag, Number(o.paginas));
+    schrijfCache("plus-laatst-gezocht.json", resultaten);
+    for (const p of resultaten) console.log(plusRegel(p));
+  });
+
+program
+  .command("plus-product <skus...>")
+  .description("Leg PLUS-producten vast in plus-producten.json (uit de laatste plus-zoek of prijzen); --inhoud zet de inhoud handmatig")
+  .option("--inhoud <hoeveelheid>", 'bijv. "1 l", "500 g", "4 stuks"')
+  .option(...leverOptie)
+  .action((skus: string[], o) => {
+    const bekend = bekendePlusPrijzen(week(o));
+    const gevonden = skus.map((s) => bekend.get(Number(s))).filter((p): p is PlusProductPrijs => !!p);
+    const producten = registreerPlusProducten(gevonden);
+    for (const sku of skus) {
+      const p = producten[sku];
+      if (!p) {
+        console.log(`${sku}: onbekend. Zoek het eerst met: npm run ah -- plus-zoek <term>`);
+        continue;
+      }
+      if (o.inhoud) {
+        const h = parseHoeveelheid(o.inhoud);
+        if (!h) throw new Error(`Kan inhoud "${o.inhoud}" niet lezen`);
+        p.inhoud = h;
+        p.inhoudHandmatig = true;
+      }
+      console.log(`${sku}\t${p.titel}\t${p.verpakking}\t${p.inhoud ? formatHoeveelheid(p.inhoud.waarde, p.inhoud.eenheid) : "inhoud onbekend: gebruik --inhoud"}`);
+    }
+    bewaarPlusProducten(producten);
+  });
+
+program
+  .command("plus-kandidaten")
+  .description("PLUS-producten per artikel die nog niet beoordeeld zijn (standaard alleen als ze per eenheid goedkoper zijn dan AH)")
+  .option("--alle", "ook producten die niet goedkoper zijn")
+  .option(...leverOptie)
+  .action(async (o) => {
+    const w = week(o);
+    for (const { artikel, ahEenheidsprijs, producten } of plusKandidaten(w, await periodeVan(w), { alle: o.alle })) {
+      const ah = ahEenheidsprijs !== null ? formatEenheidsprijs(ahEenheidsprijs, artikel.eenheid) : "?";
+      console.log(`\n${artikel.id} (${artikel.naam}), AH normaal ${ah}:`);
+      for (const k of producten) console.log(`  ${plusRegel(k.product, artikel.eenheid)}`);
+    }
+  });
+
+program
+  .command("plus-lijst")
+  .description("Afvinklijst voor de PLUS-boodschappen van deze week (markdown, per afdeling)")
+  .option(...leverOptie)
+  .action((o) => {
+    const regels = renderPlusLijst(week(o).bestelling, laadPlusProducten(), PLUS_WINKEL.naam);
+    console.log(regels.length ? regels.join("\n") : "Deze week niets bij PLUS.");
   });
 
 const voorraad = program.command("voorraad").description("Voorraad bekijken en tellen");
@@ -250,11 +346,13 @@ program
       return { productId: Number(id), aantal: Number(n ?? 1) };
     });
     const a = maakAdvies(w, await periodeVan(w), extra);
-    bewaarWeek({ ...w, bestelling: a.regels, totaal: a.totaal, besparing: a.besparing });
-    for (const r of a.regels) console.log(`${r.reden}\t${r.aantal}×\t${formatEuro(r.kosten)}\t${r.titel}\t${r.toelichting ?? ""}`);
-    console.log(`\nTotaal ${formatEuro(a.totaal)}, bespaard ${formatEuro(a.besparing)}.`);
+    bewaarWeek({ ...w, bestelling: a.regels, totaal: a.totaal, besparing: a.besparing, totaalPlus: a.totaalPlus, plusVoordeel: a.plus?.naarPlus ? a.plus.voordeel : 0 });
+    for (const r of a.regels) console.log(`${r.winkel.toUpperCase()}\t${r.reden}\t${r.aantal}×\t${formatEuro(r.kosten)}\t${r.titel}\t${r.toelichting ?? ""}`);
+    if (a.plus) console.log(`\n${a.plus.reden}`);
+    const splitsing = a.totaalPlus > 0 ? ` (AH ${formatEuro(a.totaalAh)}, PLUS ${formatEuro(a.totaalPlus)})` : "";
+    console.log(`\nTotaal ${formatEuro(a.totaal)}${splitsing}, bespaard met bonus ${formatEuro(a.besparing)}.`);
     if (a.onderMinimum > 0) {
-      console.log(`\nOnder minimum (${formatEuro(a.onderMinimum)} tekort). Aanvulsuggesties (bonus eerst):`);
+      console.log(`\nAH-bestelling onder minimum (${formatEuro(a.onderMinimum)} tekort). Aanvulsuggesties (bonus eerst):`);
       for (const s of a.aanvulSuggesties.slice(0, 10)) console.log(`  ${s.productId}\t${s.bonus ? "BONUS\t" : "\t"}${s.titel} (${s.artikel.id})`);
     }
     if (a.meldingen.length) console.log(`\nMeldingen:\n- ${a.meldingen.join("\n- ")}`);
@@ -295,7 +393,7 @@ program
   .option(...leverOptie)
   .action((o) => {
     const w = rondWeekAf(week(o));
-    const md = renderWeekMd(w, laadRecepten());
+    const md = renderWeekMd(w, laadRecepten(), [], { producten: laadPlusProducten(), winkel: PLUS_WINKEL.naam });
     const pad = join(WEKEN, `${w.week}.md`);
     writeFileSync(pad, md, "utf8");
     console.log(`Week ${w.week} afgerond. Samenvatting: ${pad}`);
@@ -305,7 +403,7 @@ program
   .command("samenvatting")
   .description("Toon de weeksamenvatting (markdown)")
   .option(...leverOptie)
-  .action((o) => console.log(renderWeekMd(week(o), laadRecepten())));
+  .action((o) => console.log(renderWeekMd(week(o), laadRecepten(), [], { producten: laadPlusProducten(), winkel: PLUS_WINKEL.naam })));
 
 program
   .command("recepten-md")
@@ -341,8 +439,14 @@ program
     const artikelen = laadArtikelen();
     const ids = new Set(artikelen.map((a) => a.id));
     const producten = laadProducten();
+    const plusProducten = laadPlusProducten();
     const fouten: string[] = [];
     for (const a of artikelen) {
+      for (const p of a.plus) {
+        const prod = plusProducten[String(p)];
+        if (!prod) fouten.push(`${a.id}: PLUS-product ${p} staat niet in plus-producten.json (draai: plus-product ${p})`);
+        else if (!prod.inhoud || prod.inhoud.eenheid !== a.eenheid) fouten.push(`${a.id}: inhoud van PLUS ${p} "${prod.titel}" onbekend in ${a.eenheid} (draai: plus-product ${p} --inhoud ...)`);
+      }
       for (const p of a.producten) {
         const prod = producten[String(p)];
         if (!prod) fouten.push(`${a.id}: product ${p} staat niet in producten.json (draai: product ${p})`);
@@ -361,7 +465,7 @@ web
   .command("vul-mand")
   .description("Voeg de bestelling van de week toe aan de winkelmand")
   .option(...leverOptie)
-  .action((o) => console.log(scriptVulMand(week(o).bestelling.map((r) => ({ productId: r.productId, aantal: r.aantal })))));
+  .action((o) => console.log(scriptVulMand(week(o).bestelling.filter((r) => r.winkel === "ah").map((r) => ({ productId: r.productId, aantal: r.aantal })))));
 web
   .command("standaardlijst")
   .description("Lees het AH-standaardlijstje")

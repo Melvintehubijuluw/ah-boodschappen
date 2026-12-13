@@ -5,12 +5,14 @@ import { fileURLToPath } from "node:url";
 import { z } from "zod";
 import {
   ArtikelSchema,
+  PlusProductSchema,
   ProductSchema,
   ReceptSchema,
   VooruitSchema,
   VoorraadSchema,
   WeekSchema,
   type Artikel,
+  type PlusProduct,
   type Product,
   type Recept,
   type Vooruit,
@@ -45,6 +47,10 @@ export const bewaarArtikelen = (a: Artikel[]) => schrijf(pad("artikelen.json"), 
 export const laadProducten = (): Record<string, Product> => lees(pad("producten.json"), z.record(z.string(), ProductSchema), {});
 export const bewaarProducten = (p: Record<string, Product>) =>
   schrijf(pad("producten.json"), Object.fromEntries(Object.entries(p).sort(([a], [b]) => Number(a) - Number(b))));
+
+export const laadPlusProducten = (): Record<string, PlusProduct> => lees(pad("plus-producten.json"), z.record(z.string(), PlusProductSchema), {});
+export const bewaarPlusProducten = (p: Record<string, PlusProduct>) =>
+  schrijf(pad("plus-producten.json"), Object.fromEntries(Object.entries(p).sort(([a], [b]) => Number(a) - Number(b))));
 
 export const laadRecepten = (): Recept[] => lees(pad("recepten.json"), z.array(ReceptSchema), []);
 export const bewaarRecepten = (r: Recept[]) => schrijf(pad("recepten.json"), [...r].sort((x, y) => x.naam.localeCompare(y.naam)));
