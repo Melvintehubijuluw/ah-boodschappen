@@ -24,6 +24,7 @@ import {
 } from "./data/store.js";
 import { formatEenheidsprijs, formatEuro, formatHoeveelheid, inhoudVanProduct, parseHoeveelheid } from "./domain/eenheden.js";
 import { regulierePrijs } from "./domain/prijs.js";
+import { parseHandmatig, verschilMetStandaard, vergelijk } from "./domain/vergelijk.js";
 import { renderReceptenMd } from "./render/recepten-md.js";
 import { renderWeekMd } from "./render/week-md.js";
 import { renderPlusLijst } from "./render/plus-lijst.js";
@@ -37,8 +38,12 @@ import {
   huidigeWeek,
   maakAdvies,
   menuVoorstel,
+  kandidatenVoor,
   periodeVan,
+  plusKaart,
   plusKandidaten,
+  plusKandidatenVoor,
+  prijsKaart,
   plusMomentVan,
   registreerPlusProducten,
   registreerProducten,
@@ -172,6 +177,59 @@ program
     for (const p of bonusUitCache(periode).filter((b) => woorden.every((w) => b.titel.toLowerCase().includes(w)))) {
       console.log(`${p.productId}\t${formatEuro(p.nu ?? p.prijs)}\t${p.verpakking}\t${p.titel}\t[${p.actieOmschrijving ?? ""}]`);
     }
+  });
+
+program
+  .command("vergelijk [artikel]")
+  .description("Vergelijk de producten van een artikel (AH en PLUS) per eenheid, normaal en met actie. Zonder artikel: waar is deze week iets goedkopers dan het standaardproduct?")
+  .option("--handmatig <product...>", 'extra product om mee te vergelijken: "naam=prijs/inhoud", bijv. "Olav\'s=5,95/200 g"')
+  .option(...leverOptie)
+  .action(async (artikelId: string | undefined, o) => {
+    const w = week(o);
+    const kaart = prijsKaart(await periodeVan(w), w);
+    const pk = plusKaart(w);
+    const producten = laadProducten();
+    const plusProducten = laadPlusProducten();
+    const artikelen = laadArtikelen();
+    const meldingen: string[] = [];
+    const regelsVan = (a: Artikel, handmatig: string[] = []) =>
+      vergelijk(
+        [...kandidatenVoor(a, kaart, producten, meldingen), ...(pk ? plusKandidatenVoor(a, pk, plusProducten, meldingen) : [])],
+        a.producten[0] ?? null,
+        handmatig.map((h) => parseHandmatig(h, a.eenheid)),
+      );
+    const pct = (n: number | null) => (n === null ? "" : n === 0 ? "=" : n > 0 ? `${n}% goedkoper` : `${-n}% duurder`);
+    if (artikelId) {
+      const a = artikelen.find((x) => x.id === artikelId);
+      if (!a) throw new Error(`Onbekend artikel "${artikelId}"`);
+      const regels = regelsVan(a, o.handmatig ?? []);
+      console.log(`${a.naam} (vergeleken met de normale prijs van het standaardproduct):`);
+      regels.forEach((r, i) => {
+        const nu = r.echteBonus ? `nu ${formatEenheidsprijs(r.nuPerEenheid, a.eenheid)} [${r.actie}]` : r.actie ? `[${r.actie}, geen weekbonus]` : "";
+        console.log(
+          [
+            i === 0 ? "★" : " ",
+            r.winkel.toUpperCase(),
+            r.productId ?? "-",
+            r.titel,
+            formatHoeveelheid(r.inhoud, a.eenheid),
+            `${formatEuro(r.normaal)} = ${formatEenheidsprijs(r.normaalPerEenheid, a.eenheid)}`,
+            nu,
+            pct(verschilMetStandaard(r, regels)),
+            r.standaard ? "(standaard)" : "",
+          ].join("\t"),
+        );
+      });
+    } else {
+      for (const a of artikelen) {
+        if (a.producten.length + a.plus.length < 2) continue;
+        const regels = regelsVan(a);
+        const winnaar = regels[0];
+        if (!winnaar || winnaar.standaard) continue;
+        console.log(`${a.id}\t${winnaar.winkel.toUpperCase()} ${winnaar.titel} ${formatHoeveelheid(winnaar.inhoud, a.eenheid)}\t${formatEenheidsprijs(winnaar.nuPerEenheid, a.eenheid)}\t${pct(verschilMetStandaard(winnaar, regels))}${winnaar.actie ? `\t[${winnaar.actie}]` : ""}`);
+      }
+    }
+    for (const m of new Set(meldingen)) console.log(`! ${m}`);
   });
 
 // ---------- PLUS ----------

@@ -55,6 +55,10 @@ Sla deze stap over als `status` geen vorige week toont.
    - Bij twijfel: vraag het de gebruiker.
 3. Wil de gebruiker een bepaald PLUS-product, zoek dan met `npm run ah -- plus-zoek <term>`.
 
+**Koppelen is geen bestellen.** Leg vervangers en PLUS-koppelingen stil vast en meld ze niet als lijst: dat leest als een boodschappenlijst. Vraag alleen naar twijfelgevallen. Wat er werkelijk gekocht wordt, beslist `advies`.
+
+**Prijzen vergelijken:** zeg nooit dat iets goedkoper is zonder `npm run ah -- vergelijk <artikel>`. Dat toont alle AH- en PLUS-producten van het artikel per eenheid, normaal en met actie, goedkoopste bovenaan. Zonder artikel toont het waar deze week iets goedkopers is dan het standaardproduct. Een product dat de gebruiker noemt reken je mee met `--handmatig "naam=prijs/inhoud"`.
+
 ## 5. Menu
 1. Draai `npm run ah -- menu`. Laat het voorstel zien met per dag het recept en de reden (bonus, lang niet gegeten, restjes, vastgezet). Houd rekening met de `notitie` van recepten in `data/recepten.json` (bijv. "vaak 2× per week") en pas het voorstel daarop aan.
 2. Bekijk ook vooruit-kansen. Is een bonusingrediënt van een ander recept lang genoeg houdbaar voor volgende week (bijv. verse ravioli, ±10 dagen), stel dan voor het vooruit te kopen.
